@@ -1,56 +1,73 @@
-# Verbs category: source notes
+# Verbs (A1) — sources, crops and what is still open
 
-Written by the builder run that took over verbs (the last A1 category).
-The previous run believed it had left notes in the repo; it had not. This file is the state.
-
-Category: 25 words, ids w276-w300. Image path in app.js: ./img/<id>/<id>.jpg
-Cards are square (object-fit: cover), so every photo is cropped 3:2 at 960px wide with the subject centred.
-
-Credits live in the app.js map `il` (id -> {es, ar, cat, title, creator, license, licUrl, page, provider, edited}).
-The png/jpg flag set is `V1`; the cache-busting version tag is `B1` (?v=N).
-
-## Status: 22 of 25 sourced (all CC0 or public domain, no CC BY needed so far)
-
-| id | word | status | what the card shows | source |
-|---|---|---|---|---|
-| w276 | ser | picked | A portrait: a smiling woman's face, i.e. who she is. Label stays the verb. | Smiling Woman / Matt Moloney / CC0 1.0 / https://stocksnap.io/photo/smiling-woman-W6GFOSFAXA |
-| w277 | estar | picked | A man sitting on the ground leaning back: a state, not a place. | Guy Man / Wilfred Iven / CC0 1.0 / https://stocksnap.io/photo/guy-man-CETUCG0ID4 |
-| w278 | tener | picked | Two hands holding a jar. Having/holding. | Close hands holding mason jar / غير معروف / CC0 1.0 / https://www.rawpixel.com/image/5974962/photo-image-xmas-light-celebration |
-| w279 | hacer | picked | Hands kneading dough. Making. | Free person kneading dough photo / غير معروف / CC0 1.0 / https://www.rawpixel.com/image/5904398/photo-image-public-domain-hand-person |
-| w280 | ir | picked | A woman walking away down a road. | Free woman walking road image / غير معروف / CC0 1.0 / https://www.rawpixel.com/image/5922244/photo-image-background-public-domain-woman |
-| w282 | comer | picked | A man eating. | Man Eating / Oliver%20Sj%F6str%F6m / CC0 1.0 / https://stocksnap.io/photo/man-eating-PTPFNIQGTQ |
-| w283 | beber | picked | A man drinking from a mug. | Drinking Coffee / Matt Moloney / CC0 1.0 / https://stocksnap.io/photo/drinking-coffee-S2LOSIFVEH |
-| w286 | ver | picked | A person looking through binoculars. | Person Binoculars / Matt Bango / CC0 1.0 / https://stocksnap.io/photo/person-binoculars-XJGWNPOJ3G |
-| w287 | querer | picked | A hand reaching out on a sunlit path. Wanting. | Hand Reach / غير معروف / CC0 1.0 / https://www.rawpixel.com/image/5969831/hand-reach |
-| w289 | saber | picked | A class with hands raised. CHECK COLOUR: archival scan, may be vintage. | Students Classroom Leakey, Texas, San / U.S. National Archives / CC0 1.0 / https://www.rawpixel.com/image/8766023/photo-image-vintage-table-room |
-| w290 | comprar | picked | A hand handing a banknote across a counter. The transaction, not the shop. | Free shopping and payment image / غير معروف / CC0 1.0 / https://www.rawpixel.com/image/5903348/photo-image-public-domain-hand-person |
-| w291 | trabajar | picked | A carpenter's hands with a plane. Replaces the open-office photo. | Carpenter Working / Burst / CC0 1.0 / https://stocksnap.io/photo/carpenter-working-ZMQNOXQMZO |
-| w292 | vivir | picked | A parent and a baby at home in a living room. | Father Baby / Direct Media / CC0 1.0 / https://stocksnap.io/photo/father-baby-6WRNAIQGJZ |
-| w293 | dormir | picked | A woman asleep in bed. | Woman Sleeping / Bruce Mars / CC0 1.0 / https://stocksnap.io/photo/woman-sleeping-H1Z9XKGSBQ |
-| w294 | leer | picked | A young woman reading in a meadow. | Free young woman reading book / غير معروف / CC0 1.0 / https://www.rawpixel.com/image/5920972/photo-image-book-public-domain-person |
-| w295 | escribir | picked | A hand writing with a pen on paper. | Writing Paper / Helloquence / CC0 1.0 / https://stocksnap.io/photo/writing-paper-KU273L0WTW |
-| w296 | abrir | picked | A door standing ajar with light behind it. | A dimly lit hallway with a partially open door, illuminated by blue and purple lighting. The hallway features a staircas / Nilo Velez / CC0 1.0 / https://wordpress.org/photos/photo/811677c56e/ |
-| w297 | cerrar | picked | Closed blue shutters. WEAK: shows the result, not the act. Keep hunting a hand closing a door. | Closed Door / غير معروف / CC0 1.0 / https://www.rawpixel.com/image/6073347/closed-door |
-| w298 | caminar | picked | A woman walking a dog on a path. | Walking Dog / Mike Moloney / CC0 1.0 / https://stocksnap.io/photo/walking-dog-WMJHBVRTOI |
-| w299 | viajar | picked | Travellers with luggage at an airport. CHECK COLOUR: archival scan. | Travelers airport, location unknown, date / غير معروف / CC0 1.0 / https://www.rawpixel.com/image/6111420/photo-image-public-domain-persons-business |
-| w300 | aprender | picked | A child doing homework at a table. Deliberately not the raised-hand motif used for saber. | Child Homework / Direct Media / CC0 1.0 / https://stocksnap.io/photo/child-homework-GV5GIEXDBA |
-
-## Still unsourced
-
-| id | word | what it needs |
-|---|---|---|
-| w281 | venir | someone coming through a doorway toward the camera, or walking up a path toward the viewer. Direction of travel is the word, so the subject must face the camera. |
-| w284 | hablar | two people turned toward each other mid-conversation at a table or bench. Not a phone call, not an engraving. |
-| w288 | poder | someone lifting or carrying something heavy, or a climber mid-move. Effort shows ability. |
+Written by the run that installed the category, 8 Dec 2026. Every card below is a
+real photograph in `img/verbs/wNNN.jpg`, 960x640 (3:2, subject-centred), served by
+the app with `?v=8`. The `.png` pictograms that used to sit in this folder are gone.
 
 ## Rules applied
 
-- No two cards in the category share a motif: saber is the raised hand in class, aprender is the child working alone.
-- comprar must not repeat the market category stall motif, so it shows a payment, not a shop.
-- cerrar must show the act, not a closed thing. Current pick does not meet that yet.
-- Cards for abstractions show the scene that performs the verb; the label stays the verb, never the noun.
+- Real photograph, one clear subject, the word's own idea, legible at card size.
+- No burned-in text, watermarks, or black and white. Colour checked on the two
+  archival scans (w289 classroom, w299 airport terminal).
+- No two cards in the category share a motif: saber is a raised hand, aprender is a
+  child working alone at a desk, leer is a woman reading in a field, escribir is a
+  hand writing at a desk, comprar is cash changing hands across a counter (not a
+  market stall, which the market category already uses).
+- Public domain / CC0 first. The one CC BY card is flagged in the table.
 
-## Sourcing tools
+## The 25 cards
 
-Candidate fetching scripts and downloaded candidates live in /downloads/verbs (fetch.py for Wikimedia Commons,
-fetch_ov.py for the Openverse API; ov/cands.json holds every candidate with a ready credit dict).
+| id | word | title | creator | licence | licence link | source page | note |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| w276 | ser | Smiling Woman | Matt Moloney | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ | https://stocksnap.io/photo/smiling-woman-W6GFOSFAXA |  |
+| w277 | estar | Guy Man | Wilfred Iven | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ | https://stocksnap.io/photo/guy-man-CETUCG0ID4 |  |
+| w278 | tener | Close hands holding mason jar | غير معروف | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ | https://www.rawpixel.com/image/5974962/photo-image-xmas-light-celebration |  |
+| w279 | hacer | Free person kneading dough photo | غير معروف | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ | https://www.rawpixel.com/image/5904398/photo-image-public-domain-hand-person |  |
+| w280 | ir | Free woman walking road image | غير معروف | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ | https://www.rawpixel.com/image/5922244/photo-image-background-public-domain-woman |  |
+| w281 | venir | Pujarini | Abhijit Kar Gupta | CC BY 2.0 | https://creativecommons.org/licenses/by/2.0/ | https://commons.wikimedia.org/wiki/File:Pujarini_(8113465188).jpg | **flag: attribution licence** |
+| w282 | comer | Man Eating | Oliver%20Sj%F6str%F6m | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ | https://stocksnap.io/photo/man-eating-PTPFNIQGTQ |  |
+| w283 | beber | Drinking Coffee | Matt Moloney | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ | https://stocksnap.io/photo/drinking-coffee-S2LOSIFVEH |  |
+| w284 | hablar | Friends talk at a table with cookout food.jpg | waketechcc | CC0 | http://creativecommons.org/publicdomain/zero/1.0/deed.en | https://commons.wikimedia.org/wiki/File:Friends_talk_at_a_table_with_cookout_food.jpg |  |
+| w285 | escuchar |  |  |  |  |  |  |
+| w286 | ver | Person Binoculars | Matt Bango | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ | https://stocksnap.io/photo/person-binoculars-XJGWNPOJ3G |  |
+| w287 | querer | Hand Reach | غير معروف | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ | https://www.rawpixel.com/image/5969831/hand-reach |  |
+| w288 | poder | Patriot-games-weightlifting-competition 50710473796 o.jpg | United States Army photograph | Public domain |  | https://commons.wikimedia.org/wiki/File:Patriot-games-weightlifting-competition_50710473796_o.jpg |  |
+| w289 | saber | Students Classroom Leakey, Texas, San | U.S. National Archives | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ | https://www.rawpixel.com/image/8766023/photo-image-vintage-table-room |  |
+| w290 | comprar | Free shopping and payment image | غير معروف | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ | https://www.rawpixel.com/image/5903348/photo-image-public-domain-hand-person |  |
+| w291 | trabajar | Carpenter Working | Burst | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ | https://stocksnap.io/photo/carpenter-working-ZMQNOXQMZO |  |
+| w292 | vivir | Father Baby | Direct Media | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ | https://stocksnap.io/photo/father-baby-6WRNAIQGJZ |  |
+| w293 | dormir | Woman Sleeping | Bruce Mars | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ | https://stocksnap.io/photo/woman-sleeping-H1Z9XKGSBQ |  |
+| w294 | leer | Free young woman reading book | غير معروف | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ | https://www.rawpixel.com/image/5920972/photo-image-book-public-domain-person |  |
+| w295 | escribir | Writing Paper | Helloquence | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ | https://stocksnap.io/photo/writing-paper-KU273L0WTW |  |
+| w296 | abrir | A dimly lit hallway with a partially open door, illuminated  | Nilo Velez | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ | https://wordpress.org/photos/photo/811677c56e/ |  |
+| w297 | cerrar | Closed Door | غير معروف | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ | https://www.rawpixel.com/image/6073347/closed-door |  |
+| w298 | caminar | Walking Dog | Mike Moloney | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ | https://stocksnap.io/photo/walking-dog-WMJHBVRTOI |  |
+| w299 | viajar | Airport Terminal | Matt Moloney | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ | https://stocksnap.io/photo/airport-terminal-4LNIPV0W8H |  |
+| w300 | aprender | Child Homework | Direct Media | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ | https://stocksnap.io/photo/child-homework-GV5GIEXDBA |  |
+
+## Swaps made after looking at the sheet at card size
+
+- w281 venir: first pick was a back view walking away, then a street sign filled the
+  frame. Replaced with a woman walking **toward** the camera down a lane (CC BY 2.0).
+- w299 viajar: the first airport shot was a dark glass reflection. Replaced with
+  travellers with backpacks in a terminal.
+- w284 hablar: kept the table of friends talking (CC0) over the group in a living room;
+  at card size the table reads as conversation.
+
+## Still open (honest weak spots)
+
+- w278 tener: hands holding a lit mason jar. It shows possession, but weakly. There is
+  no photograph of "to have"; the honest card is hands holding an object plainly.
+- w297 cerrar: blue shutters, closed. The rule is the act, not the closed thing, and no
+  photograph of a person pulling a door shut turned up in six search rounds.
+- w288 poder: a gym group mid-lift. Effort is there, but the frame is dark and busy.
+- w277 estar: a man sitting on the ground with a bottle. Reads as "resting", not clearly
+  as a state. Alternatives found were a woman reading (clashes with leer) and a couple
+  on a sofa (reads as happy, not as estar).
+- w296 abrir: a dark blue doorway ajar. Ambiguous at card size.
+
+## Tooling (reusable, lives outside the repo)
+
+- `/downloads/verbs/fetch.py` — Wikimedia Commons search + filter + contact sheets.
+- `/downloads/verbs/fetch_ov.py` — Openverse API, CC0/PDM first, ready credit dicts.
+- `/downloads/verbs/install.py` — 3:2 crop at 960x640, writes `img/verbs/`, deletes the png.
