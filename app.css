@@ -146,3 +146,7 @@ html.theme-cream{--sp-bg1:#fbf4e9;--sp-bg2:#fdf8f0;--sp-bg3:#f6ebda;--sp-glow:#f
 .lh-rank-track{flex:1;height:8px;border-radius:999px;background:rgba(58,26,12,.12);overflow:hidden}
 .lh-rank-fill{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#f3d489,#c8912a);min-width:6px}
 .lh-rank-n{color:#4a0722}
+html.theme-cream .sp-top{display:none}
+html.theme-cream .sp-tabbar{background:#ffffff;border-top:1px solid var(--sp-hair);box-shadow:0 -4px 16px rgba(58,26,12,.07)}
+html.theme-cream .sp-tab{color:rgba(43,19,5,.55)}
+html.theme-cream .sp-tab[aria-current=true]{color:#4a0722}
