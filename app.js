@@ -105,7 +105,7 @@ return E("div",{className:"lh",children:[
      E("span",{className:"lh-phrase-k",children:"\u0639\u0628\u0627\u0631\u0629 \u0627\u0644\u0646\u0647\u0627\u0631\u062F\u0629"}),
      E("span",{className:"lh-phrase-es",dir:"ltr",children:ph.es}),
      E("span",{className:"lh-phrase-ar",children:ph.ar})]}),
-   E("button",{type:"button",className:"lh-phrase-play","aria-label":"\u0627\u0633\u0645\u0639",onClick:()=>Hr(ph.id),children:E(Ic,{d:Icw,s:16})})]}):null,
+   E("button",{type:"button",className:"lh-phrase-play","aria-label":"\u0627\u0633\u0645\u0639",onClick:()=>Hr(ph.id),children:E(i0,{})})]}):null,
  E("div",{className:"lh-lv",children:[
    E("span",{className:"lh-sec",children:"\u0627\u0644\u0645\u0633\u062A\u0648\u064A\u0627\u062A"}),
    E("div",{className:"lh-lv-row",children:tl.map(d=>{let g=Hi[d.id]||0,b=mst[d.id]||0;
