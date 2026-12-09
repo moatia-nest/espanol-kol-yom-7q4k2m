@@ -66,7 +66,7 @@ return E("div",{className:"lh",children:[
         E("div",{className:"lh-prog-top",children:[
            E("span",{className:"lh-prog-pct",dir:"ltr",children:z(pct)+"\u066A"}),
            E("span",{className:"lh-prog-min",children:["\u062D\u0648\u0627\u0644\u064A ",z(totalMin)," \u062F\u0642\u064A\u0642\u0629"]})]}),
-        E("div",{className:"lh-track",children:E("span",{className:"lh-fill",style:{width:pct+"%",minWidth:pct>0?"6px":"0"}})})]}),
+        E("div",{className:"lh-track",children:E("span",{className:"lh-fill",style:{width:pct+"%",minWidth:pct>0?"6px":"0",display:pct>0?"block":"none"}})})]}),
      E("button",{type:"button",className:"lh-cta",onClick:ctaOn,children:ctaLabel})]})]}),
  E("div",{className:"lh-goal",children:[
    E("div",{className:"lh-goal-top",children:[
@@ -101,9 +101,10 @@ return E("div",{className:"lh",children:[
    E("span",{className:"lh-convo-s",children:[convo.place," \xB7 ",convo.personAr]}),
    E("span",{className:"lh-convo-n",dir:"ltr",children:z(e.convosDone.length)+" / "+z(Ct.length)})]}):null,
  ph?E("div",{className:"lh-phrase",children:[
-   E("span",{className:"lh-phrase-k",children:"\u0639\u0628\u0627\u0631\u0629 \u0627\u0644\u0646\u0647\u0627\u0631\u062F\u0629"}),
-   E("span",{className:"lh-phrase-es",dir:"ltr",children:ph.es}),
-   E("span",{className:"lh-phrase-ar",children:ph.ar}),
+   E("div",{className:"lh-phrase-txt",children:[
+     E("span",{className:"lh-phrase-k",children:"\u0639\u0628\u0627\u0631\u0629 \u0627\u0644\u0646\u0647\u0627\u0631\u062F\u0629"}),
+     E("span",{className:"lh-phrase-es",dir:"ltr",children:ph.es}),
+     E("span",{className:"lh-phrase-ar",children:ph.ar})]}),
    E("button",{type:"button",className:"lh-phrase-play","aria-label":"\u0627\u0633\u0645\u0639",onClick:()=>Hr(ph.id),children:E(Ic,{d:Icw,s:16})})]}):null,
  E("div",{className:"lh-lv",children:[
    E("span",{className:"lh-sec",children:"\u0627\u0644\u0645\u0633\u062A\u0648\u064A\u0627\u062A"}),
