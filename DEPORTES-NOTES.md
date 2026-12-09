@@ -75,3 +75,4 @@ Football is the spine (fútbol, balón, portero, portería, árbitro, jugador, e
 - `el estadio` is rows of green seats. It reads as a stadium bowl but a wide shot of a stand would be stronger.
 - `el entrenador` is a portrait of a coach on a pitch; honest, but it is a face rather than an action.
 - `el golf` shows a golfer mid-swing at a distance. Legible, not close.
+- `la raqueta` was recropped from the same Commons original to the racket alone, because the wooden press beside it read as a table-tennis bat next to a card that teaches tenis de mesa. The head of the racket is cut by the right edge, which is deliberate.
