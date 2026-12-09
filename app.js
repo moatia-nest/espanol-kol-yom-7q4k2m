@@ -73,7 +73,7 @@ return E("div",{className:"lh",children:[
      E("div",{className:"lh-goal-ring",children:E("svg",{viewBox:"0 0 72 72","aria-hidden":"true",children:[
         E("circle",{cx:36,cy:36,r:30,fill:"none",stroke:"var(--sp-track)",strokeWidth:7}),
         E("circle",{cx:36,cy:36,r:30,fill:"none",stroke:"var(--sp-gold)",strokeWidth:7,strokeLinecap:gpct>0?"round":"butt",strokeDasharray:R,strokeDashoffset:R*(1-gpct/100),transform:"rotate(-90 36 36)"}),
-        E("text",{x:36,y:41,textAnchor:"middle",fontSize:13,fontWeight:800,fill:"currentColor",dir:"ltr",children:z(doneMin)+" \u0645\u0646 "+z(goalMin)})]})}),
+        E("text",{x:36,y:41,textAnchor:"middle",fontSize:11,fontWeight:800,fill:"currentColor",dir:"ltr",children:z(doneMin)+" \u0645\u0646 "+z(goalMin)})]})}),
      E("div",{className:"lh-goal-txt",children:[
         E("span",{className:"lh-goal-t",children:"\u0647\u062F\u0641 \u0627\u0644\u0646\u0647\u0627\u0631\u062F\u0629"}),
         E("span",{className:"lh-goal-s",children:["\u0627\u0644\u0645\u0633\u062A\u0647\u062F\u0641 ",z(goalMin)," \u062F\u0642\u064A\u0642\u0629 \xB7 \u0641\u0627\u0636\u0644 ",z(Math.max(0,goalMin-doneMin))]})]})]}),
