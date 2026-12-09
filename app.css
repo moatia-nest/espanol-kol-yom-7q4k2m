@@ -151,3 +151,5 @@ html.theme-cream .sp-tabbar{background:#ffffff;border-top:1px solid var(--sp-hai
 html.theme-cream .sp-tab{color:rgba(43,19,5,.55)}
 html.theme-cream .sp-tab[aria-current=true]{color:#4a0722}
 .lh{padding-top:6px}
+.lh-id{display:flex;align-items:center;gap:10px;min-width:0}
+.lh-mono{width:42px;height:42px;border-radius:999px;display:grid;place-items:center;background:linear-gradient(180deg,#f3d489,#d8a63a);color:#3a0716;font-size:18px;font-weight:800;box-shadow:0 3px 10px rgba(200,145,42,.35);flex-shrink:0}

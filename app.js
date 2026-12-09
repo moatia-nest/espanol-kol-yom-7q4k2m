@@ -47,9 +47,11 @@ mini=(k,label)=>E("div",{className:"lh-mini",key:k,children:[
 T.useEffect(()=>{let d=document.documentElement;d.classList.add("theme-cream");return()=>d.classList.remove("theme-cream")},[]);
 return E("div",{className:"lh",children:[
  E("div",{className:"lh-head",children:[
-   E("div",{className:"lh-hi",children:[
-     E("span",{className:"lh-hello",children:hello}),
-     E("span",{className:"lh-brand",children:"\u0625\u0633\u0628\u0627\u0646\u064A \u0643\u0644 \u064A\u0648\u0645"})]}),
+   E("div",{className:"lh-id",children:[
+     E("span",{className:"lh-mono",children:"\u0645"}),
+     E("div",{className:"lh-hi",children:[
+       E("span",{className:"lh-hello",children:"\u0623\u0647\u0644\u0627\u064B \u0628\u064A\u0643 \u064A\u0627 \u0645\u062D\u0645\u062F"}),
+       E("span",{className:"lh-brand",children:"\xA1Hola! \xB7 \u0625\u0633\u0628\u0627\u0646\u064A \u0643\u0644 \u064A\u0648\u0645"})]})]}),
    E("div",{className:"lh-stats",children:[
      E("span",{className:"lh-pill",children:[E("b",{dir:"ltr",children:z(e.streak||0)}),E("i",{children:"\u064A\u0648\u0645"})]}),
      E("span",{className:"lh-pill lh-pill-gold",children:[E("b",{dir:"ltr",children:z(e.points||0)}),E("i",{children:"\u0646\u0642\u0637\u0629"})]})]})]}),
