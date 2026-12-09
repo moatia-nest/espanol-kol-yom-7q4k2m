@@ -42,7 +42,7 @@ hr=new Date().getHours(),
 hello=hr<12?"\u0635\u0628\u0627\u062D \u0627\u0644\u062E\u064A\u0631":hr<18?"\u0645\u0633\u0627\u0621 \u0627\u0644\u062E\u064A\u0631":"\u0645\u0633\u0627\u0621 \u0627\u0644\u062E\u064A\u0631",
 E=(t,p)=>o.jsx(t,p||{}),
 mini=(k,label)=>E("div",{className:"lh-mini",key:k,children:[
-  E("span",{className:"lh-mini-n",dir:"ltr",children:z(sumMin(steps.filter(d=>Ca(e,d)),k))+" / "+z(sumMin(steps,k))}),
+  E("span",{className:"lh-mini-n",dir:"ltr",children:sumMin(steps,k)?z(sumMin(steps.filter(d=>Ca(e,d)),k))+" / "+z(sumMin(steps,k)):"\u2014"}),
   E("span",{className:"lh-mini-l",children:label})]});
 T.useEffect(()=>{let d=document.documentElement;d.classList.add("theme-cream");return()=>d.classList.remove("theme-cream")},[]);
 return E("div",{className:"lh",children:[
@@ -63,7 +63,7 @@ return E("div",{className:"lh",children:[
      E("div",{className:"lh-prog",children:[
         E("div",{className:"lh-prog-top",children:[
            E("span",{className:"lh-prog-pct",dir:"ltr",children:z(pct)+"\u066A"}),
-           E("span",{className:"lh-prog-min",children:[E("span",{dir:"ltr",children:"\u2248 "+z(totalMin)})," \u062F\u0642\u0627\u064A\u0642"]})]}),
+           E("span",{className:"lh-prog-min",children:["\u062D\u0648\u0627\u0644\u064A ",z(totalMin)," \u062F\u0642\u064A\u0642\u0629"]})]}),
         E("div",{className:"lh-track",children:E("span",{className:"lh-fill",style:{width:pct+"%",minWidth:pct>0?"6px":"0"}})})]}),
      E("button",{type:"button",className:"lh-cta",onClick:ctaOn,children:ctaLabel})]})]}),
  E("div",{className:"lh-goal",children:[
@@ -71,7 +71,7 @@ return E("div",{className:"lh",children:[
      E("div",{className:"lh-goal-ring",children:E("svg",{viewBox:"0 0 72 72","aria-hidden":"true",children:[
         E("circle",{cx:36,cy:36,r:30,fill:"none",stroke:"var(--sp-track)",strokeWidth:7}),
         E("circle",{cx:36,cy:36,r:30,fill:"none",stroke:"var(--sp-gold)",strokeWidth:7,strokeLinecap:gpct>0?"round":"butt",strokeDasharray:R,strokeDashoffset:R*(1-gpct/100),transform:"rotate(-90 36 36)"}),
-        E("text",{x:36,y:41,textAnchor:"middle",fontSize:15,fontWeight:800,fill:"currentColor",dir:"ltr",children:z(doneMin)})]})}),
+        E("text",{x:36,y:41,textAnchor:"middle",fontSize:13,fontWeight:800,fill:"currentColor",dir:"ltr",children:z(doneMin)+"/"+z(goalMin)})]})}),
      E("div",{className:"lh-goal-txt",children:[
         E("span",{className:"lh-goal-t",children:"\u0647\u062F\u0641 \u0627\u0644\u0646\u0647\u0627\u0631\u062F\u0629"}),
         E("span",{className:"lh-goal-s",children:["\u0627\u0644\u0645\u0633\u062A\u0647\u062F\u0641 ",z(goalMin)," \u062F\u0642\u064A\u0642\u0629 \xB7 \u0641\u0627\u0636\u0644 ",z(Math.max(0,goalMin-doneMin))]})]})]}),

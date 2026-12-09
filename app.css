@@ -150,3 +150,4 @@ html.theme-cream .sp-top{display:none}
 html.theme-cream .sp-tabbar{background:#ffffff;border-top:1px solid var(--sp-hair);box-shadow:0 -4px 16px rgba(58,26,12,.07)}
 html.theme-cream .sp-tab{color:rgba(43,19,5,.55)}
 html.theme-cream .sp-tab[aria-current=true]{color:#4a0722}
+.lh{padding-top:6px}
