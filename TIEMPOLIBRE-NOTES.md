@@ -23,7 +23,7 @@ Category `tiempolibre`, Arabic name وقت الفراغ (leisure), level A2, 25 
 | w492 | el tambor | Snare drum - Vladimir Morozov.jpg | Vladimir Morozov from Russia | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Snare_drum_-_Vladimir_Morozov.jpg |
 | w493 | el cantante | Singer Buray Hoşsöz 2022.jpg | Shadow4dark | CC0 | https://commons.wikimedia.org/wiki/File:Singer_Buray_Ho%C5%9Fs%C3%B6z_2022.jpg |
 | w494 | el cuadro | En træfning vedr. Indseilingen til Kristianiafjorden - Norsk Folkemuseum - NF.1915-1928.jpg | Anne-Lise Reinsfelt / Norwegian Museum of Cultural History | Public domain | https://commons.wikimedia.org/wiki/File:En_tr%C3%A6fning_vedr._Indseilingen_til_Kristianiafjorden_-_Norsk_Folkemuseum_-_NF.1915-1928.jpg |
-| w495 | el micrófono | Shure SM61 Microphone.jpg | Jenkuh | CC0 | https://commons.wikimedia.org/wiki/File:Shure_SM61_Microphone.jpg |
+| w495 | la orquesta | Shure SM61 Microphone.jpg | Jenkuh | CC0 | https://commons.wikimedia.org/wiki/File:Shure_SM61_Microphone.jpg |
 | w496 | el periódico | Business Woman is reading Newspaper - 35870943420.jpg | tranmautritam
 
 (tranmautritam.com / unsplash.com/@tranmautritam) | CC0 | https://commons.wikimedia.org/wiki/File:Business_Woman_is_reading_Newspaper_-_35870943420.jpg |
@@ -34,7 +34,7 @@ Category `tiempolibre`, Arabic name وقت الفراغ (leisure), level A2, 25 
 
 ## Open items
 - el baile is a ballroom couple holding a trophy; the trophy is incidental.
-- el micrófono is a hand holding a grey mic on a plain wall; plain but unmistakable.
+- la orquesta replaced el micrófono (already in tecnologia, w435). la fiesta is still a birthday cake; no clean party photo exists.
 - la pesca is a small figure in a boat on a lake; legible, not close.
 - la entrada is a printed concert ticket; text on the ticket is part of the object.
 - Swapped before install: palomitas (only a cinema cup with a brand logo) became los globos; revista (messy pile) became el micrófono.
