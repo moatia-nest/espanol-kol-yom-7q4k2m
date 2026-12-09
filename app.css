@@ -175,3 +175,6 @@ html.theme-cream .sp-rank .sp-bar{background:rgba(58,26,12,.14)}
 .sp-place-ic{width:38px;height:38px;border-radius:12px;background:linear-gradient(180deg,#f3d489,#d9a83f);display:grid;place-items:center;font-weight:900;font-size:18px;color:#4a0722;flex:0 0 auto}
 .sp-place-t{display:block;font-weight:800;font-size:15px}
 .sp-place-s{display:block;font-size:12px;opacity:.7;margin-top:3px}
+.sp-place .sp-note{color:#7a5240}
+.sp-place-lv{flex-direction:column;align-items:center;gap:2px}
+.sp-place-lv-t{opacity:.65}
