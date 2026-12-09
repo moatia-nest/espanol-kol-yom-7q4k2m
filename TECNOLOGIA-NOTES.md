@@ -89,3 +89,4 @@ Every image is cropped to 3:2 and resized to 960x640 for the app; the licence li
 ## Licences
 
 CC0 or public domain: 13 cards. CC BY-SA: 9. CC BY: 1 (el enchufe, CC BY 2.0). CC BY-SA 2.5: 1 (la impresora). All flagged here because the brief prefers CC0/PD.
+
