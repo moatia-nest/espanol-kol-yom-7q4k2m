@@ -38,3 +38,6 @@
 - volver a casa is a house front door, no person. No clean free photo of someone walking up to a door was found.
 - levantarse is an unmade bed in daylight. vestirse is a woman pulling a knit jumper over her head.
 - almorzar and cenar were chosen so they differ: a shared table of dishes from above, and a roast dinner on a plate at an angle. desayuno is also a plate, from above.
+
+## Dedupe swap (image version 26)
+Four cards replaced because their Spanish word already existed in an A1 category: toalla, espejo, ducha, pijama became champú, bata, bañera, zapatillas (ids w412-w418). Credits are in the app's credit map.

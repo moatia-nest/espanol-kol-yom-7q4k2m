@@ -57,3 +57,6 @@ subject-centred), served with `?v=10`. Word data lives in `app.js` in the catego
 
 - Sourcing notes: Wikimedia Commons text search worked for the animals one at a time;
   Openverse rate-limited after a few dozen requests, so Commons was the reliable path.
+
+## Dedupe swap (image version 26)
+Two cards replaced because their Spanish word already existed in an A1 category: pájaro and caballo became jirafa and pingüino (ids w328, w329). Credits are in the app's credit map.

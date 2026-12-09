@@ -37,3 +37,6 @@
 - el horno is a domestic oven with the door open and a tray coming out.
 - los ingredientes is a spread of chopped vegetables with no packaging; it sits close to la tabla de cortar as a motif, both being vegetables on wood.
 - la receta keeps its handwriting, which is the object itself rather than a caption.
+
+## Dedupe swap (image version 26)
+Six cards replaced because their Spanish word already existed in an A1 category: nevera, olla, huevo, ajo, cebolla, fuego became batidora, limón, cazo, cuenco, rallador, colador (ids w376-w391). Credits are in the app's credit map.
