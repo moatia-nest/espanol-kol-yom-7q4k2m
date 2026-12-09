@@ -42,7 +42,7 @@ hr=new Date().getHours(),
 hello=hr<12?"\u0635\u0628\u0627\u062D \u0627\u0644\u062E\u064A\u0631":hr<18?"\u0645\u0633\u0627\u0621 \u0627\u0644\u062E\u064A\u0631":"\u0645\u0633\u0627\u0621 \u0627\u0644\u062E\u064A\u0631",
 E=(t,p)=>o.jsx(t,p||{}),
 mini=(k,label)=>E("div",{className:"lh-mini",key:k,children:[
-  E("span",{className:"lh-mini-n",dir:"ltr",children:sumMin(steps,k)?z(sumMin(steps.filter(d=>Ca(e,d)),k))+" / "+z(sumMin(steps,k)):"\u2014"}),
+  E("span",{className:"lh-mini-n",dir:"ltr",style:{direction:"ltr",unicodeBidi:"isolate"},children:sumMin(steps,k)?z(sumMin(steps.filter(d=>Ca(e,d)),k))+" / "+z(sumMin(steps,k)):"\u2014"}),
   E("span",{className:"lh-mini-l",children:label})]});
 T.useEffect(()=>{let d=document.documentElement;d.classList.add("theme-cream");return()=>d.classList.remove("theme-cream")},[]);
 return E("div",{className:"lh",children:[
