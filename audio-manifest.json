@@ -1,0 +1,5249 @@
+[
+ {
+  "id": "w17",
+  "category": "La casa",
+  "level": "A1",
+  "word": "la casa",
+  "audio_key": "casa",
+  "sentence": "Mi casa es pequeña pero bonita.",
+  "sentence_key": "mi_casa_es_pequena_pero_bonita"
+ },
+ {
+  "id": "w18",
+  "category": "La casa",
+  "level": "A1",
+  "word": "la puerta",
+  "audio_key": "puerta",
+  "sentence": "Cierra la puerta, por favor.",
+  "sentence_key": "cierra_la_puerta_por_favor"
+ },
+ {
+  "id": "w19",
+  "category": "La casa",
+  "level": "A1",
+  "word": "la ventana",
+  "audio_key": "ventana",
+  "sentence": "Abre la ventana, hace calor.",
+  "sentence_key": "abre_la_ventana_hace_calor"
+ },
+ {
+  "id": "w20",
+  "category": "La casa",
+  "level": "A1",
+  "word": "la mesa",
+  "audio_key": "mesa",
+  "sentence": "El libro está en la mesa.",
+  "sentence_key": "el_libro_esta_en_la_mesa"
+ },
+ {
+  "id": "w21",
+  "category": "La casa",
+  "level": "A1",
+  "word": "la silla",
+  "audio_key": "silla",
+  "sentence": "Me siento en la silla.",
+  "sentence_key": "me_siento_en_la_silla"
+ },
+ {
+  "id": "w23",
+  "category": "La casa",
+  "level": "A1",
+  "word": "la cama",
+  "audio_key": "cama",
+  "sentence": "El gato duerme en la cama.",
+  "sentence_key": "el_gato_duerme_en_la_cama"
+ },
+ {
+  "id": "w14",
+  "category": "La casa",
+  "level": "A1",
+  "word": "la llave",
+  "audio_key": "llave",
+  "sentence": "¿Dónde está la llave?",
+  "sentence_key": "donde_esta_la_llave"
+ },
+ {
+  "id": "w22",
+  "category": "La casa",
+  "level": "A1",
+  "word": "el libro",
+  "audio_key": "libro",
+  "sentence": "Estoy leyendo un libro en español.",
+  "sentence_key": "estoy_leyendo_un_libro_en_espanol"
+ },
+ {
+  "id": "w025",
+  "category": "La casa",
+  "level": "A1",
+  "word": "el sofá",
+  "audio_key": "sofa",
+  "sentence": "El sofá es muy cómodo.",
+  "sentence_key": "el_sofa_es_muy_comodo"
+ },
+ {
+  "id": "w026",
+  "category": "La casa",
+  "level": "A1",
+  "word": "la cocina",
+  "audio_key": "cocina",
+  "sentence": "La cocina está limpia.",
+  "sentence_key": "la_cocina_esta_limpia"
+ },
+ {
+  "id": "w027",
+  "category": "La casa",
+  "level": "A1",
+  "word": "el baño",
+  "audio_key": "bano",
+  "sentence": "El baño está al fondo.",
+  "sentence_key": "el_bano_esta_al_fondo"
+ },
+ {
+  "id": "w028",
+  "category": "La casa",
+  "level": "A1",
+  "word": "el espejo",
+  "audio_key": "espejo",
+  "sentence": "Me miro en el espejo.",
+  "sentence_key": "me_miro_en_el_espejo"
+ },
+ {
+  "id": "w029",
+  "category": "La casa",
+  "level": "A1",
+  "word": "la lámpara",
+  "audio_key": "lampara",
+  "sentence": "Enciende la lámpara.",
+  "sentence_key": "enciende_la_lampara"
+ },
+ {
+  "id": "w030",
+  "category": "La casa",
+  "level": "A1",
+  "word": "la nevera",
+  "audio_key": "nevera",
+  "sentence": "La leche está en la nevera.",
+  "sentence_key": "la_leche_esta_en_la_nevera"
+ },
+ {
+  "id": "w031",
+  "category": "La casa",
+  "level": "A1",
+  "word": "la ducha",
+  "audio_key": "ducha",
+  "sentence": "Me ducho por la mañana.",
+  "sentence_key": "me_ducho_por_la_manana"
+ },
+ {
+  "id": "w032",
+  "category": "La casa",
+  "level": "A1",
+  "word": "la toalla",
+  "audio_key": "toalla",
+  "sentence": "La toalla está mojada.",
+  "sentence_key": "la_toalla_esta_mojada"
+ },
+ {
+  "id": "w033",
+  "category": "La casa",
+  "level": "A1",
+  "word": "el plato",
+  "audio_key": "plato",
+  "sentence": "El plato está sucio.",
+  "sentence_key": "el_plato_esta_sucio"
+ },
+ {
+  "id": "w034",
+  "category": "La casa",
+  "level": "A1",
+  "word": "el vaso",
+  "audio_key": "vaso",
+  "sentence": "Un vaso de agua, por favor.",
+  "sentence_key": "un_vaso_de_agua_por_favor"
+ },
+ {
+  "id": "w035",
+  "category": "La casa",
+  "level": "A1",
+  "word": "el tenedor",
+  "audio_key": "tenedor",
+  "sentence": "Necesito un tenedor.",
+  "sentence_key": "necesito_un_tenedor"
+ },
+ {
+  "id": "w036",
+  "category": "La casa",
+  "level": "A1",
+  "word": "la cuchara",
+  "audio_key": "cuchara",
+  "sentence": "La sopa se come con cuchara.",
+  "sentence_key": "la_sopa_se_come_con_cuchara"
+ },
+ {
+  "id": "w037",
+  "category": "La casa",
+  "level": "A1",
+  "word": "el cuchillo",
+  "audio_key": "cuchillo",
+  "sentence": "El cuchillo está afilado.",
+  "sentence_key": "el_cuchillo_esta_afilado"
+ },
+ {
+  "id": "w038",
+  "category": "La casa",
+  "level": "A1",
+  "word": "la olla",
+  "audio_key": "olla",
+  "sentence": "La olla está en el fuego.",
+  "sentence_key": "la_olla_esta_en_el_fuego"
+ },
+ {
+  "id": "w039",
+  "category": "La casa",
+  "level": "A1",
+  "word": "la alfombra",
+  "audio_key": "alfombra",
+  "sentence": "La alfombra es roja.",
+  "sentence_key": "la_alfombra_es_roja"
+ },
+ {
+  "id": "w040",
+  "category": "La casa",
+  "level": "A1",
+  "word": "el armario",
+  "audio_key": "armario",
+  "sentence": "La ropa está en el armario.",
+  "sentence_key": "la_ropa_esta_en_el_armario"
+ },
+ {
+  "id": "w041",
+  "category": "La casa",
+  "level": "A1",
+  "word": "el jardín",
+  "audio_key": "jardin",
+  "sentence": "Hay flores en el jardín.",
+  "sentence_key": "hay_flores_en_el_jardin"
+ },
+ {
+  "id": "w01",
+  "category": "La comida",
+  "level": "A1",
+  "word": "el café",
+  "audio_key": "cafe",
+  "sentence": "Un café con leche, por favor.",
+  "sentence_key": "un_cafe_con_leche_por_favor"
+ },
+ {
+  "id": "w02",
+  "category": "La comida",
+  "level": "A1",
+  "word": "el agua",
+  "audio_key": "agua",
+  "sentence": "Un vaso de agua fría.",
+  "sentence_key": "un_vaso_de_agua_fria"
+ },
+ {
+  "id": "w03",
+  "category": "La comida",
+  "level": "A1",
+  "word": "el pan",
+  "audio_key": "pan",
+  "sentence": "El pan está fresco hoy.",
+  "sentence_key": "el_pan_esta_fresco_hoy"
+ },
+ {
+  "id": "w04",
+  "category": "La comida",
+  "level": "A1",
+  "word": "la leche",
+  "audio_key": "leche",
+  "sentence": "Quiero leche en el café.",
+  "sentence_key": "quiero_leche_en_el_cafe"
+ },
+ {
+  "id": "w05",
+  "category": "La comida",
+  "level": "A1",
+  "word": "la manzana",
+  "audio_key": "manzana",
+  "sentence": "La manzana es roja y dulce.",
+  "sentence_key": "la_manzana_es_roja_y_dulce"
+ },
+ {
+  "id": "w06",
+  "category": "La comida",
+  "level": "A1",
+  "word": "el pollo",
+  "audio_key": "pollo",
+  "sentence": "El pollo está muy rico.",
+  "sentence_key": "el_pollo_esta_muy_rico"
+ },
+ {
+  "id": "w07",
+  "category": "La comida",
+  "level": "A1",
+  "word": "el arroz",
+  "audio_key": "arroz",
+  "sentence": "Comemos arroz con pollo.",
+  "sentence_key": "comemos_arroz_con_pollo"
+ },
+ {
+  "id": "w08",
+  "category": "La comida",
+  "level": "A1",
+  "word": "el queso",
+  "audio_key": "queso",
+  "sentence": "Un poco de queso, por favor.",
+  "sentence_key": "un_poco_de_queso_por_favor"
+ },
+ {
+  "id": "w042",
+  "category": "La comida",
+  "level": "A1",
+  "word": "el huevo",
+  "audio_key": "huevo",
+  "sentence": "Como dos huevos por la mañana.",
+  "sentence_key": "como_dos_huevos_por_la_manana"
+ },
+ {
+  "id": "w043",
+  "category": "La comida",
+  "level": "A1",
+  "word": "la carne",
+  "audio_key": "carne",
+  "sentence": "La carne está en el horno.",
+  "sentence_key": "la_carne_esta_en_el_horno"
+ },
+ {
+  "id": "w044",
+  "category": "La comida",
+  "level": "A1",
+  "word": "el pescado",
+  "audio_key": "pescado",
+  "sentence": "El pescado está fresco.",
+  "sentence_key": "el_pescado_esta_fresco"
+ },
+ {
+  "id": "w045",
+  "category": "La comida",
+  "level": "A1",
+  "word": "la sopa",
+  "audio_key": "sopa",
+  "sentence": "La sopa está caliente.",
+  "sentence_key": "la_sopa_esta_caliente"
+ },
+ {
+  "id": "w046",
+  "category": "La comida",
+  "level": "A1",
+  "word": "la ensalada",
+  "audio_key": "ensalada",
+  "sentence": "Una ensalada verde, por favor.",
+  "sentence_key": "una_ensalada_verde_por_favor"
+ },
+ {
+  "id": "w047",
+  "category": "La comida",
+  "level": "A1",
+  "word": "el tomate",
+  "audio_key": "tomate",
+  "sentence": "El tomate es rojo.",
+  "sentence_key": "el_tomate_es_rojo"
+ },
+ {
+  "id": "w048",
+  "category": "La comida",
+  "level": "A1",
+  "word": "la cebolla",
+  "audio_key": "cebolla",
+  "sentence": "La cebolla me hace llorar.",
+  "sentence_key": "la_cebolla_me_hace_llorar"
+ },
+ {
+  "id": "w049",
+  "category": "La comida",
+  "level": "A1",
+  "word": "el ajo",
+  "audio_key": "ajo",
+  "sentence": "Pongo ajo en la comida.",
+  "sentence_key": "pongo_ajo_en_la_comida"
+ },
+ {
+  "id": "w050",
+  "category": "La comida",
+  "level": "A1",
+  "word": "la patata",
+  "audio_key": "patata",
+  "sentence": "Las patatas están fritas.",
+  "sentence_key": "las_patatas_estan_fritas"
+ },
+ {
+  "id": "w051",
+  "category": "La comida",
+  "level": "A1",
+  "word": "el azúcar",
+  "audio_key": "azucar",
+  "sentence": "Sin azúcar, por favor.",
+  "sentence_key": "sin_azucar_por_favor"
+ },
+ {
+  "id": "w052",
+  "category": "La comida",
+  "level": "A1",
+  "word": "la sal",
+  "audio_key": "sal",
+  "sentence": "Falta sal en la sopa.",
+  "sentence_key": "falta_sal_en_la_sopa"
+ },
+ {
+  "id": "w053",
+  "category": "La comida",
+  "level": "A1",
+  "word": "el aceite",
+  "audio_key": "aceite",
+  "sentence": "El aceite de oliva es bueno.",
+  "sentence_key": "el_aceite_de_oliva_es_bueno"
+ },
+ {
+  "id": "w054",
+  "category": "La comida",
+  "level": "A1",
+  "word": "el té",
+  "audio_key": "te",
+  "sentence": "Un té con menta, por favor.",
+  "sentence_key": "un_te_con_menta_por_favor"
+ },
+ {
+  "id": "w055",
+  "category": "La comida",
+  "level": "A1",
+  "word": "el zumo",
+  "audio_key": "zumo",
+  "sentence": "Un zumo de naranja.",
+  "sentence_key": "un_zumo_de_naranja"
+ },
+ {
+  "id": "w056",
+  "category": "La comida",
+  "level": "A1",
+  "word": "la fruta",
+  "audio_key": "fruta",
+  "sentence": "Como fruta todos los días.",
+  "sentence_key": "como_fruta_todos_los_dias"
+ },
+ {
+  "id": "w057",
+  "category": "La comida",
+  "level": "A1",
+  "word": "el plátano",
+  "audio_key": "platano",
+  "sentence": "El plátano es amarillo.",
+  "sentence_key": "el_platano_es_amarillo"
+ },
+ {
+  "id": "w058",
+  "category": "La comida",
+  "level": "A1",
+  "word": "el helado",
+  "audio_key": "helado",
+  "sentence": "Un helado de chocolate.",
+  "sentence_key": "un_helado_de_chocolate"
+ },
+ {
+  "id": "w059",
+  "category": "El mercado",
+  "level": "A1",
+  "word": "el mercado",
+  "audio_key": "mercado",
+  "sentence": "Voy al mercado los sábados.",
+  "sentence_key": "voy_al_mercado_los_sabados"
+ },
+ {
+  "id": "w060",
+  "category": "El mercado",
+  "level": "A1",
+  "word": "la tienda",
+  "audio_key": "tienda",
+  "sentence": "La tienda abre a las nueve.",
+  "sentence_key": "la_tienda_abre_a_las_nueve"
+ },
+ {
+  "id": "w061",
+  "category": "El mercado",
+  "level": "A1",
+  "word": "el precio",
+  "audio_key": "precio",
+  "sentence": "El precio es muy alto.",
+  "sentence_key": "el_precio_es_muy_alto"
+ },
+ {
+  "id": "w062",
+  "category": "El mercado",
+  "level": "A1",
+  "word": "el dinero",
+  "audio_key": "dinero",
+  "sentence": "No tengo dinero encima.",
+  "sentence_key": "no_tengo_dinero_encima"
+ },
+ {
+  "id": "w063",
+  "category": "El mercado",
+  "level": "A1",
+  "word": "la moneda",
+  "audio_key": "moneda",
+  "sentence": "¿Qué moneda usan aquí?",
+  "sentence_key": "que_moneda_usan_aqui"
+ },
+ {
+  "id": "w064",
+  "category": "El mercado",
+  "level": "A1",
+  "word": "el euro",
+  "audio_key": "euro",
+  "sentence": "Cuesta diez euros.",
+  "sentence_key": "cuesta_diez_euros"
+ },
+ {
+  "id": "w065",
+  "category": "El mercado",
+  "level": "A1",
+  "word": "el cambio",
+  "audio_key": "cambio",
+  "sentence": "Quédese con el cambio.",
+  "sentence_key": "quedese_con_el_cambio"
+ },
+ {
+  "id": "w066",
+  "category": "El mercado",
+  "level": "A1",
+  "word": "la caja",
+  "audio_key": "caja",
+  "sentence": "Pago en la caja.",
+  "sentence_key": "pago_en_la_caja"
+ },
+ {
+  "id": "w067",
+  "category": "El mercado",
+  "level": "A1",
+  "word": "el recibo",
+  "audio_key": "recibo",
+  "sentence": "¿Me da el recibo?",
+  "sentence_key": "me_da_el_recibo"
+ },
+ {
+  "id": "w068",
+  "category": "El mercado",
+  "level": "A1",
+  "word": "la bolsa",
+  "audio_key": "bolsa",
+  "sentence": "¿Quiere una bolsa?",
+  "sentence_key": "quiere_una_bolsa"
+ },
+ {
+  "id": "w069",
+  "category": "El mercado",
+  "level": "A1",
+  "word": "la tarjeta",
+  "audio_key": "tarjeta",
+  "sentence": "Puedo pagar con tarjeta.",
+  "sentence_key": "puedo_pagar_con_tarjeta"
+ },
+ {
+  "id": "w070",
+  "category": "El mercado",
+  "level": "A1",
+  "word": "el vendedor",
+  "audio_key": "vendedor",
+  "sentence": "El vendedor es muy amable.",
+  "sentence_key": "el_vendedor_es_muy_amable"
+ },
+ {
+  "id": "w071",
+  "category": "El mercado",
+  "level": "A1",
+  "word": "la oferta",
+  "audio_key": "oferta",
+  "sentence": "Está de oferta.",
+  "sentence_key": "esta_de_oferta"
+ },
+ {
+  "id": "w072",
+  "category": "El mercado",
+  "level": "A1",
+  "word": "el kilo",
+  "audio_key": "kilo",
+  "sentence": "Un kilo de naranjas.",
+  "sentence_key": "un_kilo_de_naranjas"
+ },
+ {
+  "id": "w073",
+  "category": "El mercado",
+  "level": "A1",
+  "word": "la libra",
+  "audio_key": "libra",
+  "sentence": "Media libra de queso.",
+  "sentence_key": "media_libra_de_queso"
+ },
+ {
+  "id": "w074",
+  "category": "El mercado",
+  "level": "A1",
+  "word": "el litro",
+  "audio_key": "litro",
+  "sentence": "Un litro de leche.",
+  "sentence_key": "un_litro_de_leche"
+ },
+ {
+  "id": "w075",
+  "category": "El mercado",
+  "level": "A1",
+  "word": "fresco",
+  "audio_key": "fresco",
+  "sentence": "El pescado está muy fresco.",
+  "sentence_key": "el_pescado_esta_muy_fresco"
+ },
+ {
+  "id": "w076",
+  "category": "El mercado",
+  "level": "A1",
+  "word": "barato",
+  "audio_key": "barato",
+  "sentence": "Es muy barato.",
+  "sentence_key": "es_muy_barato"
+ },
+ {
+  "id": "w077",
+  "category": "El mercado",
+  "level": "A1",
+  "word": "caro",
+  "audio_key": "caro",
+  "sentence": "Ese reloj es caro.",
+  "sentence_key": "ese_reloj_es_caro"
+ },
+ {
+  "id": "w078",
+  "category": "El mercado",
+  "level": "A1",
+  "word": "el cliente",
+  "audio_key": "cliente",
+  "sentence": "El cliente siempre tiene razón.",
+  "sentence_key": "el_cliente_siempre_tiene_razon"
+ },
+ {
+  "id": "w079",
+  "category": "El mercado",
+  "level": "A1",
+  "word": "el mostrador",
+  "audio_key": "mostrador",
+  "sentence": "El pan está en el mostrador.",
+  "sentence_key": "el_pan_esta_en_el_mostrador"
+ },
+ {
+  "id": "w080",
+  "category": "El mercado",
+  "level": "A1",
+  "word": "la balanza",
+  "audio_key": "balanza",
+  "sentence": "Pon la fruta en la balanza.",
+  "sentence_key": "pon_la_fruta_en_la_balanza"
+ },
+ {
+  "id": "w081",
+  "category": "El mercado",
+  "level": "A1",
+  "word": "el mercadillo",
+  "audio_key": "mercadillo",
+  "sentence": "El mercadillo es los domingos.",
+  "sentence_key": "el_mercadillo_es_los_domingos"
+ },
+ {
+  "id": "w082",
+  "category": "El mercado",
+  "level": "A1",
+  "word": "la panadería",
+  "audio_key": "panaderia",
+  "sentence": "Compro pan en la panadería.",
+  "sentence_key": "compro_pan_en_la_panaderia"
+ },
+ {
+  "id": "w083",
+  "category": "El mercado",
+  "level": "A1",
+  "word": "la carnicería",
+  "audio_key": "carniceria",
+  "sentence": "La carne es de la carnicería.",
+  "sentence_key": "la_carne_es_de_la_carniceria"
+ },
+ {
+  "id": "w09",
+  "category": "El viaje",
+  "level": "A1",
+  "word": "el avión",
+  "audio_key": "avion",
+  "sentence": "El avión sale a las ocho.",
+  "sentence_key": "el_avion_sale_a_las_ocho"
+ },
+ {
+  "id": "w10",
+  "category": "El viaje",
+  "level": "A1",
+  "word": "el tren",
+  "audio_key": "tren",
+  "sentence": "El tren llega a Madrid.",
+  "sentence_key": "el_tren_llega_a_madrid"
+ },
+ {
+  "id": "w11",
+  "category": "El viaje",
+  "level": "A1",
+  "word": "la maleta",
+  "audio_key": "maleta",
+  "sentence": "Mi maleta es pequeña.",
+  "sentence_key": "mi_maleta_es_pequena"
+ },
+ {
+  "id": "w12",
+  "category": "El viaje",
+  "level": "A1",
+  "word": "el hotel",
+  "audio_key": "hotel",
+  "sentence": "El hotel está cerca de la playa.",
+  "sentence_key": "el_hotel_esta_cerca_de_la_playa"
+ },
+ {
+  "id": "w13",
+  "category": "El viaje",
+  "level": "A1",
+  "word": "la playa",
+  "audio_key": "playa",
+  "sentence": "Vamos a la playa mañana.",
+  "sentence_key": "vamos_a_la_playa_manana"
+ },
+ {
+  "id": "w15",
+  "category": "El viaje",
+  "level": "A1",
+  "word": "el mapa",
+  "audio_key": "mapa",
+  "sentence": "Necesito un mapa de la ciudad.",
+  "sentence_key": "necesito_un_mapa_de_la_ciudad"
+ },
+ {
+  "id": "w16",
+  "category": "El viaje",
+  "level": "A1",
+  "word": "el billete",
+  "audio_key": "billete",
+  "sentence": "Dos billetes para el tren.",
+  "sentence_key": "dos_billetes_para_el_tren"
+ },
+ {
+  "id": "w24",
+  "category": "El viaje",
+  "level": "A1",
+  "word": "el coche",
+  "audio_key": "coche",
+  "sentence": "El coche es nuevo.",
+  "sentence_key": "el_coche_es_nuevo"
+ },
+ {
+  "id": "w084",
+  "category": "El viaje",
+  "level": "A1",
+  "word": "el aeropuerto",
+  "audio_key": "aeropuerto",
+  "sentence": "El aeropuerto está lejos.",
+  "sentence_key": "el_aeropuerto_esta_lejos"
+ },
+ {
+  "id": "w085",
+  "category": "El viaje",
+  "level": "A1",
+  "word": "la estación",
+  "audio_key": "estacion",
+  "sentence": "La estación está en el centro.",
+  "sentence_key": "la_estacion_esta_en_el_centro"
+ },
+ {
+  "id": "w086",
+  "category": "El viaje",
+  "level": "A1",
+  "word": "el pasaporte",
+  "audio_key": "pasaporte",
+  "sentence": "Aquí tiene mi pasaporte.",
+  "sentence_key": "aqui_tiene_mi_pasaporte"
+ },
+ {
+  "id": "w087",
+  "category": "El viaje",
+  "level": "A1",
+  "word": "el viaje",
+  "audio_key": "viaje",
+  "sentence": "El viaje fue muy largo.",
+  "sentence_key": "el_viaje_fue_muy_largo"
+ },
+ {
+  "id": "w088",
+  "category": "El viaje",
+  "level": "A1",
+  "word": "el autobús",
+  "audio_key": "autobus",
+  "sentence": "El autobús pasa cada diez minutos.",
+  "sentence_key": "el_autobus_pasa_cada_diez_minutos"
+ },
+ {
+  "id": "w089",
+  "category": "El viaje",
+  "level": "A1",
+  "word": "el taxi",
+  "audio_key": "taxi",
+  "sentence": "Vamos en taxi al hotel.",
+  "sentence_key": "vamos_en_taxi_al_hotel"
+ },
+ {
+  "id": "w090",
+  "category": "El viaje",
+  "level": "A1",
+  "word": "la habitación",
+  "audio_key": "habitacion",
+  "sentence": "La habitación tiene dos camas.",
+  "sentence_key": "la_habitacion_tiene_dos_camas"
+ },
+ {
+  "id": "w091",
+  "category": "El viaje",
+  "level": "A1",
+  "word": "la reserva",
+  "audio_key": "reserva",
+  "sentence": "Tengo una reserva a nombre de Ali.",
+  "sentence_key": "tengo_una_reserva_a_nombre_de_ali"
+ },
+ {
+  "id": "w092",
+  "category": "El viaje",
+  "level": "A1",
+  "word": "la frontera",
+  "audio_key": "frontera",
+  "sentence": "La frontera está cerrada.",
+  "sentence_key": "la_frontera_esta_cerrada"
+ },
+ {
+  "id": "w093",
+  "category": "El viaje",
+  "level": "A1",
+  "word": "el equipaje",
+  "audio_key": "equipaje",
+  "sentence": "Mi equipaje es ligero.",
+  "sentence_key": "mi_equipaje_es_ligero"
+ },
+ {
+  "id": "w094",
+  "category": "El viaje",
+  "level": "A1",
+  "word": "el vuelo",
+  "audio_key": "vuelo",
+  "sentence": "El vuelo sale a las seis.",
+  "sentence_key": "el_vuelo_sale_a_las_seis"
+ },
+ {
+  "id": "w095",
+  "category": "El viaje",
+  "level": "A1",
+  "word": "la llegada",
+  "audio_key": "llegada",
+  "sentence": "La llegada está prevista a las diez.",
+  "sentence_key": "la_llegada_esta_prevista_a_las_diez"
+ },
+ {
+  "id": "w096",
+  "category": "El viaje",
+  "level": "A1",
+  "word": "la salida",
+  "audio_key": "salida",
+  "sentence": "La salida es por la puerta cuatro.",
+  "sentence_key": "la_salida_es_por_la_puerta_cuatro"
+ },
+ {
+  "id": "w097",
+  "category": "El viaje",
+  "level": "A1",
+  "word": "el destino",
+  "audio_key": "destino",
+  "sentence": "Nuestro destino es Sevilla.",
+  "sentence_key": "nuestro_destino_es_sevilla"
+ },
+ {
+  "id": "w098",
+  "category": "El viaje",
+  "level": "A1",
+  "word": "la aduana",
+  "audio_key": "aduana",
+  "sentence": "Pasamos por la aduana.",
+  "sentence_key": "pasamos_por_la_aduana"
+ },
+ {
+  "id": "w099",
+  "category": "El viaje",
+  "level": "A1",
+  "word": "el asiento",
+  "audio_key": "asiento",
+  "sentence": "Mi asiento es el doce.",
+  "sentence_key": "mi_asiento_es_el_doce"
+ },
+ {
+  "id": "w100",
+  "category": "El viaje",
+  "level": "A1",
+  "word": "la guía",
+  "audio_key": "guia",
+  "sentence": "Compro una guía de la ciudad.",
+  "sentence_key": "compro_una_guia_de_la_ciudad"
+ },
+ {
+  "id": "w101",
+  "category": "El cuerpo",
+  "level": "A1",
+  "word": "la cabeza",
+  "audio_key": "cabeza",
+  "sentence": "Me duele la cabeza.",
+  "sentence_key": "me_duele_la_cabeza"
+ },
+ {
+  "id": "w102",
+  "category": "El cuerpo",
+  "level": "A1",
+  "word": "el pelo",
+  "audio_key": "pelo",
+  "sentence": "Tiene el pelo negro.",
+  "sentence_key": "tiene_el_pelo_negro"
+ },
+ {
+  "id": "w103",
+  "category": "El cuerpo",
+  "level": "A1",
+  "word": "el ojo",
+  "audio_key": "ojo",
+  "sentence": "Tengo los ojos verdes.",
+  "sentence_key": "tengo_los_ojos_verdes"
+ },
+ {
+  "id": "w104",
+  "category": "El cuerpo",
+  "level": "A1",
+  "word": "la nariz",
+  "audio_key": "nariz",
+  "sentence": "Me duele la nariz.",
+  "sentence_key": "me_duele_la_nariz"
+ },
+ {
+  "id": "w105",
+  "category": "El cuerpo",
+  "level": "A1",
+  "word": "la boca",
+  "audio_key": "boca",
+  "sentence": "Abre la boca, por favor.",
+  "sentence_key": "abre_la_boca_por_favor"
+ },
+ {
+  "id": "w106",
+  "category": "El cuerpo",
+  "level": "A1",
+  "word": "la oreja",
+  "audio_key": "oreja",
+  "sentence": "Me duelen las orejas.",
+  "sentence_key": "me_duelen_las_orejas"
+ },
+ {
+  "id": "w107",
+  "category": "El cuerpo",
+  "level": "A1",
+  "word": "el diente",
+  "audio_key": "diente",
+  "sentence": "Me lavo los dientes.",
+  "sentence_key": "me_lavo_los_dientes"
+ },
+ {
+  "id": "w108",
+  "category": "El cuerpo",
+  "level": "A1",
+  "word": "el cuello",
+  "audio_key": "cuello",
+  "sentence": "Tengo el cuello rígido.",
+  "sentence_key": "tengo_el_cuello_rigido"
+ },
+ {
+  "id": "w109",
+  "category": "El cuerpo",
+  "level": "A1",
+  "word": "el hombro",
+  "audio_key": "hombro",
+  "sentence": "Me duele el hombro.",
+  "sentence_key": "me_duele_el_hombro"
+ },
+ {
+  "id": "w110",
+  "category": "El cuerpo",
+  "level": "A1",
+  "word": "el brazo",
+  "audio_key": "brazo",
+  "sentence": "Levanta el brazo.",
+  "sentence_key": "levanta_el_brazo"
+ },
+ {
+  "id": "w111",
+  "category": "El cuerpo",
+  "level": "A1",
+  "word": "la mano",
+  "audio_key": "mano",
+  "sentence": "Dame la mano.",
+  "sentence_key": "dame_la_mano"
+ },
+ {
+  "id": "w112",
+  "category": "El cuerpo",
+  "level": "A1",
+  "word": "el dedo",
+  "audio_key": "dedo",
+  "sentence": "Me corté el dedo.",
+  "sentence_key": "me_corte_el_dedo"
+ },
+ {
+  "id": "w113",
+  "category": "El cuerpo",
+  "level": "A1",
+  "word": "la pierna",
+  "audio_key": "pierna",
+  "sentence": "Me duele la pierna.",
+  "sentence_key": "me_duele_la_pierna"
+ },
+ {
+  "id": "w114",
+  "category": "El cuerpo",
+  "level": "A1",
+  "word": "el pie",
+  "audio_key": "pie",
+  "sentence": "Me duelen los pies.",
+  "sentence_key": "me_duelen_los_pies"
+ },
+ {
+  "id": "w115",
+  "category": "El cuerpo",
+  "level": "A1",
+  "word": "la espalda",
+  "audio_key": "espalda",
+  "sentence": "Me duele la espalda.",
+  "sentence_key": "me_duele_la_espalda"
+ },
+ {
+  "id": "w116",
+  "category": "El cuerpo",
+  "level": "A1",
+  "word": "el corazón",
+  "audio_key": "corazon",
+  "sentence": "El corazón late rápido.",
+  "sentence_key": "el_corazon_late_rapido"
+ },
+ {
+  "id": "w117",
+  "category": "El cuerpo",
+  "level": "A1",
+  "word": "el estómago",
+  "audio_key": "estomago",
+  "sentence": "Tengo dolor de estómago.",
+  "sentence_key": "tengo_dolor_de_estomago"
+ },
+ {
+  "id": "w118",
+  "category": "El cuerpo",
+  "level": "A1",
+  "word": "la sangre",
+  "audio_key": "sangre",
+  "sentence": "La sangre es roja.",
+  "sentence_key": "la_sangre_es_roja"
+ },
+ {
+  "id": "w119",
+  "category": "El cuerpo",
+  "level": "A1",
+  "word": "el hueso",
+  "audio_key": "hueso",
+  "sentence": "El hueso es duro.",
+  "sentence_key": "el_hueso_es_duro"
+ },
+ {
+  "id": "w120",
+  "category": "El cuerpo",
+  "level": "A1",
+  "word": "la piel",
+  "audio_key": "piel",
+  "sentence": "Tiene la piel suave.",
+  "sentence_key": "tiene_la_piel_suave"
+ },
+ {
+  "id": "w121",
+  "category": "El cuerpo",
+  "level": "A1",
+  "word": "la cara",
+  "audio_key": "cara",
+  "sentence": "Tiene una cara bonita.",
+  "sentence_key": "tiene_una_cara_bonita"
+ },
+ {
+  "id": "w122",
+  "category": "El cuerpo",
+  "level": "A1",
+  "word": "el labio",
+  "audio_key": "labio",
+  "sentence": "Tiene los labios secos.",
+  "sentence_key": "tiene_los_labios_secos"
+ },
+ {
+  "id": "w123",
+  "category": "El cuerpo",
+  "level": "A1",
+  "word": "la lengua",
+  "audio_key": "lengua",
+  "sentence": "Me quemé la lengua.",
+  "sentence_key": "me_queme_la_lengua"
+ },
+ {
+  "id": "w124",
+  "category": "El cuerpo",
+  "level": "A1",
+  "word": "la rodilla",
+  "audio_key": "rodilla",
+  "sentence": "Me duele la rodilla.",
+  "sentence_key": "me_duele_la_rodilla"
+ },
+ {
+  "id": "w125",
+  "category": "El cuerpo",
+  "level": "A1",
+  "word": "el cuerpo",
+  "audio_key": "cuerpo",
+  "sentence": "El cuerpo necesita agua.",
+  "sentence_key": "el_cuerpo_necesita_agua"
+ },
+ {
+  "id": "w126",
+  "category": "El trabajo",
+  "level": "A1",
+  "word": "el trabajo",
+  "audio_key": "trabajo",
+  "sentence": "Tengo mucho trabajo hoy.",
+  "sentence_key": "tengo_mucho_trabajo_hoy"
+ },
+ {
+  "id": "w127",
+  "category": "El trabajo",
+  "level": "A1",
+  "word": "la oficina",
+  "audio_key": "oficina",
+  "sentence": "La oficina está en el tercer piso.",
+  "sentence_key": "la_oficina_esta_en_el_tercer_piso"
+ },
+ {
+  "id": "w128",
+  "category": "El trabajo",
+  "level": "A1",
+  "word": "el jefe",
+  "audio_key": "jefe",
+  "sentence": "El jefe llega a las nueve.",
+  "sentence_key": "el_jefe_llega_a_las_nueve"
+ },
+ {
+  "id": "w129",
+  "category": "El trabajo",
+  "level": "A1",
+  "word": "el compañero",
+  "audio_key": "companero",
+  "sentence": "Mi compañero es simpático.",
+  "sentence_key": "mi_companero_es_simpatico"
+ },
+ {
+  "id": "w130",
+  "category": "El trabajo",
+  "level": "A1",
+  "word": "el sueldo",
+  "audio_key": "sueldo",
+  "sentence": "El sueldo llega el día uno.",
+  "sentence_key": "el_sueldo_llega_el_dia_uno"
+ },
+ {
+  "id": "w131",
+  "category": "El trabajo",
+  "level": "A1",
+  "word": "la reunión",
+  "audio_key": "reunion",
+  "sentence": "La reunión es a las diez.",
+  "sentence_key": "la_reunion_es_a_las_diez"
+ },
+ {
+  "id": "w132",
+  "category": "El trabajo",
+  "level": "A1",
+  "word": "el ordenador",
+  "audio_key": "ordenador",
+  "sentence": "El ordenador es nuevo.",
+  "sentence_key": "el_ordenador_es_nuevo"
+ },
+ {
+  "id": "w133",
+  "category": "El trabajo",
+  "level": "A1",
+  "word": "el teléfono",
+  "audio_key": "telefono",
+  "sentence": "Mi teléfono no funciona.",
+  "sentence_key": "mi_telefono_no_funciona"
+ },
+ {
+  "id": "w134",
+  "category": "El trabajo",
+  "level": "A1",
+  "word": "el correo",
+  "audio_key": "correo",
+  "sentence": "Te mando un correo.",
+  "sentence_key": "te_mando_un_correo"
+ },
+ {
+  "id": "w135",
+  "category": "El trabajo",
+  "level": "A1",
+  "word": "el contrato",
+  "audio_key": "contrato",
+  "sentence": "Firmé el contrato ayer.",
+  "sentence_key": "firme_el_contrato_ayer"
+ },
+ {
+  "id": "w136",
+  "category": "El trabajo",
+  "level": "A1",
+  "word": "la empresa",
+  "audio_key": "empresa",
+  "sentence": "Trabajo en una empresa pequeña.",
+  "sentence_key": "trabajo_en_una_empresa_pequena"
+ },
+ {
+  "id": "w137",
+  "category": "El trabajo",
+  "level": "A1",
+  "word": "el proyecto",
+  "audio_key": "proyecto",
+  "sentence": "El proyecto termina en mayo.",
+  "sentence_key": "el_proyecto_termina_en_mayo"
+ },
+ {
+  "id": "w138",
+  "category": "El trabajo",
+  "level": "A1",
+  "word": "la tarea",
+  "audio_key": "tarea",
+  "sentence": "Tengo una tarea difícil.",
+  "sentence_key": "tengo_una_tarea_dificil"
+ },
+ {
+  "id": "w139",
+  "category": "El trabajo",
+  "level": "A1",
+  "word": "el horario",
+  "audio_key": "horario",
+  "sentence": "Mi horario es de ocho a cuatro.",
+  "sentence_key": "mi_horario_es_de_ocho_a_cuatro"
+ },
+ {
+  "id": "w140",
+  "category": "El trabajo",
+  "level": "A1",
+  "word": "el descanso",
+  "audio_key": "descanso",
+  "sentence": "Necesito un descanso.",
+  "sentence_key": "necesito_un_descanso"
+ },
+ {
+  "id": "w141",
+  "category": "El trabajo",
+  "level": "A1",
+  "word": "el empleado",
+  "audio_key": "empleado",
+  "sentence": "El empleado trabaja mucho.",
+  "sentence_key": "el_empleado_trabaja_mucho"
+ },
+ {
+  "id": "w142",
+  "category": "El trabajo",
+  "level": "A1",
+  "word": "el médico",
+  "audio_key": "medico",
+  "sentence": "El médico me vio ayer.",
+  "sentence_key": "el_medico_me_vio_ayer"
+ },
+ {
+  "id": "w143",
+  "category": "El trabajo",
+  "level": "A1",
+  "word": "el profesor",
+  "audio_key": "profesor",
+  "sentence": "El profesor explica bien.",
+  "sentence_key": "el_profesor_explica_bien"
+ },
+ {
+  "id": "w144",
+  "category": "El trabajo",
+  "level": "A1",
+  "word": "el ingeniero",
+  "audio_key": "ingeniero",
+  "sentence": "Mi hermano es ingeniero.",
+  "sentence_key": "mi_hermano_es_ingeniero"
+ },
+ {
+  "id": "w145",
+  "category": "El trabajo",
+  "level": "A1",
+  "word": "el abogado",
+  "audio_key": "abogado",
+  "sentence": "El abogado lee el contrato.",
+  "sentence_key": "el_abogado_lee_el_contrato"
+ },
+ {
+  "id": "w146",
+  "category": "El trabajo",
+  "level": "A1",
+  "word": "el cocinero",
+  "audio_key": "cocinero",
+  "sentence": "El cocinero prepara la cena.",
+  "sentence_key": "el_cocinero_prepara_la_cena"
+ },
+ {
+  "id": "w147",
+  "category": "El trabajo",
+  "level": "A1",
+  "word": "el conductor",
+  "audio_key": "conductor",
+  "sentence": "El conductor conoce la ciudad.",
+  "sentence_key": "el_conductor_conoce_la_ciudad"
+ },
+ {
+  "id": "w148",
+  "category": "El trabajo",
+  "level": "A1",
+  "word": "la fábrica",
+  "audio_key": "fabrica",
+  "sentence": "Trabaja en una fábrica.",
+  "sentence_key": "trabaja_en_una_fabrica"
+ },
+ {
+  "id": "w149",
+  "category": "El trabajo",
+  "level": "A1",
+  "word": "el banco",
+  "audio_key": "banco",
+  "sentence": "El banco abre a las ocho.",
+  "sentence_key": "el_banco_abre_a_las_ocho"
+ },
+ {
+  "id": "w150",
+  "category": "El trabajo",
+  "level": "A1",
+  "word": "la profesión",
+  "audio_key": "profesion",
+  "sentence": "¿Cuál es tu profesión?",
+  "sentence_key": "cual_es_tu_profesion"
+ },
+ {
+  "id": "w151",
+  "category": "La naturaleza",
+  "level": "A1",
+  "word": "el sol",
+  "audio_key": "sol",
+  "sentence": "El sol brilla hoy.",
+  "sentence_key": "el_sol_brilla_hoy"
+ },
+ {
+  "id": "w152",
+  "category": "La naturaleza",
+  "level": "A1",
+  "word": "la luna",
+  "audio_key": "luna",
+  "sentence": "La luna está llena.",
+  "sentence_key": "la_luna_esta_llena"
+ },
+ {
+  "id": "w153",
+  "category": "La naturaleza",
+  "level": "A1",
+  "word": "la estrella",
+  "audio_key": "estrella",
+  "sentence": "Hay muchas estrellas esta noche.",
+  "sentence_key": "hay_muchas_estrellas_esta_noche"
+ },
+ {
+  "id": "w154",
+  "category": "La naturaleza",
+  "level": "A1",
+  "word": "el cielo",
+  "audio_key": "cielo",
+  "sentence": "El cielo es azul.",
+  "sentence_key": "el_cielo_es_azul"
+ },
+ {
+  "id": "w155",
+  "category": "La naturaleza",
+  "level": "A1",
+  "word": "el mar",
+  "audio_key": "mar",
+  "sentence": "El mar está tranquilo.",
+  "sentence_key": "el_mar_esta_tranquilo"
+ },
+ {
+  "id": "w156",
+  "category": "La naturaleza",
+  "level": "A1",
+  "word": "la montaña",
+  "audio_key": "montana",
+  "sentence": "La montaña es alta.",
+  "sentence_key": "la_montana_es_alta"
+ },
+ {
+  "id": "w157",
+  "category": "La naturaleza",
+  "level": "A1",
+  "word": "el río",
+  "audio_key": "rio",
+  "sentence": "El río pasa por la ciudad.",
+  "sentence_key": "el_rio_pasa_por_la_ciudad"
+ },
+ {
+  "id": "w158",
+  "category": "La naturaleza",
+  "level": "A1",
+  "word": "el árbol",
+  "audio_key": "arbol",
+  "sentence": "El árbol es muy viejo.",
+  "sentence_key": "el_arbol_es_muy_viejo"
+ },
+ {
+  "id": "w159",
+  "category": "La naturaleza",
+  "level": "A1",
+  "word": "la flor",
+  "audio_key": "flor",
+  "sentence": "La flor huele bien.",
+  "sentence_key": "la_flor_huele_bien"
+ },
+ {
+  "id": "w160",
+  "category": "La naturaleza",
+  "level": "A1",
+  "word": "la hoja",
+  "audio_key": "hoja",
+  "sentence": "La hoja es verde.",
+  "sentence_key": "la_hoja_es_verde"
+ },
+ {
+  "id": "w161",
+  "category": "La naturaleza",
+  "level": "A1",
+  "word": "el fuego",
+  "audio_key": "fuego",
+  "sentence": "El fuego está encendido.",
+  "sentence_key": "el_fuego_esta_encendido"
+ },
+ {
+  "id": "w162",
+  "category": "La naturaleza",
+  "level": "A1",
+  "word": "el viento",
+  "audio_key": "viento",
+  "sentence": "Hace mucho viento.",
+  "sentence_key": "hace_mucho_viento"
+ },
+ {
+  "id": "w163",
+  "category": "La naturaleza",
+  "level": "A1",
+  "word": "la lluvia",
+  "audio_key": "lluvia",
+  "sentence": "La lluvia no para.",
+  "sentence_key": "la_lluvia_no_para"
+ },
+ {
+  "id": "w164",
+  "category": "La naturaleza",
+  "level": "A1",
+  "word": "la nieve",
+  "audio_key": "nieve",
+  "sentence": "La nieve cubre el pueblo.",
+  "sentence_key": "la_nieve_cubre_el_pueblo"
+ },
+ {
+  "id": "w165",
+  "category": "La naturaleza",
+  "level": "A1",
+  "word": "la nube",
+  "audio_key": "nube",
+  "sentence": "Hay nubes negras.",
+  "sentence_key": "hay_nubes_negras"
+ },
+ {
+  "id": "w166",
+  "category": "La naturaleza",
+  "level": "A1",
+  "word": "el bosque",
+  "audio_key": "bosque",
+  "sentence": "El bosque es oscuro.",
+  "sentence_key": "el_bosque_es_oscuro"
+ },
+ {
+  "id": "w167",
+  "category": "La naturaleza",
+  "level": "A1",
+  "word": "el desierto",
+  "audio_key": "desierto",
+  "sentence": "El desierto es seco.",
+  "sentence_key": "el_desierto_es_seco"
+ },
+ {
+  "id": "w168",
+  "category": "La naturaleza",
+  "level": "A1",
+  "word": "la isla",
+  "audio_key": "isla",
+  "sentence": "La isla es pequeña.",
+  "sentence_key": "la_isla_es_pequena"
+ },
+ {
+  "id": "w169",
+  "category": "La naturaleza",
+  "level": "A1",
+  "word": "el lago",
+  "audio_key": "lago",
+  "sentence": "El lago está helado.",
+  "sentence_key": "el_lago_esta_helado"
+ },
+ {
+  "id": "w170",
+  "category": "La naturaleza",
+  "level": "A1",
+  "word": "la arena",
+  "audio_key": "arena",
+  "sentence": "La arena está caliente.",
+  "sentence_key": "la_arena_esta_caliente"
+ },
+ {
+  "id": "w171",
+  "category": "La naturaleza",
+  "level": "A1",
+  "word": "la piedra",
+  "audio_key": "piedra",
+  "sentence": "La piedra es pesada.",
+  "sentence_key": "la_piedra_es_pesada"
+ },
+ {
+  "id": "w172",
+  "category": "La naturaleza",
+  "level": "A1",
+  "word": "el animal",
+  "audio_key": "animal",
+  "sentence": "Ese animal es grande.",
+  "sentence_key": "ese_animal_es_grande"
+ },
+ {
+  "id": "w173",
+  "category": "La naturaleza",
+  "level": "A1",
+  "word": "el pájaro",
+  "audio_key": "pajaro",
+  "sentence": "El pájaro canta.",
+  "sentence_key": "el_pajaro_canta"
+ },
+ {
+  "id": "w174",
+  "category": "La naturaleza",
+  "level": "A1",
+  "word": "el caballo",
+  "audio_key": "caballo",
+  "sentence": "El caballo corre rápido.",
+  "sentence_key": "el_caballo_corre_rapido"
+ },
+ {
+  "id": "w175",
+  "category": "La naturaleza",
+  "level": "A1",
+  "word": "la tierra",
+  "audio_key": "tierra",
+  "sentence": "La tierra es fértil.",
+  "sentence_key": "la_tierra_es_fertil"
+ },
+ {
+  "id": "w176",
+  "category": "Los sentimientos",
+  "level": "A1",
+  "word": "el amor",
+  "audio_key": "amor",
+  "sentence": "El amor es paciencia.",
+  "sentence_key": "el_amor_es_paciencia"
+ },
+ {
+  "id": "w177",
+  "category": "Los sentimientos",
+  "level": "A1",
+  "word": "la alegría",
+  "audio_key": "alegria",
+  "sentence": "Su alegría es contagiosa.",
+  "sentence_key": "su_alegria_es_contagiosa"
+ },
+ {
+  "id": "w178",
+  "category": "Los sentimientos",
+  "level": "A1",
+  "word": "la tristeza",
+  "audio_key": "tristeza",
+  "sentence": "Hay tristeza en sus ojos.",
+  "sentence_key": "hay_tristeza_en_sus_ojos"
+ },
+ {
+  "id": "w179",
+  "category": "Los sentimientos",
+  "level": "A1",
+  "word": "el miedo",
+  "audio_key": "miedo",
+  "sentence": "El miedo no ayuda.",
+  "sentence_key": "el_miedo_no_ayuda"
+ },
+ {
+  "id": "w180",
+  "category": "Los sentimientos",
+  "level": "A1",
+  "word": "el cansancio",
+  "audio_key": "cansancio",
+  "sentence": "El cansancio es normal.",
+  "sentence_key": "el_cansancio_es_normal"
+ },
+ {
+  "id": "w181",
+  "category": "Los sentimientos",
+  "level": "A1",
+  "word": "el hambre",
+  "audio_key": "hambre",
+  "sentence": "Tengo mucha hambre.",
+  "sentence_key": "tengo_mucha_hambre"
+ },
+ {
+  "id": "w182",
+  "category": "Los sentimientos",
+  "level": "A1",
+  "word": "la sed",
+  "audio_key": "sed",
+  "sentence": "Tengo sed.",
+  "sentence_key": "tengo_sed"
+ },
+ {
+  "id": "w183",
+  "category": "Los sentimientos",
+  "level": "A1",
+  "word": "el dolor",
+  "audio_key": "dolor",
+  "sentence": "El dolor pasa.",
+  "sentence_key": "el_dolor_pasa"
+ },
+ {
+  "id": "w184",
+  "category": "Los sentimientos",
+  "level": "A1",
+  "word": "la sorpresa",
+  "audio_key": "sorpresa",
+  "sentence": "Fue una sorpresa bonita.",
+  "sentence_key": "fue_una_sorpresa_bonita"
+ },
+ {
+  "id": "w185",
+  "category": "Los sentimientos",
+  "level": "A1",
+  "word": "la rabia",
+  "audio_key": "rabia",
+  "sentence": "La rabia no resuelve nada.",
+  "sentence_key": "la_rabia_no_resuelve_nada"
+ },
+ {
+  "id": "w186",
+  "category": "Los sentimientos",
+  "level": "A1",
+  "word": "la esperanza",
+  "audio_key": "esperanza",
+  "sentence": "Tengo esperanza.",
+  "sentence_key": "tengo_esperanza"
+ },
+ {
+  "id": "w187",
+  "category": "Los sentimientos",
+  "level": "A1",
+  "word": "la vergüenza",
+  "audio_key": "verguenza",
+  "sentence": "Me da vergüenza hablar.",
+  "sentence_key": "me_da_verguenza_hablar"
+ },
+ {
+  "id": "w188",
+  "category": "Los sentimientos",
+  "level": "A1",
+  "word": "el sueño",
+  "audio_key": "sueno",
+  "sentence": "Necesito dormir.",
+  "sentence_key": "necesito_dormir"
+ },
+ {
+  "id": "w189",
+  "category": "Los sentimientos",
+  "level": "A1",
+  "word": "la risa",
+  "audio_key": "risa",
+  "sentence": "La risa es buena.",
+  "sentence_key": "la_risa_es_buena"
+ },
+ {
+  "id": "w190",
+  "category": "Los sentimientos",
+  "level": "A1",
+  "word": "el abrazo",
+  "audio_key": "abrazo",
+  "sentence": "Un abrazo fuerte.",
+  "sentence_key": "un_abrazo_fuerte"
+ },
+ {
+  "id": "w191",
+  "category": "Los sentimientos",
+  "level": "A1",
+  "word": "el beso",
+  "audio_key": "beso",
+  "sentence": "Le dio un beso.",
+  "sentence_key": "le_dio_un_beso"
+ },
+ {
+  "id": "w192",
+  "category": "Los sentimientos",
+  "level": "A1",
+  "word": "la amistad",
+  "audio_key": "amistad",
+  "sentence": "La amistad es un tesoro.",
+  "sentence_key": "la_amistad_es_un_tesoro"
+ },
+ {
+  "id": "w193",
+  "category": "Los sentimientos",
+  "level": "A1",
+  "word": "el cariño",
+  "audio_key": "carino",
+  "sentence": "Habla con cariño.",
+  "sentence_key": "habla_con_carino"
+ },
+ {
+  "id": "w194",
+  "category": "Los sentimientos",
+  "level": "A1",
+  "word": "la calma",
+  "audio_key": "calma",
+  "sentence": "Necesito calma.",
+  "sentence_key": "necesito_calma"
+ },
+ {
+  "id": "w195",
+  "category": "Los sentimientos",
+  "level": "A1",
+  "word": "el estrés",
+  "audio_key": "estres",
+  "sentence": "El estrés me cansa.",
+  "sentence_key": "el_estres_me_cansa"
+ },
+ {
+  "id": "w196",
+  "category": "Los sentimientos",
+  "level": "A1",
+  "word": "contento",
+  "audio_key": "contento",
+  "sentence": "Estoy contento hoy.",
+  "sentence_key": "estoy_contento_hoy"
+ },
+ {
+  "id": "w197",
+  "category": "Los sentimientos",
+  "level": "A1",
+  "word": "triste",
+  "audio_key": "triste",
+  "sentence": "Está triste.",
+  "sentence_key": "esta_triste"
+ },
+ {
+  "id": "w198",
+  "category": "Los sentimientos",
+  "level": "A1",
+  "word": "cansado",
+  "audio_key": "cansado",
+  "sentence": "Estoy cansado.",
+  "sentence_key": "estoy_cansado"
+ },
+ {
+  "id": "w199",
+  "category": "Los sentimientos",
+  "level": "A1",
+  "word": "enfadado",
+  "audio_key": "enfadado",
+  "sentence": "Está enfadado conmigo.",
+  "sentence_key": "esta_enfadado_conmigo"
+ },
+ {
+  "id": "w200",
+  "category": "Los sentimientos",
+  "level": "A1",
+  "word": "nervioso",
+  "audio_key": "nervioso",
+  "sentence": "Estoy nervioso por el examen.",
+  "sentence_key": "estoy_nervioso_por_el_examen"
+ },
+ {
+  "id": "w201",
+  "category": "El tiempo",
+  "level": "A1",
+  "word": "el día",
+  "audio_key": "dia",
+  "sentence": "El día es largo.",
+  "sentence_key": "el_dia_es_largo"
+ },
+ {
+  "id": "w202",
+  "category": "El tiempo",
+  "level": "A1",
+  "word": "la noche",
+  "audio_key": "noche",
+  "sentence": "La noche es tranquila.",
+  "sentence_key": "la_noche_es_tranquila"
+ },
+ {
+  "id": "w203",
+  "category": "El tiempo",
+  "level": "A1",
+  "word": "la mañana",
+  "audio_key": "manana",
+  "sentence": "Trabajo por la mañana.",
+  "sentence_key": "trabajo_por_la_manana"
+ },
+ {
+  "id": "w204",
+  "category": "El tiempo",
+  "level": "A1",
+  "word": "la tarde",
+  "audio_key": "tarde",
+  "sentence": "Vamos por la tarde.",
+  "sentence_key": "vamos_por_la_tarde"
+ },
+ {
+  "id": "w205",
+  "category": "El tiempo",
+  "level": "A1",
+  "word": "la hora",
+  "audio_key": "hora",
+  "sentence": "¿Qué hora es?",
+  "sentence_key": "que_hora_es"
+ },
+ {
+  "id": "w206",
+  "category": "El tiempo",
+  "level": "A1",
+  "word": "el minuto",
+  "audio_key": "minuto",
+  "sentence": "Espera un minuto.",
+  "sentence_key": "espera_un_minuto"
+ },
+ {
+  "id": "w207",
+  "category": "El tiempo",
+  "level": "A1",
+  "word": "la semana",
+  "audio_key": "semana",
+  "sentence": "La semana pasa rápido.",
+  "sentence_key": "la_semana_pasa_rapido"
+ },
+ {
+  "id": "w208",
+  "category": "El tiempo",
+  "level": "A1",
+  "word": "el mes",
+  "audio_key": "mes",
+  "sentence": "Este mes es difícil.",
+  "sentence_key": "este_mes_es_dificil"
+ },
+ {
+  "id": "w209",
+  "category": "El tiempo",
+  "level": "A1",
+  "word": "el año",
+  "audio_key": "ano",
+  "sentence": "El año nuevo empieza hoy.",
+  "sentence_key": "el_ano_nuevo_empieza_hoy"
+ },
+ {
+  "id": "w210",
+  "category": "El tiempo",
+  "level": "A1",
+  "word": "hoy",
+  "audio_key": "hoy",
+  "sentence": "Hoy es martes.",
+  "sentence_key": "hoy_es_martes"
+ },
+ {
+  "id": "w211",
+  "category": "El tiempo",
+  "level": "A1",
+  "word": "mañana",
+  "audio_key": "manana",
+  "sentence": "Mañana es fiesta.",
+  "sentence_key": "manana_es_fiesta"
+ },
+ {
+  "id": "w212",
+  "category": "El tiempo",
+  "level": "A1",
+  "word": "ayer",
+  "audio_key": "ayer",
+  "sentence": "Ayer llovió.",
+  "sentence_key": "ayer_llovio"
+ },
+ {
+  "id": "w213",
+  "category": "El tiempo",
+  "level": "A1",
+  "word": "ahora",
+  "audio_key": "ahora",
+  "sentence": "Ahora no puedo.",
+  "sentence_key": "ahora_no_puedo"
+ },
+ {
+  "id": "w214",
+  "category": "El tiempo",
+  "level": "A1",
+  "word": "siempre",
+  "audio_key": "siempre",
+  "sentence": "Siempre bebo café.",
+  "sentence_key": "siempre_bebo_cafe"
+ },
+ {
+  "id": "w215",
+  "category": "El tiempo",
+  "level": "A1",
+  "word": "nunca",
+  "audio_key": "nunca",
+  "sentence": "Nunca llego tarde.",
+  "sentence_key": "nunca_llego_tarde"
+ },
+ {
+  "id": "w216",
+  "category": "El tiempo",
+  "level": "A1",
+  "word": "el lunes",
+  "audio_key": "lunes",
+  "sentence": "El lunes empiezo el curso.",
+  "sentence_key": "el_lunes_empiezo_el_curso"
+ },
+ {
+  "id": "w217",
+  "category": "El tiempo",
+  "level": "A1",
+  "word": "el martes",
+  "audio_key": "martes",
+  "sentence": "El martes tengo clase.",
+  "sentence_key": "el_martes_tengo_clase"
+ },
+ {
+  "id": "w218",
+  "category": "El tiempo",
+  "level": "A1",
+  "word": "el miércoles",
+  "audio_key": "miercoles",
+  "sentence": "El miércoles es mi día libre.",
+  "sentence_key": "el_miercoles_es_mi_dia_libre"
+ },
+ {
+  "id": "w219",
+  "category": "El tiempo",
+  "level": "A1",
+  "word": "el jueves",
+  "audio_key": "jueves",
+  "sentence": "El jueves viajo.",
+  "sentence_key": "el_jueves_viajo"
+ },
+ {
+  "id": "w220",
+  "category": "El tiempo",
+  "level": "A1",
+  "word": "el viernes",
+  "audio_key": "viernes",
+  "sentence": "El viernes descanso.",
+  "sentence_key": "el_viernes_descanso"
+ },
+ {
+  "id": "w221",
+  "category": "El tiempo",
+  "level": "A1",
+  "word": "el sábado",
+  "audio_key": "sabado",
+  "sentence": "El sábado voy al mercado.",
+  "sentence_key": "el_sabado_voy_al_mercado"
+ },
+ {
+  "id": "w222",
+  "category": "El tiempo",
+  "level": "A1",
+  "word": "el domingo",
+  "audio_key": "domingo",
+  "sentence": "El domingo veo a mi familia.",
+  "sentence_key": "el_domingo_veo_a_mi_familia"
+ },
+ {
+  "id": "w223",
+  "category": "El tiempo",
+  "level": "A1",
+  "word": "el verano",
+  "audio_key": "verano",
+  "sentence": "El verano es caluroso.",
+  "sentence_key": "el_verano_es_caluroso"
+ },
+ {
+  "id": "w224",
+  "category": "El tiempo",
+  "level": "A1",
+  "word": "el invierno",
+  "audio_key": "invierno",
+  "sentence": "El invierno es frío.",
+  "sentence_key": "el_invierno_es_frio"
+ },
+ {
+  "id": "w225",
+  "category": "El tiempo",
+  "level": "A1",
+  "word": "la fecha",
+  "audio_key": "fecha",
+  "sentence": "¿Cuál es la fecha de hoy?",
+  "sentence_key": "cual_es_la_fecha_de_hoy"
+ },
+ {
+  "id": "w226",
+  "category": "La ropa",
+  "level": "A1",
+  "word": "la ropa",
+  "audio_key": "ropa",
+  "sentence": "La ropa está limpia.",
+  "sentence_key": "la_ropa_esta_limpia"
+ },
+ {
+  "id": "w227",
+  "category": "La ropa",
+  "level": "A1",
+  "word": "la camisa",
+  "audio_key": "camisa",
+  "sentence": "La camisa es blanca.",
+  "sentence_key": "la_camisa_es_blanca"
+ },
+ {
+  "id": "w228",
+  "category": "La ropa",
+  "level": "A1",
+  "word": "la camiseta",
+  "audio_key": "camiseta",
+  "sentence": "Llevo una camiseta azul.",
+  "sentence_key": "llevo_una_camiseta_azul"
+ },
+ {
+  "id": "w229",
+  "category": "La ropa",
+  "level": "A1",
+  "word": "el pantalón",
+  "audio_key": "pantalon",
+  "sentence": "El pantalón es negro.",
+  "sentence_key": "el_pantalon_es_negro"
+ },
+ {
+  "id": "w230",
+  "category": "La ropa",
+  "level": "A1",
+  "word": "el vestido",
+  "audio_key": "vestido",
+  "sentence": "El vestido es elegante.",
+  "sentence_key": "el_vestido_es_elegante"
+ },
+ {
+  "id": "w231",
+  "category": "La ropa",
+  "level": "A1",
+  "word": "la falda",
+  "audio_key": "falda",
+  "sentence": "La falda es corta.",
+  "sentence_key": "la_falda_es_corta"
+ },
+ {
+  "id": "w232",
+  "category": "La ropa",
+  "level": "A1",
+  "word": "los zapatos",
+  "audio_key": "zapatos",
+  "sentence": "Los zapatos son nuevos.",
+  "sentence_key": "los_zapatos_son_nuevos"
+ },
+ {
+  "id": "w233",
+  "category": "La ropa",
+  "level": "A1",
+  "word": "los calcetines",
+  "audio_key": "calcetines",
+  "sentence": "Necesito calcetines.",
+  "sentence_key": "necesito_calcetines"
+ },
+ {
+  "id": "w234",
+  "category": "La ropa",
+  "level": "A1",
+  "word": "la chaqueta",
+  "audio_key": "chaqueta",
+  "sentence": "Ponte la chaqueta.",
+  "sentence_key": "ponte_la_chaqueta"
+ },
+ {
+  "id": "w235",
+  "category": "La ropa",
+  "level": "A1",
+  "word": "el abrigo",
+  "audio_key": "abrigo",
+  "sentence": "El abrigo es de lana.",
+  "sentence_key": "el_abrigo_es_de_lana"
+ },
+ {
+  "id": "w236",
+  "category": "La ropa",
+  "level": "A1",
+  "word": "el jersey",
+  "audio_key": "jersey",
+  "sentence": "El jersey es suave.",
+  "sentence_key": "el_jersey_es_suave"
+ },
+ {
+  "id": "w237",
+  "category": "La ropa",
+  "level": "A1",
+  "word": "el sombrero",
+  "audio_key": "sombrero",
+  "sentence": "El sombrero es grande.",
+  "sentence_key": "el_sombrero_es_grande"
+ },
+ {
+  "id": "w238",
+  "category": "La ropa",
+  "level": "A1",
+  "word": "la bufanda",
+  "audio_key": "bufanda",
+  "sentence": "La bufanda abriga.",
+  "sentence_key": "la_bufanda_abriga"
+ },
+ {
+  "id": "w239",
+  "category": "La ropa",
+  "level": "A1",
+  "word": "los guantes",
+  "audio_key": "guantes",
+  "sentence": "Perdí los guantes.",
+  "sentence_key": "perdi_los_guantes"
+ },
+ {
+  "id": "w240",
+  "category": "La ropa",
+  "level": "A1",
+  "word": "el bolso",
+  "audio_key": "bolso",
+  "sentence": "El bolso es pequeño.",
+  "sentence_key": "el_bolso_es_pequeno"
+ },
+ {
+  "id": "w241",
+  "category": "La ropa",
+  "level": "A1",
+  "word": "el cinturón",
+  "audio_key": "cinturon",
+  "sentence": "El cinturón es de cuero.",
+  "sentence_key": "el_cinturon_es_de_cuero"
+ },
+ {
+  "id": "w242",
+  "category": "La ropa",
+  "level": "A1",
+  "word": "la corbata",
+  "audio_key": "corbata",
+  "sentence": "La corbata es azul.",
+  "sentence_key": "la_corbata_es_azul"
+ },
+ {
+  "id": "w243",
+  "category": "La ropa",
+  "level": "A1",
+  "word": "la gorra",
+  "audio_key": "gorra",
+  "sentence": "Lleva una gorra.",
+  "sentence_key": "lleva_una_gorra"
+ },
+ {
+  "id": "w244",
+  "category": "La ropa",
+  "level": "A1",
+  "word": "las gafas",
+  "audio_key": "gafas",
+  "sentence": "Mis gafas están rotas.",
+  "sentence_key": "mis_gafas_estan_rotas"
+ },
+ {
+  "id": "w245",
+  "category": "La ropa",
+  "level": "A1",
+  "word": "el reloj",
+  "audio_key": "reloj",
+  "sentence": "El reloj es caro.",
+  "sentence_key": "el_reloj_es_caro"
+ },
+ {
+  "id": "w246",
+  "category": "La ropa",
+  "level": "A1",
+  "word": "el pijama",
+  "audio_key": "pijama",
+  "sentence": "Duermo con pijama.",
+  "sentence_key": "duermo_con_pijama"
+ },
+ {
+  "id": "w247",
+  "category": "La ropa",
+  "level": "A1",
+  "word": "el traje",
+  "audio_key": "traje",
+  "sentence": "El traje es gris.",
+  "sentence_key": "el_traje_es_gris"
+ },
+ {
+  "id": "w248",
+  "category": "La ropa",
+  "level": "A1",
+  "word": "el anillo",
+  "audio_key": "anillo",
+  "sentence": "El anillo es de oro.",
+  "sentence_key": "el_anillo_es_de_oro"
+ },
+ {
+  "id": "w249",
+  "category": "La ropa",
+  "level": "A1",
+  "word": "la talla",
+  "audio_key": "talla",
+  "sentence": "¿Qué talla usa?",
+  "sentence_key": "que_talla_usa"
+ },
+ {
+  "id": "w250",
+  "category": "La ropa",
+  "level": "A1",
+  "word": "las botas",
+  "audio_key": "botas",
+  "sentence": "Las botas son de cuero.",
+  "sentence_key": "las_botas_son_de_cuero"
+ },
+ {
+  "id": "w251",
+  "category": "La ciudad",
+  "level": "A1",
+  "word": "la ciudad",
+  "audio_key": "ciudad",
+  "sentence": "La ciudad es grande.",
+  "sentence_key": "la_ciudad_es_grande"
+ },
+ {
+  "id": "w252",
+  "category": "La ciudad",
+  "level": "A1",
+  "word": "la calle",
+  "audio_key": "calle",
+  "sentence": "La calle está vacía.",
+  "sentence_key": "la_calle_esta_vacia"
+ },
+ {
+  "id": "w253",
+  "category": "La ciudad",
+  "level": "A1",
+  "word": "la plaza",
+  "audio_key": "plaza",
+  "sentence": "Nos vemos en la plaza.",
+  "sentence_key": "nos_vemos_en_la_plaza"
+ },
+ {
+  "id": "w254",
+  "category": "La ciudad",
+  "level": "A1",
+  "word": "el parque",
+  "audio_key": "parque",
+  "sentence": "Los niños juegan en el parque.",
+  "sentence_key": "los_ninos_juegan_en_el_parque"
+ },
+ {
+  "id": "w255",
+  "category": "La ciudad",
+  "level": "A1",
+  "word": "la escuela",
+  "audio_key": "escuela",
+  "sentence": "La escuela abre a las ocho.",
+  "sentence_key": "la_escuela_abre_a_las_ocho"
+ },
+ {
+  "id": "w256",
+  "category": "La ciudad",
+  "level": "A1",
+  "word": "el hospital",
+  "audio_key": "hospital",
+  "sentence": "El hospital está cerca.",
+  "sentence_key": "el_hospital_esta_cerca"
+ },
+ {
+  "id": "w257",
+  "category": "La ciudad",
+  "level": "A1",
+  "word": "la farmacia",
+  "audio_key": "farmacia",
+  "sentence": "La farmacia está abierta.",
+  "sentence_key": "la_farmacia_esta_abierta"
+ },
+ {
+  "id": "w258",
+  "category": "La ciudad",
+  "level": "A1",
+  "word": "el restaurante",
+  "audio_key": "restaurante",
+  "sentence": "El restaurante es bueno.",
+  "sentence_key": "el_restaurante_es_bueno"
+ },
+ {
+  "id": "w259",
+  "category": "La ciudad",
+  "level": "A1",
+  "word": "la mezquita",
+  "audio_key": "mezquita",
+  "sentence": "La mezquita es antigua.",
+  "sentence_key": "la_mezquita_es_antigua"
+ },
+ {
+  "id": "w260",
+  "category": "La ciudad",
+  "level": "A1",
+  "word": "la iglesia",
+  "audio_key": "iglesia",
+  "sentence": "La iglesia está en el centro.",
+  "sentence_key": "la_iglesia_esta_en_el_centro"
+ },
+ {
+  "id": "w261",
+  "category": "La ciudad",
+  "level": "A1",
+  "word": "el museo",
+  "audio_key": "museo",
+  "sentence": "El museo cierra a las seis.",
+  "sentence_key": "el_museo_cierra_a_las_seis"
+ },
+ {
+  "id": "w262",
+  "category": "La ciudad",
+  "level": "A1",
+  "word": "el teatro",
+  "audio_key": "teatro",
+  "sentence": "El teatro está lleno.",
+  "sentence_key": "el_teatro_esta_lleno"
+ },
+ {
+  "id": "w263",
+  "category": "La ciudad",
+  "level": "A1",
+  "word": "el cine",
+  "audio_key": "cine",
+  "sentence": "Vamos al cine el viernes.",
+  "sentence_key": "vamos_al_cine_el_viernes"
+ },
+ {
+  "id": "w264",
+  "category": "La ciudad",
+  "level": "A1",
+  "word": "la biblioteca",
+  "audio_key": "biblioteca",
+  "sentence": "Estudio en la biblioteca.",
+  "sentence_key": "estudio_en_la_biblioteca"
+ },
+ {
+  "id": "w265",
+  "category": "La ciudad",
+  "level": "A1",
+  "word": "el supermercado",
+  "audio_key": "supermercado",
+  "sentence": "Compro en el supermercado.",
+  "sentence_key": "compro_en_el_supermercado"
+ },
+ {
+  "id": "w266",
+  "category": "La ciudad",
+  "level": "A1",
+  "word": "la comisaría",
+  "audio_key": "comisaria",
+  "sentence": "La comisaría está allí.",
+  "sentence_key": "la_comisaria_esta_alli"
+ },
+ {
+  "id": "w267",
+  "category": "La ciudad",
+  "level": "A1",
+  "word": "el puente",
+  "audio_key": "puente",
+  "sentence": "Cruzamos el puente.",
+  "sentence_key": "cruzamos_el_puente"
+ },
+ {
+  "id": "w268",
+  "category": "La ciudad",
+  "level": "A1",
+  "word": "el semáforo",
+  "audio_key": "semaforo",
+  "sentence": "Espera en el semáforo.",
+  "sentence_key": "espera_en_el_semaforo"
+ },
+ {
+  "id": "w269",
+  "category": "La ciudad",
+  "level": "A1",
+  "word": "el edificio",
+  "audio_key": "edificio",
+  "sentence": "El edificio es alto.",
+  "sentence_key": "el_edificio_es_alto"
+ },
+ {
+  "id": "w270",
+  "category": "La ciudad",
+  "level": "A1",
+  "word": "el barrio",
+  "audio_key": "barrio",
+  "sentence": "Mi barrio es tranquilo.",
+  "sentence_key": "mi_barrio_es_tranquilo"
+ },
+ {
+  "id": "w271",
+  "category": "La ciudad",
+  "level": "A1",
+  "word": "el centro",
+  "audio_key": "centro",
+  "sentence": "Vivo en el centro.",
+  "sentence_key": "vivo_en_el_centro"
+ },
+ {
+  "id": "w272",
+  "category": "La ciudad",
+  "level": "A1",
+  "word": "la esquina",
+  "audio_key": "esquina",
+  "sentence": "La tienda está en la esquina.",
+  "sentence_key": "la_tienda_esta_en_la_esquina"
+ },
+ {
+  "id": "w273",
+  "category": "La ciudad",
+  "level": "A1",
+  "word": "el aparcamiento",
+  "audio_key": "aparcamiento",
+  "sentence": "El aparcamiento está lleno.",
+  "sentence_key": "el_aparcamiento_esta_lleno"
+ },
+ {
+  "id": "w274",
+  "category": "La ciudad",
+  "level": "A1",
+  "word": "la gasolinera",
+  "audio_key": "gasolinera",
+  "sentence": "Paramos en la gasolinera.",
+  "sentence_key": "paramos_en_la_gasolinera"
+ },
+ {
+  "id": "w275",
+  "category": "La ciudad",
+  "level": "A1",
+  "word": "el ayuntamiento",
+  "audio_key": "ayuntamiento",
+  "sentence": "El ayuntamiento está en la plaza.",
+  "sentence_key": "el_ayuntamiento_esta_en_la_plaza"
+ },
+ {
+  "id": "w276",
+  "category": "Los verbos",
+  "level": "A1",
+  "word": "ser",
+  "audio_key": "ser",
+  "sentence": "Yo soy egipcio.",
+  "sentence_key": "yo_soy_egipcio"
+ },
+ {
+  "id": "w277",
+  "category": "Los verbos",
+  "level": "A1",
+  "word": "estar",
+  "audio_key": "estar",
+  "sentence": "Estoy cansado.",
+  "sentence_key": "estoy_cansado"
+ },
+ {
+  "id": "w278",
+  "category": "Los verbos",
+  "level": "A1",
+  "word": "tener",
+  "audio_key": "tener",
+  "sentence": "Tengo dos hermanos.",
+  "sentence_key": "tengo_dos_hermanos"
+ },
+ {
+  "id": "w279",
+  "category": "Los verbos",
+  "level": "A1",
+  "word": "hacer",
+  "audio_key": "hacer",
+  "sentence": "Hago la comida.",
+  "sentence_key": "hago_la_comida"
+ },
+ {
+  "id": "w280",
+  "category": "Los verbos",
+  "level": "A1",
+  "word": "ir",
+  "audio_key": "ir",
+  "sentence": "Voy al trabajo.",
+  "sentence_key": "voy_al_trabajo"
+ },
+ {
+  "id": "w281",
+  "category": "Los verbos",
+  "level": "A1",
+  "word": "venir",
+  "audio_key": "venir",
+  "sentence": "Ven aquí, por favor.",
+  "sentence_key": "ven_aqui_por_favor"
+ },
+ {
+  "id": "w282",
+  "category": "Los verbos",
+  "level": "A1",
+  "word": "comer",
+  "audio_key": "comer",
+  "sentence": "Como una manzana.",
+  "sentence_key": "como_una_manzana"
+ },
+ {
+  "id": "w283",
+  "category": "Los verbos",
+  "level": "A1",
+  "word": "beber",
+  "audio_key": "beber",
+  "sentence": "Bebo mucha agua.",
+  "sentence_key": "bebo_mucha_agua"
+ },
+ {
+  "id": "w284",
+  "category": "Los verbos",
+  "level": "A1",
+  "word": "hablar",
+  "audio_key": "hablar",
+  "sentence": "Hablo un poco de español.",
+  "sentence_key": "hablo_un_poco_de_espanol"
+ },
+ {
+  "id": "w285",
+  "category": "Los verbos",
+  "level": "A1",
+  "word": "escuchar",
+  "audio_key": "escuchar",
+  "sentence": "Escucho música.",
+  "sentence_key": "escucho_musica"
+ },
+ {
+  "id": "w286",
+  "category": "Los verbos",
+  "level": "A1",
+  "word": "ver",
+  "audio_key": "ver",
+  "sentence": "Veo la tele.",
+  "sentence_key": "veo_la_tele"
+ },
+ {
+  "id": "w287",
+  "category": "Los verbos",
+  "level": "A1",
+  "word": "querer",
+  "audio_key": "querer",
+  "sentence": "Quiero un café.",
+  "sentence_key": "quiero_un_cafe"
+ },
+ {
+  "id": "w288",
+  "category": "Los verbos",
+  "level": "A1",
+  "word": "poder",
+  "audio_key": "poder",
+  "sentence": "No puedo hoy.",
+  "sentence_key": "no_puedo_hoy"
+ },
+ {
+  "id": "w289",
+  "category": "Los verbos",
+  "level": "A1",
+  "word": "saber",
+  "audio_key": "saber",
+  "sentence": "No sé la respuesta.",
+  "sentence_key": "no_se_la_respuesta"
+ },
+ {
+  "id": "w290",
+  "category": "Los verbos",
+  "level": "A1",
+  "word": "comprar",
+  "audio_key": "comprar",
+  "sentence": "Compro pan cada día.",
+  "sentence_key": "compro_pan_cada_dia"
+ },
+ {
+  "id": "w291",
+  "category": "Los verbos",
+  "level": "A1",
+  "word": "trabajar",
+  "audio_key": "trabajar",
+  "sentence": "Trabajo en casa.",
+  "sentence_key": "trabajo_en_casa"
+ },
+ {
+  "id": "w292",
+  "category": "Los verbos",
+  "level": "A1",
+  "word": "vivir",
+  "audio_key": "vivir",
+  "sentence": "Vivo en El Cairo.",
+  "sentence_key": "vivo_en_el_cairo"
+ },
+ {
+  "id": "w293",
+  "category": "Los verbos",
+  "level": "A1",
+  "word": "dormir",
+  "audio_key": "dormir",
+  "sentence": "Duermo ocho horas.",
+  "sentence_key": "duermo_ocho_horas"
+ },
+ {
+  "id": "w294",
+  "category": "Los verbos",
+  "level": "A1",
+  "word": "leer",
+  "audio_key": "leer",
+  "sentence": "Leo un libro.",
+  "sentence_key": "leo_un_libro"
+ },
+ {
+  "id": "w295",
+  "category": "Los verbos",
+  "level": "A1",
+  "word": "escribir",
+  "audio_key": "escribir",
+  "sentence": "Escribo una carta.",
+  "sentence_key": "escribo_una_carta"
+ },
+ {
+  "id": "w296",
+  "category": "Los verbos",
+  "level": "A1",
+  "word": "abrir",
+  "audio_key": "abrir",
+  "sentence": "Abre la puerta.",
+  "sentence_key": "abre_la_puerta"
+ },
+ {
+  "id": "w297",
+  "category": "Los verbos",
+  "level": "A1",
+  "word": "cerrar",
+  "audio_key": "cerrar",
+  "sentence": "Cierra la ventana.",
+  "sentence_key": "cierra_la_ventana"
+ },
+ {
+  "id": "w298",
+  "category": "Los verbos",
+  "level": "A1",
+  "word": "caminar",
+  "audio_key": "caminar",
+  "sentence": "Camino por el parque.",
+  "sentence_key": "camino_por_el_parque"
+ },
+ {
+  "id": "w299",
+  "category": "Los verbos",
+  "level": "A1",
+  "word": "viajar",
+  "audio_key": "viajar",
+  "sentence": "Viajo en verano.",
+  "sentence_key": "viajo_en_verano"
+ },
+ {
+  "id": "w300",
+  "category": "Los verbos",
+  "level": "A1",
+  "word": "aprender",
+  "audio_key": "aprender",
+  "sentence": "Aprendo español.",
+  "sentence_key": "aprendo_espanol"
+ },
+ {
+  "id": "w326",
+  "category": "Los animales",
+  "level": "A2",
+  "word": "el perro",
+  "audio_key": "perro",
+  "sentence": "El perro juega en el jardín.",
+  "sentence_key": "el_perro_juega_en_el_jardin"
+ },
+ {
+  "id": "w327",
+  "category": "Los animales",
+  "level": "A2",
+  "word": "el gato",
+  "audio_key": "gato",
+  "sentence": "El gato duerme en la silla.",
+  "sentence_key": "el_gato_duerme_en_la_silla"
+ },
+ {
+  "id": "w328",
+  "category": "Los animales",
+  "level": "A2",
+  "word": "la jirafa",
+  "audio_key": "jirafa",
+  "sentence": "La jirafa tiene el cuello largo.",
+  "sentence_key": "la_jirafa_tiene_el_cuello_largo"
+ },
+ {
+  "id": "w329",
+  "category": "Los animales",
+  "level": "A2",
+  "word": "el pingüino",
+  "audio_key": "pinguino",
+  "sentence": "El pingüino vive en el hielo.",
+  "sentence_key": "el_pinguino_vive_en_el_hielo"
+ },
+ {
+  "id": "w330",
+  "category": "Los animales",
+  "level": "A2",
+  "word": "la vaca",
+  "audio_key": "vaca",
+  "sentence": "La vaca come hierba.",
+  "sentence_key": "la_vaca_come_hierba"
+ },
+ {
+  "id": "w331",
+  "category": "Los animales",
+  "level": "A2",
+  "word": "la oveja",
+  "audio_key": "oveja",
+  "sentence": "La oveja tiene lana blanca.",
+  "sentence_key": "la_oveja_tiene_lana_blanca"
+ },
+ {
+  "id": "w332",
+  "category": "Los animales",
+  "level": "A2",
+  "word": "la cabra",
+  "audio_key": "cabra",
+  "sentence": "La cabra sube la montaña.",
+  "sentence_key": "la_cabra_sube_la_montana"
+ },
+ {
+  "id": "w333",
+  "category": "Los animales",
+  "level": "A2",
+  "word": "el cerdo",
+  "audio_key": "cerdo",
+  "sentence": "El cerdo está en la granja.",
+  "sentence_key": "el_cerdo_esta_en_la_granja"
+ },
+ {
+  "id": "w334",
+  "category": "Los animales",
+  "level": "A2",
+  "word": "la gallina",
+  "audio_key": "gallina",
+  "sentence": "La gallina pone huevos.",
+  "sentence_key": "la_gallina_pone_huevos"
+ },
+ {
+  "id": "w335",
+  "category": "Los animales",
+  "level": "A2",
+  "word": "el pato",
+  "audio_key": "pato",
+  "sentence": "El pato nada en el lago.",
+  "sentence_key": "el_pato_nada_en_el_lago"
+ },
+ {
+  "id": "w336",
+  "category": "Los animales",
+  "level": "A2",
+  "word": "el pez",
+  "audio_key": "pez",
+  "sentence": "El pez vive en el agua.",
+  "sentence_key": "el_pez_vive_en_el_agua"
+ },
+ {
+  "id": "w337",
+  "category": "Los animales",
+  "level": "A2",
+  "word": "el ratón",
+  "audio_key": "raton",
+  "sentence": "El ratón come queso.",
+  "sentence_key": "el_raton_come_queso"
+ },
+ {
+  "id": "w338",
+  "category": "Los animales",
+  "level": "A2",
+  "word": "el león",
+  "audio_key": "leon",
+  "sentence": "El león es fuerte.",
+  "sentence_key": "el_leon_es_fuerte"
+ },
+ {
+  "id": "w339",
+  "category": "Los animales",
+  "level": "A2",
+  "word": "el elefante",
+  "audio_key": "elefante",
+  "sentence": "El elefante es muy grande.",
+  "sentence_key": "el_elefante_es_muy_grande"
+ },
+ {
+  "id": "w340",
+  "category": "Los animales",
+  "level": "A2",
+  "word": "el mono",
+  "audio_key": "mono",
+  "sentence": "El mono salta entre los árboles.",
+  "sentence_key": "el_mono_salta_entre_los_arboles"
+ },
+ {
+  "id": "w341",
+  "category": "Los animales",
+  "level": "A2",
+  "word": "el oso",
+  "audio_key": "oso",
+  "sentence": "El oso duerme en invierno.",
+  "sentence_key": "el_oso_duerme_en_invierno"
+ },
+ {
+  "id": "w342",
+  "category": "Los animales",
+  "level": "A2",
+  "word": "la serpiente",
+  "audio_key": "serpiente",
+  "sentence": "La serpiente es larga.",
+  "sentence_key": "la_serpiente_es_larga"
+ },
+ {
+  "id": "w343",
+  "category": "Los animales",
+  "level": "A2",
+  "word": "la araña",
+  "audio_key": "arana",
+  "sentence": "La araña hace su tela.",
+  "sentence_key": "la_arana_hace_su_tela"
+ },
+ {
+  "id": "w344",
+  "category": "Los animales",
+  "level": "A2",
+  "word": "la mosca",
+  "audio_key": "mosca",
+  "sentence": "La mosca está en la mesa.",
+  "sentence_key": "la_mosca_esta_en_la_mesa"
+ },
+ {
+  "id": "w345",
+  "category": "Los animales",
+  "level": "A2",
+  "word": "la abeja",
+  "audio_key": "abeja",
+  "sentence": "La abeja hace la miel.",
+  "sentence_key": "la_abeja_hace_la_miel"
+ },
+ {
+  "id": "w346",
+  "category": "Los animales",
+  "level": "A2",
+  "word": "la mariposa",
+  "audio_key": "mariposa",
+  "sentence": "La mariposa tiene colores bonitos.",
+  "sentence_key": "la_mariposa_tiene_colores_bonitos"
+ },
+ {
+  "id": "w347",
+  "category": "Los animales",
+  "level": "A2",
+  "word": "el conejo",
+  "audio_key": "conejo",
+  "sentence": "El conejo come zanahoria.",
+  "sentence_key": "el_conejo_come_zanahoria"
+ },
+ {
+  "id": "w348",
+  "category": "Los animales",
+  "level": "A2",
+  "word": "la tortuga",
+  "audio_key": "tortuga",
+  "sentence": "La tortuga camina despacio.",
+  "sentence_key": "la_tortuga_camina_despacio"
+ },
+ {
+  "id": "w349",
+  "category": "Los animales",
+  "level": "A2",
+  "word": "el camello",
+  "audio_key": "camello",
+  "sentence": "El camello vive en el desierto.",
+  "sentence_key": "el_camello_vive_en_el_desierto"
+ },
+ {
+  "id": "w350",
+  "category": "Los animales",
+  "level": "A2",
+  "word": "el burro",
+  "audio_key": "burro",
+  "sentence": "El burro lleva la carga.",
+  "sentence_key": "el_burro_lleva_la_carga"
+ },
+ {
+  "id": "w351",
+  "category": "El restaurante",
+  "level": "A2",
+  "word": "el menú",
+  "audio_key": "menu",
+  "sentence": "El menú está en la mesa.",
+  "sentence_key": "el_menu_esta_en_la_mesa"
+ },
+ {
+  "id": "w352",
+  "category": "El restaurante",
+  "level": "A2",
+  "word": "el camarero",
+  "audio_key": "camarero",
+  "sentence": "El camarero trae la comida.",
+  "sentence_key": "el_camarero_trae_la_comida"
+ },
+ {
+  "id": "w353",
+  "category": "El restaurante",
+  "level": "A2",
+  "word": "la copa",
+  "audio_key": "copa",
+  "sentence": "Quiero una copa de vino.",
+  "sentence_key": "quiero_una_copa_de_vino"
+ },
+ {
+  "id": "w354",
+  "category": "El restaurante",
+  "level": "A2",
+  "word": "la paella",
+  "audio_key": "paella",
+  "sentence": "La paella es mi plato favorito.",
+  "sentence_key": "la_paella_es_mi_plato_favorito"
+ },
+ {
+  "id": "w355",
+  "category": "El restaurante",
+  "level": "A2",
+  "word": "la taza",
+  "audio_key": "taza",
+  "sentence": "La taza de café está llena.",
+  "sentence_key": "la_taza_de_cafe_esta_llena"
+ },
+ {
+  "id": "w356",
+  "category": "El restaurante",
+  "level": "A2",
+  "word": "la pizza",
+  "audio_key": "pizza",
+  "sentence": "Pedimos una pizza grande.",
+  "sentence_key": "pedimos_una_pizza_grande"
+ },
+ {
+  "id": "w357",
+  "category": "El restaurante",
+  "level": "A2",
+  "word": "la hamburguesa",
+  "audio_key": "hamburguesa",
+  "sentence": "La hamburguesa lleva queso.",
+  "sentence_key": "la_hamburguesa_lleva_queso"
+ },
+ {
+  "id": "w358",
+  "category": "El restaurante",
+  "level": "A2",
+  "word": "el bocadillo",
+  "audio_key": "bocadillo",
+  "sentence": "Como un bocadillo de jamón.",
+  "sentence_key": "como_un_bocadillo_de_jamon"
+ },
+ {
+  "id": "w359",
+  "category": "El restaurante",
+  "level": "A2",
+  "word": "la servilleta",
+  "audio_key": "servilleta",
+  "sentence": "La servilleta es blanca.",
+  "sentence_key": "la_servilleta_es_blanca"
+ },
+ {
+  "id": "w360",
+  "category": "El restaurante",
+  "level": "A2",
+  "word": "la botella",
+  "audio_key": "botella",
+  "sentence": "La botella de agua está fría.",
+  "sentence_key": "la_botella_de_agua_esta_fria"
+ },
+ {
+  "id": "w361",
+  "category": "El restaurante",
+  "level": "A2",
+  "word": "la cuenta",
+  "audio_key": "cuenta",
+  "sentence": "La cuenta, por favor.",
+  "sentence_key": "la_cuenta_por_favor"
+ },
+ {
+  "id": "w362",
+  "category": "El restaurante",
+  "level": "A2",
+  "word": "la propina",
+  "audio_key": "propina",
+  "sentence": "Dejo una propina.",
+  "sentence_key": "dejo_una_propina"
+ },
+ {
+  "id": "w363",
+  "category": "El restaurante",
+  "level": "A2",
+  "word": "el pedido",
+  "audio_key": "pedido",
+  "sentence": "El pedido tarda diez minutos.",
+  "sentence_key": "el_pedido_tarda_diez_minutos"
+ },
+ {
+  "id": "w364",
+  "category": "El restaurante",
+  "level": "A2",
+  "word": "la tarta",
+  "audio_key": "tarta",
+  "sentence": "La tarta de chocolate está rica.",
+  "sentence_key": "la_tarta_de_chocolate_esta_rica"
+ },
+ {
+  "id": "w365",
+  "category": "El restaurante",
+  "level": "A2",
+  "word": "el vino",
+  "audio_key": "vino",
+  "sentence": "Mi padre bebe vino tinto.",
+  "sentence_key": "mi_padre_bebe_vino_tinto"
+ },
+ {
+  "id": "w366",
+  "category": "El restaurante",
+  "level": "A2",
+  "word": "el postre",
+  "audio_key": "postre",
+  "sentence": "El postre es dulce.",
+  "sentence_key": "el_postre_es_dulce"
+ },
+ {
+  "id": "w367",
+  "category": "El restaurante",
+  "level": "A2",
+  "word": "la cerveza",
+  "audio_key": "cerveza",
+  "sentence": "Una cerveza fría, por favor.",
+  "sentence_key": "una_cerveza_fria_por_favor"
+ },
+ {
+  "id": "w368",
+  "category": "El restaurante",
+  "level": "A2",
+  "word": "la terraza",
+  "audio_key": "terraza",
+  "sentence": "Cenamos en la terraza.",
+  "sentence_key": "cenamos_en_la_terraza"
+ },
+ {
+  "id": "w369",
+  "category": "El restaurante",
+  "level": "A2",
+  "word": "los churros",
+  "audio_key": "churros",
+  "sentence": "Los churros son dulces.",
+  "sentence_key": "los_churros_son_dulces"
+ },
+ {
+  "id": "w370",
+  "category": "El restaurante",
+  "level": "A2",
+  "word": "el cóctel",
+  "audio_key": "coctel",
+  "sentence": "Quiero un cóctel de limón.",
+  "sentence_key": "quiero_un_coctel_de_limon"
+ },
+ {
+  "id": "w371",
+  "category": "El restaurante",
+  "level": "A2",
+  "word": "la pimienta",
+  "audio_key": "pimienta",
+  "sentence": "La pimienta es negra.",
+  "sentence_key": "la_pimienta_es_negra"
+ },
+ {
+  "id": "w372",
+  "category": "El restaurante",
+  "level": "A2",
+  "word": "la barra",
+  "audio_key": "barra",
+  "sentence": "Nos sentamos en la barra.",
+  "sentence_key": "nos_sentamos_en_la_barra"
+ },
+ {
+  "id": "w373",
+  "category": "El restaurante",
+  "level": "A2",
+  "word": "el chef",
+  "audio_key": "chef",
+  "sentence": "El chef prepara la cena.",
+  "sentence_key": "el_chef_prepara_la_cena"
+ },
+ {
+  "id": "w374",
+  "category": "El restaurante",
+  "level": "A2",
+  "word": "pedir",
+  "audio_key": "pedir",
+  "sentence": "Voy a pedir la comida.",
+  "sentence_key": "voy_a_pedir_la_comida"
+ },
+ {
+  "id": "w375",
+  "category": "El restaurante",
+  "level": "A2",
+  "word": "reservar",
+  "audio_key": "reservar",
+  "sentence": "Quiero reservar una mesa.",
+  "sentence_key": "quiero_reservar_una_mesa"
+ },
+ {
+  "id": "w376",
+  "category": "La cocina",
+  "level": "A2",
+  "word": "la batidora",
+  "audio_key": "batidora",
+  "sentence": "Uso la batidora para la crema.",
+  "sentence_key": "uso_la_batidora_para_la_crema"
+ },
+ {
+  "id": "w377",
+  "category": "La cocina",
+  "level": "A2",
+  "word": "el horno",
+  "audio_key": "horno",
+  "sentence": "El pan está en el horno.",
+  "sentence_key": "el_pan_esta_en_el_horno"
+ },
+ {
+  "id": "w378",
+  "category": "La cocina",
+  "level": "A2",
+  "word": "el limón",
+  "audio_key": "limon",
+  "sentence": "Pongo limón en el pescado.",
+  "sentence_key": "pongo_limon_en_el_pescado"
+ },
+ {
+  "id": "w379",
+  "category": "La cocina",
+  "level": "A2",
+  "word": "el cazo",
+  "audio_key": "cazo",
+  "sentence": "Calienta la leche en el cazo.",
+  "sentence_key": "calienta_la_leche_en_el_cazo"
+ },
+ {
+  "id": "w380",
+  "category": "La cocina",
+  "level": "A2",
+  "word": "la sartén",
+  "audio_key": "sarten",
+  "sentence": "Freo el huevo en la sartén.",
+  "sentence_key": "freo_el_huevo_en_la_sarten"
+ },
+ {
+  "id": "w381",
+  "category": "La cocina",
+  "level": "A2",
+  "word": "la tapa",
+  "audio_key": "tapa",
+  "sentence": "Pon la tapa en la olla.",
+  "sentence_key": "pon_la_tapa_en_la_olla"
+ },
+ {
+  "id": "w382",
+  "category": "La cocina",
+  "level": "A2",
+  "word": "la tabla de cortar",
+  "audio_key": "tabla_de_cortar",
+  "sentence": "Corto la cebolla en la tabla.",
+  "sentence_key": "corto_la_cebolla_en_la_tabla"
+ },
+ {
+  "id": "w383",
+  "category": "La cocina",
+  "level": "A2",
+  "word": "el fregadero",
+  "audio_key": "fregadero",
+  "sentence": "Los platos están en el fregadero.",
+  "sentence_key": "los_platos_estan_en_el_fregadero"
+ },
+ {
+  "id": "w384",
+  "category": "La cocina",
+  "level": "A2",
+  "word": "el grifo",
+  "audio_key": "grifo",
+  "sentence": "Abre el grifo para lavar.",
+  "sentence_key": "abre_el_grifo_para_lavar"
+ },
+ {
+  "id": "w385",
+  "category": "La cocina",
+  "level": "A2",
+  "word": "el delantal",
+  "audio_key": "delantal",
+  "sentence": "Me pongo el delantal para cocinar.",
+  "sentence_key": "me_pongo_el_delantal_para_cocinar"
+ },
+ {
+  "id": "w386",
+  "category": "La cocina",
+  "level": "A2",
+  "word": "la receta",
+  "audio_key": "receta",
+  "sentence": "La receta es de mi madre.",
+  "sentence_key": "la_receta_es_de_mi_madre"
+ },
+ {
+  "id": "w387",
+  "category": "La cocina",
+  "level": "A2",
+  "word": "los ingredientes",
+  "audio_key": "ingredientes",
+  "sentence": "Pongo los ingredientes en la mesa.",
+  "sentence_key": "pongo_los_ingredientes_en_la_mesa"
+ },
+ {
+  "id": "w388",
+  "category": "La cocina",
+  "level": "A2",
+  "word": "la harina",
+  "audio_key": "harina",
+  "sentence": "La harina está en el saco.",
+  "sentence_key": "la_harina_esta_en_el_saco"
+ },
+ {
+  "id": "w389",
+  "category": "La cocina",
+  "level": "A2",
+  "word": "el cuenco",
+  "audio_key": "cuenco",
+  "sentence": "Pon la fruta en el cuenco.",
+  "sentence_key": "pon_la_fruta_en_el_cuenco"
+ },
+ {
+  "id": "w390",
+  "category": "La cocina",
+  "level": "A2",
+  "word": "el rallador",
+  "audio_key": "rallador",
+  "sentence": "Con el rallador hago zanahoria.",
+  "sentence_key": "con_el_rallador_hago_zanahoria"
+ },
+ {
+  "id": "w391",
+  "category": "La cocina",
+  "level": "A2",
+  "word": "el colador",
+  "audio_key": "colador",
+  "sentence": "Escurro la pasta con el colador.",
+  "sentence_key": "escurro_la_pasta_con_el_colador"
+ },
+ {
+  "id": "w392",
+  "category": "La cocina",
+  "level": "A2",
+  "word": "el rodillo",
+  "audio_key": "rodillo",
+  "sentence": "Extiendo la masa con el rodillo.",
+  "sentence_key": "extiendo_la_masa_con_el_rodillo"
+ },
+ {
+  "id": "w393",
+  "category": "La cocina",
+  "level": "A2",
+  "word": "cocinar",
+  "audio_key": "cocinar",
+  "sentence": "Mi padre cocina muy bien.",
+  "sentence_key": "mi_padre_cocina_muy_bien"
+ },
+ {
+  "id": "w394",
+  "category": "La cocina",
+  "level": "A2",
+  "word": "cortar",
+  "audio_key": "cortar",
+  "sentence": "Corta el tomate en trozos.",
+  "sentence_key": "corta_el_tomate_en_trozos"
+ },
+ {
+  "id": "w395",
+  "category": "La cocina",
+  "level": "A2",
+  "word": "hervir",
+  "audio_key": "hervir",
+  "sentence": "El agua hierve en la olla.",
+  "sentence_key": "el_agua_hierve_en_la_olla"
+ },
+ {
+  "id": "w396",
+  "category": "La cocina",
+  "level": "A2",
+  "word": "freír",
+  "audio_key": "freir",
+  "sentence": "Frío el pescado en aceite.",
+  "sentence_key": "frio_el_pescado_en_aceite"
+ },
+ {
+  "id": "w397",
+  "category": "La cocina",
+  "level": "A2",
+  "word": "servir",
+  "audio_key": "servir",
+  "sentence": "Sirvo la sopa con el cucharón.",
+  "sentence_key": "sirvo_la_sopa_con_el_cucharon"
+ },
+ {
+  "id": "w398",
+  "category": "La cocina",
+  "level": "A2",
+  "word": "mezclar",
+  "audio_key": "mezclar",
+  "sentence": "Mezclo la harina con el agua.",
+  "sentence_key": "mezclo_la_harina_con_el_agua"
+ },
+ {
+  "id": "w399",
+  "category": "La cocina",
+  "level": "A2",
+  "word": "probar",
+  "audio_key": "probar",
+  "sentence": "Pruebo la sopa y está buena.",
+  "sentence_key": "pruebo_la_sopa_y_esta_buena"
+ },
+ {
+  "id": "w400",
+  "category": "La cocina",
+  "level": "A2",
+  "word": "pelar",
+  "audio_key": "pelar",
+  "sentence": "Pelo la patata con el cuchillo.",
+  "sentence_key": "pelo_la_patata_con_el_cuchillo"
+ },
+ {
+  "id": "w401",
+  "category": "La rutina",
+  "level": "A2",
+  "word": "despertarse",
+  "audio_key": "despertarse",
+  "sentence": "Me despierto a las siete.",
+  "sentence_key": "me_despierto_a_las_siete"
+ },
+ {
+  "id": "w402",
+  "category": "La rutina",
+  "level": "A2",
+  "word": "levantarse",
+  "audio_key": "levantarse",
+  "sentence": "Me levanto temprano.",
+  "sentence_key": "me_levanto_temprano"
+ },
+ {
+  "id": "w403",
+  "category": "La rutina",
+  "level": "A2",
+  "word": "ducharse",
+  "audio_key": "ducharse",
+  "sentence": "Me ducho con agua caliente.",
+  "sentence_key": "me_ducho_con_agua_caliente"
+ },
+ {
+  "id": "w404",
+  "category": "La rutina",
+  "level": "A2",
+  "word": "lavarse",
+  "audio_key": "lavarse",
+  "sentence": "Me lavo las manos antes de comer.",
+  "sentence_key": "me_lavo_las_manos_antes_de_comer"
+ },
+ {
+  "id": "w405",
+  "category": "La rutina",
+  "level": "A2",
+  "word": "peinarse",
+  "audio_key": "peinarse",
+  "sentence": "Me peino delante del espejo.",
+  "sentence_key": "me_peino_delante_del_espejo"
+ },
+ {
+  "id": "w406",
+  "category": "La rutina",
+  "level": "A2",
+  "word": "afeitarse",
+  "audio_key": "afeitarse",
+  "sentence": "Me afeito todas las mañanas.",
+  "sentence_key": "me_afeito_todas_las_mananas"
+ },
+ {
+  "id": "w407",
+  "category": "La rutina",
+  "level": "A2",
+  "word": "vestirse",
+  "audio_key": "vestirse",
+  "sentence": "Me visto rápido.",
+  "sentence_key": "me_visto_rapido"
+ },
+ {
+  "id": "w408",
+  "category": "La rutina",
+  "level": "A2",
+  "word": "acostarse",
+  "audio_key": "acostarse",
+  "sentence": "Me acuesto a las once.",
+  "sentence_key": "me_acuesto_a_las_once"
+ },
+ {
+  "id": "w409",
+  "category": "La rutina",
+  "level": "A2",
+  "word": "el despertador",
+  "audio_key": "despertador",
+  "sentence": "El despertador suena a las siete.",
+  "sentence_key": "el_despertador_suena_a_las_siete"
+ },
+ {
+  "id": "w410",
+  "category": "La rutina",
+  "level": "A2",
+  "word": "el cepillo de dientes",
+  "audio_key": "cepillo_de_dientes",
+  "sentence": "Uso el cepillo de dientes dos veces al día.",
+  "sentence_key": "uso_el_cepillo_de_dientes_dos_veces_al_dia"
+ },
+ {
+  "id": "w411",
+  "category": "La rutina",
+  "level": "A2",
+  "word": "el jabón",
+  "audio_key": "jabon",
+  "sentence": "El jabón huele bien.",
+  "sentence_key": "el_jabon_huele_bien"
+ },
+ {
+  "id": "w412",
+  "category": "La rutina",
+  "level": "A2",
+  "word": "el champú",
+  "audio_key": "champu",
+  "sentence": "Uso champú todos los días.",
+  "sentence_key": "uso_champu_todos_los_dias"
+ },
+ {
+  "id": "w413",
+  "category": "La rutina",
+  "level": "A2",
+  "word": "la bata",
+  "audio_key": "bata",
+  "sentence": "Me pongo la bata después del baño.",
+  "sentence_key": "me_pongo_la_bata_despues_del_bano"
+ },
+ {
+  "id": "w414",
+  "category": "La rutina",
+  "level": "A2",
+  "word": "el peine",
+  "audio_key": "peine",
+  "sentence": "Necesito un peine.",
+  "sentence_key": "necesito_un_peine"
+ },
+ {
+  "id": "w415",
+  "category": "La rutina",
+  "level": "A2",
+  "word": "la almohada",
+  "audio_key": "almohada",
+  "sentence": "La almohada es suave.",
+  "sentence_key": "la_almohada_es_suave"
+ },
+ {
+  "id": "w416",
+  "category": "La rutina",
+  "level": "A2",
+  "word": "el desayuno",
+  "audio_key": "desayuno",
+  "sentence": "El desayuno está listo.",
+  "sentence_key": "el_desayuno_esta_listo"
+ },
+ {
+  "id": "w417",
+  "category": "La rutina",
+  "level": "A2",
+  "word": "la bañera",
+  "audio_key": "banera",
+  "sentence": "La bañera está llena.",
+  "sentence_key": "la_banera_esta_llena"
+ },
+ {
+  "id": "w418",
+  "category": "La rutina",
+  "level": "A2",
+  "word": "las zapatillas",
+  "audio_key": "zapatillas",
+  "sentence": "Llevo zapatillas en casa.",
+  "sentence_key": "llevo_zapatillas_en_casa"
+ },
+ {
+  "id": "w419",
+  "category": "La rutina",
+  "level": "A2",
+  "word": "temprano",
+  "audio_key": "temprano",
+  "sentence": "Hoy me levanto temprano.",
+  "sentence_key": "hoy_me_levanto_temprano"
+ },
+ {
+  "id": "w420",
+  "category": "La rutina",
+  "level": "A2",
+  "word": "tarde",
+  "audio_key": "tarde",
+  "sentence": "Llego tarde al trabajo.",
+  "sentence_key": "llego_tarde_al_trabajo"
+ },
+ {
+  "id": "w421",
+  "category": "La rutina",
+  "level": "A2",
+  "word": "almorzar",
+  "audio_key": "almorzar",
+  "sentence": "Almuerzo a las dos.",
+  "sentence_key": "almuerzo_a_las_dos"
+ },
+ {
+  "id": "w422",
+  "category": "La rutina",
+  "level": "A2",
+  "word": "cenar",
+  "audio_key": "cenar",
+  "sentence": "Ceno con mi familia.",
+  "sentence_key": "ceno_con_mi_familia"
+ },
+ {
+  "id": "w423",
+  "category": "La rutina",
+  "level": "A2",
+  "word": "dormirse",
+  "audio_key": "dormirse",
+  "sentence": "Me duermo en el sofá.",
+  "sentence_key": "me_duermo_en_el_sofa"
+ },
+ {
+  "id": "w424",
+  "category": "La rutina",
+  "level": "A2",
+  "word": "la siesta",
+  "audio_key": "siesta",
+  "sentence": "Después de comer hago la siesta.",
+  "sentence_key": "despues_de_comer_hago_la_siesta"
+ },
+ {
+  "id": "w425",
+  "category": "La rutina",
+  "level": "A2",
+  "word": "volver a casa",
+  "audio_key": "volver_a_casa",
+  "sentence": "Vuelvo a casa a las seis.",
+  "sentence_key": "vuelvo_a_casa_a_las_seis"
+ },
+ {
+  "id": "w426",
+  "category": "La tecnología",
+  "level": "A2",
+  "word": "la tableta",
+  "audio_key": "tableta",
+  "sentence": "Leo el periódico en la tableta.",
+  "sentence_key": "leo_el_periodico_en_la_tableta"
+ },
+ {
+  "id": "w427",
+  "category": "La tecnología",
+  "level": "A2",
+  "word": "el teclado",
+  "audio_key": "teclado",
+  "sentence": "El teclado está sucio.",
+  "sentence_key": "el_teclado_esta_sucio"
+ },
+ {
+  "id": "w428",
+  "category": "La tecnología",
+  "level": "A2",
+  "word": "el ratón",
+  "audio_key": "raton",
+  "sentence": "Necesito un ratón nuevo.",
+  "sentence_key": "necesito_un_raton_nuevo"
+ },
+ {
+  "id": "w429",
+  "category": "La tecnología",
+  "level": "A2",
+  "word": "la pantalla",
+  "audio_key": "pantalla",
+  "sentence": "La pantalla es muy grande.",
+  "sentence_key": "la_pantalla_es_muy_grande"
+ },
+ {
+  "id": "w430",
+  "category": "La tecnología",
+  "level": "A2",
+  "word": "el cargador",
+  "audio_key": "cargador",
+  "sentence": "¿Dónde está mi cargador?",
+  "sentence_key": "donde_esta_mi_cargador"
+ },
+ {
+  "id": "w431",
+  "category": "La tecnología",
+  "level": "A2",
+  "word": "el cable",
+  "audio_key": "cable",
+  "sentence": "El cable es demasiado corto.",
+  "sentence_key": "el_cable_es_demasiado_corto"
+ },
+ {
+  "id": "w432",
+  "category": "La tecnología",
+  "level": "A2",
+  "word": "el enchufe",
+  "audio_key": "enchufe",
+  "sentence": "No hay enchufe en esta pared.",
+  "sentence_key": "no_hay_enchufe_en_esta_pared"
+ },
+ {
+  "id": "w433",
+  "category": "La tecnología",
+  "level": "A2",
+  "word": "los auriculares",
+  "audio_key": "auriculares",
+  "sentence": "Escucho música con auriculares.",
+  "sentence_key": "escucho_musica_con_auriculares"
+ },
+ {
+  "id": "w434",
+  "category": "La tecnología",
+  "level": "A2",
+  "word": "el altavoz",
+  "audio_key": "altavoz",
+  "sentence": "El altavoz suena muy bien.",
+  "sentence_key": "el_altavoz_suena_muy_bien"
+ },
+ {
+  "id": "w435",
+  "category": "La tecnología",
+  "level": "A2",
+  "word": "el micrófono",
+  "audio_key": "microfono",
+  "sentence": "Habla más cerca del micrófono.",
+  "sentence_key": "habla_mas_cerca_del_microfono"
+ },
+ {
+  "id": "w436",
+  "category": "La tecnología",
+  "level": "A2",
+  "word": "la cámara",
+  "audio_key": "camara",
+  "sentence": "Compro una cámara nueva.",
+  "sentence_key": "compro_una_camara_nueva"
+ },
+ {
+  "id": "w437",
+  "category": "La tecnología",
+  "level": "A2",
+  "word": "el televisor",
+  "audio_key": "televisor",
+  "sentence": "El televisor está apagado.",
+  "sentence_key": "el_televisor_esta_apagado"
+ },
+ {
+  "id": "w438",
+  "category": "La tecnología",
+  "level": "A2",
+  "word": "el mando",
+  "audio_key": "mando",
+  "sentence": "No encuentro el mando.",
+  "sentence_key": "no_encuentro_el_mando"
+ },
+ {
+  "id": "w439",
+  "category": "La tecnología",
+  "level": "A2",
+  "word": "la impresora",
+  "audio_key": "impresora",
+  "sentence": "La impresora no tiene tinta.",
+  "sentence_key": "la_impresora_no_tiene_tinta"
+ },
+ {
+  "id": "w440",
+  "category": "La tecnología",
+  "level": "A2",
+  "word": "la memoria USB",
+  "audio_key": "memoria_usb",
+  "sentence": "Guardo los archivos en la memoria USB.",
+  "sentence_key": "guardo_los_archivos_en_la_memoria_usb"
+ },
+ {
+  "id": "w441",
+  "category": "La tecnología",
+  "level": "A2",
+  "word": "el disco duro",
+  "audio_key": "disco_duro",
+  "sentence": "El disco duro está lleno.",
+  "sentence_key": "el_disco_duro_esta_lleno"
+ },
+ {
+  "id": "w442",
+  "category": "La tecnología",
+  "level": "A2",
+  "word": "la pila",
+  "audio_key": "pila",
+  "sentence": "Las pilas son nuevas.",
+  "sentence_key": "las_pilas_son_nuevas"
+ },
+ {
+  "id": "w443",
+  "category": "La tecnología",
+  "level": "A2",
+  "word": "el router",
+  "audio_key": "router",
+  "sentence": "El router está en el salón.",
+  "sentence_key": "el_router_esta_en_el_salon"
+ },
+ {
+  "id": "w444",
+  "category": "La tecnología",
+  "level": "A2",
+  "word": "la linterna",
+  "audio_key": "linterna",
+  "sentence": "Necesito una linterna.",
+  "sentence_key": "necesito_una_linterna"
+ },
+ {
+  "id": "w445",
+  "category": "La tecnología",
+  "level": "A2",
+  "word": "la radio",
+  "audio_key": "radio",
+  "sentence": "Escucho la radio por la mañana.",
+  "sentence_key": "escucho_la_radio_por_la_manana"
+ },
+ {
+  "id": "w446",
+  "category": "La tecnología",
+  "level": "A2",
+  "word": "la bombilla",
+  "audio_key": "bombilla",
+  "sentence": "La bombilla no funciona.",
+  "sentence_key": "la_bombilla_no_funciona"
+ },
+ {
+  "id": "w447",
+  "category": "La tecnología",
+  "level": "A2",
+  "word": "el ventilador",
+  "audio_key": "ventilador",
+  "sentence": "Enciende el ventilador, hace calor.",
+  "sentence_key": "enciende_el_ventilador_hace_calor"
+ },
+ {
+  "id": "w448",
+  "category": "La tecnología",
+  "level": "A2",
+  "word": "el robot",
+  "audio_key": "robot",
+  "sentence": "El robot habla y camina.",
+  "sentence_key": "el_robot_habla_y_camina"
+ },
+ {
+  "id": "w449",
+  "category": "La tecnología",
+  "level": "A2",
+  "word": "el dron",
+  "audio_key": "dron",
+  "sentence": "El dron vuela muy alto.",
+  "sentence_key": "el_dron_vuela_muy_alto"
+ },
+ {
+  "id": "w450",
+  "category": "La tecnología",
+  "level": "A2",
+  "word": "la antena",
+  "audio_key": "antena",
+  "sentence": "La antena está en el tejado.",
+  "sentence_key": "la_antena_esta_en_el_tejado"
+ },
+ {
+  "id": "w451",
+  "category": "Los deportes",
+  "level": "A2",
+  "word": "el fútbol",
+  "audio_key": "futbol",
+  "sentence": "Veo el fútbol con mis amigos.",
+  "sentence_key": "veo_el_futbol_con_mis_amigos"
+ },
+ {
+  "id": "w452",
+  "category": "Los deportes",
+  "level": "A2",
+  "word": "el balón",
+  "audio_key": "balon",
+  "sentence": "El balón está en el jardín.",
+  "sentence_key": "el_balon_esta_en_el_jardin"
+ },
+ {
+  "id": "w453",
+  "category": "Los deportes",
+  "level": "A2",
+  "word": "el portero",
+  "audio_key": "portero",
+  "sentence": "El portero para el balón.",
+  "sentence_key": "el_portero_para_el_balon"
+ },
+ {
+  "id": "w454",
+  "category": "Los deportes",
+  "level": "A2",
+  "word": "la portería",
+  "audio_key": "porteria",
+  "sentence": "El balón entró en la portería.",
+  "sentence_key": "el_balon_entro_en_la_porteria"
+ },
+ {
+  "id": "w455",
+  "category": "Los deportes",
+  "level": "A2",
+  "word": "el árbitro",
+  "audio_key": "arbitro",
+  "sentence": "El árbitro tiene el silbato.",
+  "sentence_key": "el_arbitro_tiene_el_silbato"
+ },
+ {
+  "id": "w456",
+  "category": "Los deportes",
+  "level": "A2",
+  "word": "el jugador",
+  "audio_key": "jugador",
+  "sentence": "El jugador corre con el balón.",
+  "sentence_key": "el_jugador_corre_con_el_balon"
+ },
+ {
+  "id": "w457",
+  "category": "Los deportes",
+  "level": "A2",
+  "word": "el estadio",
+  "audio_key": "estadio",
+  "sentence": "El estadio está lleno hoy.",
+  "sentence_key": "el_estadio_esta_lleno_hoy"
+ },
+ {
+  "id": "w458",
+  "category": "Los deportes",
+  "level": "A2",
+  "word": "el equipo",
+  "audio_key": "equipo",
+  "sentence": "Nuestro equipo juega mañana.",
+  "sentence_key": "nuestro_equipo_juega_manana"
+ },
+ {
+  "id": "w459",
+  "category": "Los deportes",
+  "level": "A2",
+  "word": "el entrenador",
+  "audio_key": "entrenador",
+  "sentence": "El entrenador habla con el equipo.",
+  "sentence_key": "el_entrenador_habla_con_el_equipo"
+ },
+ {
+  "id": "w460",
+  "category": "Los deportes",
+  "level": "A2",
+  "word": "el trofeo",
+  "audio_key": "trofeo",
+  "sentence": "El equipo ganó el trofeo.",
+  "sentence_key": "el_equipo_gano_el_trofeo"
+ },
+ {
+  "id": "w461",
+  "category": "Los deportes",
+  "level": "A2",
+  "word": "la medalla",
+  "audio_key": "medalla",
+  "sentence": "Ganó una medalla de oro.",
+  "sentence_key": "gano_una_medalla_de_oro"
+ },
+ {
+  "id": "w462",
+  "category": "Los deportes",
+  "level": "A2",
+  "word": "el silbato",
+  "audio_key": "silbato",
+  "sentence": "El árbitro usa el silbato.",
+  "sentence_key": "el_arbitro_usa_el_silbato"
+ },
+ {
+  "id": "w463",
+  "category": "Los deportes",
+  "level": "A2",
+  "word": "nadar",
+  "audio_key": "nadar",
+  "sentence": "Nado en el mar en verano.",
+  "sentence_key": "nado_en_el_mar_en_verano"
+ },
+ {
+  "id": "w464",
+  "category": "Los deportes",
+  "level": "A2",
+  "word": "la piscina",
+  "audio_key": "piscina",
+  "sentence": "La piscina está vacía hoy.",
+  "sentence_key": "la_piscina_esta_vacia_hoy"
+ },
+ {
+  "id": "w465",
+  "category": "Los deportes",
+  "level": "A2",
+  "word": "correr",
+  "audio_key": "correr",
+  "sentence": "Corro por la mañana.",
+  "sentence_key": "corro_por_la_manana"
+ },
+ {
+  "id": "w466",
+  "category": "Los deportes",
+  "level": "A2",
+  "word": "el tenis",
+  "audio_key": "tenis",
+  "sentence": "Juego al tenis los sábados.",
+  "sentence_key": "juego_al_tenis_los_sabados"
+ },
+ {
+  "id": "w467",
+  "category": "Los deportes",
+  "level": "A2",
+  "word": "la raqueta",
+  "audio_key": "raqueta",
+  "sentence": "Mi raqueta es nueva.",
+  "sentence_key": "mi_raqueta_es_nueva"
+ },
+ {
+  "id": "w468",
+  "category": "Los deportes",
+  "level": "A2",
+  "word": "el baloncesto",
+  "audio_key": "baloncesto",
+  "sentence": "El baloncesto es muy rápido.",
+  "sentence_key": "el_baloncesto_es_muy_rapido"
+ },
+ {
+  "id": "w469",
+  "category": "Los deportes",
+  "level": "A2",
+  "word": "el ciclismo",
+  "audio_key": "ciclismo",
+  "sentence": "Veo el ciclismo en la televisión.",
+  "sentence_key": "veo_el_ciclismo_en_la_television"
+ },
+ {
+  "id": "w470",
+  "category": "Los deportes",
+  "level": "A2",
+  "word": "el golf",
+  "audio_key": "golf",
+  "sentence": "Mi padre juega al golf.",
+  "sentence_key": "mi_padre_juega_al_golf"
+ },
+ {
+  "id": "w471",
+  "category": "Los deportes",
+  "level": "A2",
+  "word": "saltar",
+  "audio_key": "saltar",
+  "sentence": "Salto muy alto.",
+  "sentence_key": "salto_muy_alto"
+ },
+ {
+  "id": "w472",
+  "category": "Los deportes",
+  "level": "A2",
+  "word": "el casco",
+  "audio_key": "casco",
+  "sentence": "Ponte el casco en la bici.",
+  "sentence_key": "ponte_el_casco_en_la_bici"
+ },
+ {
+  "id": "w473",
+  "category": "Los deportes",
+  "level": "A2",
+  "word": "el boxeo",
+  "audio_key": "boxeo",
+  "sentence": "El boxeo es un deporte duro.",
+  "sentence_key": "el_boxeo_es_un_deporte_duro"
+ },
+ {
+  "id": "w474",
+  "category": "Los deportes",
+  "level": "A2",
+  "word": "el tenis de mesa",
+  "audio_key": "tenis_de_mesa",
+  "sentence": "Jugamos al tenis de mesa en casa.",
+  "sentence_key": "jugamos_al_tenis_de_mesa_en_casa"
+ },
+ {
+  "id": "w475",
+  "category": "Los deportes",
+  "level": "A2",
+  "word": "la afición",
+  "audio_key": "aficion",
+  "sentence": "La afición grita en el estadio.",
+  "sentence_key": "la_aficion_grita_en_el_estadio"
+ },
+ {
+  "id": "w476",
+  "category": "El tiempo libre",
+  "level": "A2",
+  "word": "la música",
+  "audio_key": "musica",
+  "sentence": "Escucho música todos los días.",
+  "sentence_key": "escucho_musica_todos_los_dias"
+ },
+ {
+  "id": "w477",
+  "category": "El tiempo libre",
+  "level": "A2",
+  "word": "la guitarra",
+  "audio_key": "guitarra",
+  "sentence": "Toco la guitarra por la noche.",
+  "sentence_key": "toco_la_guitarra_por_la_noche"
+ },
+ {
+  "id": "w478",
+  "category": "El tiempo libre",
+  "level": "A2",
+  "word": "el concierto",
+  "audio_key": "concierto",
+  "sentence": "El concierto empieza a las nueve.",
+  "sentence_key": "el_concierto_empieza_a_las_nueve"
+ },
+ {
+  "id": "w479",
+  "category": "El tiempo libre",
+  "level": "A2",
+  "word": "la entrada",
+  "audio_key": "entrada",
+  "sentence": "Compré dos entradas para el concierto.",
+  "sentence_key": "compre_dos_entradas_para_el_concierto"
+ },
+ {
+  "id": "w480",
+  "category": "El tiempo libre",
+  "level": "A2",
+  "word": "el videojuego",
+  "audio_key": "videojuego",
+  "sentence": "Juego a los videojuegos con mi hermano.",
+  "sentence_key": "juego_a_los_videojuegos_con_mi_hermano"
+ },
+ {
+  "id": "w481",
+  "category": "El tiempo libre",
+  "level": "A2",
+  "word": "los fuegos artificiales",
+  "audio_key": "fuegos_artificiales",
+  "sentence": "Vemos los fuegos artificiales en la fiesta.",
+  "sentence_key": "vemos_los_fuegos_artificiales_en_la_fiesta"
+ },
+ {
+  "id": "w482",
+  "category": "El tiempo libre",
+  "level": "A2",
+  "word": "el baile",
+  "audio_key": "baile",
+  "sentence": "El baile empieza a las diez.",
+  "sentence_key": "el_baile_empieza_a_las_diez"
+ },
+ {
+  "id": "w483",
+  "category": "El tiempo libre",
+  "level": "A2",
+  "word": "la fiesta",
+  "audio_key": "fiesta",
+  "sentence": "Hay una fiesta en mi casa.",
+  "sentence_key": "hay_una_fiesta_en_mi_casa"
+ },
+ {
+  "id": "w484",
+  "category": "El tiempo libre",
+  "level": "A2",
+  "word": "el ajedrez",
+  "audio_key": "ajedrez",
+  "sentence": "Juego al ajedrez con mi padre.",
+  "sentence_key": "juego_al_ajedrez_con_mi_padre"
+ },
+ {
+  "id": "w485",
+  "category": "El tiempo libre",
+  "level": "A2",
+  "word": "las cartas",
+  "audio_key": "cartas",
+  "sentence": "Jugamos a las cartas después de cenar.",
+  "sentence_key": "jugamos_a_las_cartas_despues_de_cenar"
+ },
+ {
+  "id": "w486",
+  "category": "El tiempo libre",
+  "level": "A2",
+  "word": "el picnic",
+  "audio_key": "picnic",
+  "sentence": "Hacemos un picnic en el parque.",
+  "sentence_key": "hacemos_un_picnic_en_el_parque"
+ },
+ {
+  "id": "w487",
+  "category": "El tiempo libre",
+  "level": "A2",
+  "word": "el zoo",
+  "audio_key": "zoo",
+  "sentence": "Los niños quieren ir al zoo.",
+  "sentence_key": "los_ninos_quieren_ir_al_zoo"
+ },
+ {
+  "id": "w488",
+  "category": "El tiempo libre",
+  "level": "A2",
+  "word": "la excursión",
+  "audio_key": "excursion",
+  "sentence": "Mañana hacemos una excursión al monte.",
+  "sentence_key": "manana_hacemos_una_excursion_al_monte"
+ },
+ {
+  "id": "w489",
+  "category": "El tiempo libre",
+  "level": "A2",
+  "word": "el camping",
+  "audio_key": "camping",
+  "sentence": "Vamos de camping en verano.",
+  "sentence_key": "vamos_de_camping_en_verano"
+ },
+ {
+  "id": "w490",
+  "category": "El tiempo libre",
+  "level": "A2",
+  "word": "la pesca",
+  "audio_key": "pesca",
+  "sentence": "La pesca es muy tranquila.",
+  "sentence_key": "la_pesca_es_muy_tranquila"
+ },
+ {
+  "id": "w491",
+  "category": "El tiempo libre",
+  "level": "A2",
+  "word": "el piano",
+  "audio_key": "piano",
+  "sentence": "Mi hermana toca el piano.",
+  "sentence_key": "mi_hermana_toca_el_piano"
+ },
+ {
+  "id": "w492",
+  "category": "El tiempo libre",
+  "level": "A2",
+  "word": "el tambor",
+  "audio_key": "tambor",
+  "sentence": "El tambor suena muy fuerte.",
+  "sentence_key": "el_tambor_suena_muy_fuerte"
+ },
+ {
+  "id": "w493",
+  "category": "El tiempo libre",
+  "level": "A2",
+  "word": "el cantante",
+  "audio_key": "cantante",
+  "sentence": "El cantante tiene una voz bonita.",
+  "sentence_key": "el_cantante_tiene_una_voz_bonita"
+ },
+ {
+  "id": "w494",
+  "category": "El tiempo libre",
+  "level": "A2",
+  "word": "el cuadro",
+  "audio_key": "cuadro",
+  "sentence": "El cuadro está en la pared.",
+  "sentence_key": "el_cuadro_esta_en_la_pared"
+ },
+ {
+  "id": "w495",
+  "category": "El tiempo libre",
+  "level": "A2",
+  "word": "la orquesta",
+  "audio_key": "orquesta",
+  "sentence": "La orquesta toca esta noche.",
+  "sentence_key": "la_orquesta_toca_esta_noche"
+ },
+ {
+  "id": "w496",
+  "category": "El tiempo libre",
+  "level": "A2",
+  "word": "el periódico",
+  "audio_key": "periodico",
+  "sentence": "Mi padre lee el periódico por la mañana.",
+  "sentence_key": "mi_padre_lee_el_periodico_por_la_manana"
+ },
+ {
+  "id": "w497",
+  "category": "El tiempo libre",
+  "level": "A2",
+  "word": "el juguete",
+  "audio_key": "juguete",
+  "sentence": "El niño juega con sus juguetes.",
+  "sentence_key": "el_nino_juega_con_sus_juguetes"
+ },
+ {
+  "id": "w498",
+  "category": "El tiempo libre",
+  "level": "A2",
+  "word": "los globos",
+  "audio_key": "globos",
+  "sentence": "Hay globos de colores en la fiesta.",
+  "sentence_key": "hay_globos_de_colores_en_la_fiesta"
+ },
+ {
+  "id": "w499",
+  "category": "El tiempo libre",
+  "level": "A2",
+  "word": "el puzle",
+  "audio_key": "puzle",
+  "sentence": "Hacemos un puzle de mil piezas.",
+  "sentence_key": "hacemos_un_puzle_de_mil_piezas"
+ },
+ {
+  "id": "w500",
+  "category": "El tiempo libre",
+  "level": "A2",
+  "word": "la discoteca",
+  "audio_key": "discoteca",
+  "sentence": "Bailamos en la discoteca hasta tarde.",
+  "sentence_key": "bailamos_en_la_discoteca_hasta_tarde"
+ },
+ {
+  "id": "w501",
+  "category": "El dinero y las compras",
+  "level": "A2",
+  "word": "el cajero",
+  "audio_key": "cajero",
+  "sentence": "Saco dinero del cajero.",
+  "sentence_key": "saco_dinero_del_cajero"
+ },
+ {
+  "id": "w502",
+  "category": "El dinero y las compras",
+  "level": "A2",
+  "word": "la billetera",
+  "audio_key": "billetera",
+  "sentence": "Mi billetera es negra.",
+  "sentence_key": "mi_billetera_es_negra"
+ },
+ {
+  "id": "w503",
+  "category": "El dinero y las compras",
+  "level": "A2",
+  "word": "el carrito",
+  "audio_key": "carrito",
+  "sentence": "Empujo el carrito por el pasillo.",
+  "sentence_key": "empujo_el_carrito_por_el_pasillo"
+ },
+ {
+  "id": "w504",
+  "category": "El dinero y las compras",
+  "level": "A2",
+  "word": "el escaparate",
+  "audio_key": "escaparate",
+  "sentence": "Miro el escaparate de la tienda de ropa.",
+  "sentence_key": "miro_el_escaparate_de_la_tienda_de_ropa"
+ },
+ {
+  "id": "w505",
+  "category": "El dinero y las compras",
+  "level": "A2",
+  "word": "el efectivo",
+  "audio_key": "efectivo",
+  "sentence": "Prefiero pagar en efectivo.",
+  "sentence_key": "prefiero_pagar_en_efectivo"
+ },
+ {
+  "id": "w506",
+  "category": "El dinero y las compras",
+  "level": "A2",
+  "word": "la factura",
+  "audio_key": "factura",
+  "sentence": "La factura llega cada mes.",
+  "sentence_key": "la_factura_llega_cada_mes"
+ },
+ {
+  "id": "w507",
+  "category": "El dinero y las compras",
+  "level": "A2",
+  "word": "la librería",
+  "audio_key": "libreria",
+  "sentence": "Compro libros en la librería.",
+  "sentence_key": "compro_libros_en_la_libreria"
+ },
+ {
+  "id": "w508",
+  "category": "El dinero y las compras",
+  "level": "A2",
+  "word": "la joyería",
+  "audio_key": "joyeria",
+  "sentence": "La joyería está en el centro.",
+  "sentence_key": "la_joyeria_esta_en_el_centro"
+ },
+ {
+  "id": "w509",
+  "category": "El dinero y las compras",
+  "level": "A2",
+  "word": "el regalo",
+  "audio_key": "regalo",
+  "sentence": "Este regalo es para ti.",
+  "sentence_key": "este_regalo_es_para_ti"
+ },
+ {
+  "id": "w510",
+  "category": "El dinero y las compras",
+  "level": "A2",
+  "word": "la hucha",
+  "audio_key": "hucha",
+  "sentence": "Pongo monedas en la hucha.",
+  "sentence_key": "pongo_monedas_en_la_hucha"
+ },
+ {
+  "id": "w511",
+  "category": "El dinero y las compras",
+  "level": "A2",
+  "word": "la cola",
+  "audio_key": "cola",
+  "sentence": "Hay mucha cola en la tienda.",
+  "sentence_key": "hay_mucha_cola_en_la_tienda"
+ },
+ {
+  "id": "w512",
+  "category": "El dinero y las compras",
+  "level": "A2",
+  "word": "el centro comercial",
+  "audio_key": "centro_comercial",
+  "sentence": "Vamos al centro comercial el sábado.",
+  "sentence_key": "vamos_al_centro_comercial_el_sabado"
+ },
+ {
+  "id": "w513",
+  "category": "El dinero y las compras",
+  "level": "A2",
+  "word": "el monedero",
+  "audio_key": "monedero",
+  "sentence": "Llevo el monedero en el bolso.",
+  "sentence_key": "llevo_el_monedero_en_el_bolso"
+ },
+ {
+  "id": "w514",
+  "category": "El dinero y las compras",
+  "level": "A2",
+  "word": "la caja fuerte",
+  "audio_key": "caja_fuerte",
+  "sentence": "El dinero está en la caja fuerte.",
+  "sentence_key": "el_dinero_esta_en_la_caja_fuerte"
+ },
+ {
+  "id": "w515",
+  "category": "El dinero y las compras",
+  "level": "A2",
+  "word": "la calculadora",
+  "audio_key": "calculadora",
+  "sentence": "Uso la calculadora para sumar.",
+  "sentence_key": "uso_la_calculadora_para_sumar"
+ },
+ {
+  "id": "w516",
+  "category": "El dinero y las compras",
+  "level": "A2",
+  "word": "la lotería",
+  "audio_key": "loteria",
+  "sentence": "Mi tío juega a la lotería.",
+  "sentence_key": "mi_tio_juega_a_la_loteria"
+ },
+ {
+  "id": "w517",
+  "category": "El dinero y las compras",
+  "level": "A2",
+  "word": "la floristería",
+  "audio_key": "floristeria",
+  "sentence": "Compro flores en la floristería.",
+  "sentence_key": "compro_flores_en_la_floristeria"
+ },
+ {
+  "id": "w518",
+  "category": "El dinero y las compras",
+  "level": "A2",
+  "word": "la frutería",
+  "audio_key": "fruteria",
+  "sentence": "La frutería tiene fruta fresca.",
+  "sentence_key": "la_fruteria_tiene_fruta_fresca"
+ },
+ {
+  "id": "w519",
+  "category": "El dinero y las compras",
+  "level": "A2",
+  "word": "la pescadería",
+  "audio_key": "pescaderia",
+  "sentence": "El pescado fresco está en la pescadería.",
+  "sentence_key": "el_pescado_fresco_esta_en_la_pescaderia"
+ },
+ {
+  "id": "w520",
+  "category": "El dinero y las compras",
+  "level": "A2",
+  "word": "el quiosco",
+  "audio_key": "quiosco",
+  "sentence": "Compro el periódico en el quiosco.",
+  "sentence_key": "compro_el_periodico_en_el_quiosco"
+ },
+ {
+  "id": "w521",
+  "category": "El dinero y las compras",
+  "level": "A2",
+  "word": "la pastelería",
+  "audio_key": "pasteleria",
+  "sentence": "Compro tartas en la pastelería.",
+  "sentence_key": "compro_tartas_en_la_pasteleria"
+ },
+ {
+  "id": "w522",
+  "category": "El dinero y las compras",
+  "level": "A2",
+  "word": "la zapatería",
+  "audio_key": "zapateria",
+  "sentence": "Mis zapatos son de la zapatería.",
+  "sentence_key": "mis_zapatos_son_de_la_zapateria"
+ },
+ {
+  "id": "w523",
+  "category": "El dinero y las compras",
+  "level": "A2",
+  "word": "la ferretería",
+  "audio_key": "ferreteria",
+  "sentence": "Necesito un martillo de la ferretería.",
+  "sentence_key": "necesito_un_martillo_de_la_ferreteria"
+ },
+ {
+  "id": "w524",
+  "category": "El dinero y las compras",
+  "level": "A2",
+  "word": "la heladería",
+  "audio_key": "heladeria",
+  "sentence": "Vamos a la heladería después de comer.",
+  "sentence_key": "vamos_a_la_heladeria_despues_de_comer"
+ },
+ {
+  "id": "w525",
+  "category": "El dinero y las compras",
+  "level": "A2",
+  "word": "el sobre",
+  "audio_key": "sobre",
+  "sentence": "Pongo el dinero en un sobre.",
+  "sentence_key": "pongo_el_dinero_en_un_sobre"
+ },
+ {
+  "id": "w601",
+  "category": "La salud",
+  "level": "A2",
+  "word": "el yeso",
+  "audio_key": "yeso",
+  "sentence": "Llevo un yeso en el brazo.",
+  "sentence_key": "llevo_un_yeso_en_el_brazo"
+ },
+ {
+  "id": "w602",
+  "category": "La salud",
+  "level": "A2",
+  "word": "la enfermera",
+  "audio_key": "enfermera",
+  "sentence": "La enfermera me pone la inyección.",
+  "sentence_key": "la_enfermera_me_pone_la_inyeccion"
+ },
+ {
+  "id": "w603",
+  "category": "La salud",
+  "level": "A2",
+  "word": "el dentista",
+  "audio_key": "dentista",
+  "sentence": "Voy al dentista mañana.",
+  "sentence_key": "voy_al_dentista_manana"
+ },
+ {
+  "id": "w605",
+  "category": "La salud",
+  "level": "A2",
+  "word": "la medicina",
+  "audio_key": "medicina",
+  "sentence": "Tomo la medicina cada día.",
+  "sentence_key": "tomo_la_medicina_cada_dia"
+ },
+ {
+  "id": "w606",
+  "category": "La salud",
+  "level": "A2",
+  "word": "la pastilla",
+  "audio_key": "pastilla",
+  "sentence": "Una pastilla cada ocho horas.",
+  "sentence_key": "una_pastilla_cada_ocho_horas"
+ },
+ {
+  "id": "w607",
+  "category": "La salud",
+  "level": "A2",
+  "word": "el jarabe",
+  "audio_key": "jarabe",
+  "sentence": "El jarabe es para la tos.",
+  "sentence_key": "el_jarabe_es_para_la_tos"
+ },
+ {
+  "id": "w608",
+  "category": "La salud",
+  "level": "A2",
+  "word": "la pomada",
+  "audio_key": "pomada",
+  "sentence": "Pongo pomada en la herida.",
+  "sentence_key": "pongo_pomada_en_la_herida"
+ },
+ {
+  "id": "w609",
+  "category": "La salud",
+  "level": "A2",
+  "word": "la inyección",
+  "audio_key": "inyeccion",
+  "sentence": "La inyección no duele.",
+  "sentence_key": "la_inyeccion_no_duele"
+ },
+ {
+  "id": "w610",
+  "category": "La salud",
+  "level": "A2",
+  "word": "la vacuna",
+  "audio_key": "vacuna",
+  "sentence": "La vacuna es importante.",
+  "sentence_key": "la_vacuna_es_importante"
+ },
+ {
+  "id": "w611",
+  "category": "La salud",
+  "level": "A2",
+  "word": "la tirita",
+  "audio_key": "tirita",
+  "sentence": "Necesito una tirita.",
+  "sentence_key": "necesito_una_tirita"
+ },
+ {
+  "id": "w613",
+  "category": "La salud",
+  "level": "A2",
+  "word": "la fiebre",
+  "audio_key": "fiebre",
+  "sentence": "Tengo fiebre y dolor de cabeza.",
+  "sentence_key": "tengo_fiebre_y_dolor_de_cabeza"
+ },
+ {
+  "id": "w614",
+  "category": "La salud",
+  "level": "A2",
+  "word": "la consulta",
+  "audio_key": "consulta",
+  "sentence": "La consulta es a las cinco.",
+  "sentence_key": "la_consulta_es_a_las_cinco"
+ },
+ {
+  "id": "w616",
+  "category": "La salud",
+  "level": "A2",
+  "word": "el estetoscopio",
+  "audio_key": "estetoscopio",
+  "sentence": "El médico lleva un estetoscopio.",
+  "sentence_key": "el_medico_lleva_un_estetoscopio"
+ },
+ {
+  "id": "w617",
+  "category": "La salud",
+  "level": "A2",
+  "word": "la mascarilla",
+  "audio_key": "mascarilla",
+  "sentence": "Llevo mascarilla en el hospital.",
+  "sentence_key": "llevo_mascarilla_en_el_hospital"
+ },
+ {
+  "id": "w618",
+  "category": "La salud",
+  "level": "A2",
+  "word": "la muela",
+  "audio_key": "muela",
+  "sentence": "Me duele una muela.",
+  "sentence_key": "me_duele_una_muela"
+ },
+ {
+  "id": "w619",
+  "category": "La salud",
+  "level": "A2",
+  "word": "el análisis",
+  "audio_key": "analisis",
+  "sentence": "El análisis de sangre es mañana.",
+  "sentence_key": "el_analisis_de_sangre_es_manana"
+ },
+ {
+  "id": "w620",
+  "category": "La salud",
+  "level": "A2",
+  "word": "la ambulancia",
+  "audio_key": "ambulancia",
+  "sentence": "Llamamos a la ambulancia.",
+  "sentence_key": "llamamos_a_la_ambulancia"
+ },
+ {
+  "id": "w621",
+  "category": "La salud",
+  "level": "A2",
+  "word": "la silla de ruedas",
+  "audio_key": "silla_de_ruedas",
+  "sentence": "Mi abuelo usa silla de ruedas.",
+  "sentence_key": "mi_abuelo_usa_silla_de_ruedas"
+ },
+ {
+  "id": "w604",
+  "category": "La salud",
+  "level": "A2",
+  "word": "la camilla",
+  "audio_key": "camilla",
+  "sentence": "El enfermero trae la camilla.",
+  "sentence_key": "el_enfermero_trae_la_camilla"
+ },
+ {
+  "id": "w612",
+  "category": "La salud",
+  "level": "A2",
+  "word": "el colirio",
+  "audio_key": "colirio",
+  "sentence": "Me pongo colirio en los ojos.",
+  "sentence_key": "me_pongo_colirio_en_los_ojos"
+ },
+ {
+  "id": "w626",
+  "category": "La salud",
+  "level": "A2",
+  "word": "la venda",
+  "audio_key": "venda",
+  "sentence": "La venda cubre la herida.",
+  "sentence_key": "la_venda_cubre_la_herida"
+ },
+ {
+  "id": "w624",
+  "category": "La salud",
+  "level": "A2",
+  "word": "el suero",
+  "audio_key": "suero",
+  "sentence": "El suero entra poco a poco.",
+  "sentence_key": "el_suero_entra_poco_a_poco"
+ },
+ {
+  "id": "w615",
+  "category": "La salud",
+  "level": "A2",
+  "word": "el bastón",
+  "audio_key": "baston",
+  "sentence": "Mi abuelo camina con un bastón.",
+  "sentence_key": "mi_abuelo_camina_con_un_baston"
+ },
+ {
+  "id": "w623",
+  "category": "La salud",
+  "level": "A2",
+  "word": "la clínica",
+  "audio_key": "clinica",
+  "sentence": "La clínica abre a las nueve.",
+  "sentence_key": "la_clinica_abre_a_las_nueve"
+ },
+ {
+  "id": "w625",
+  "category": "La salud",
+  "level": "A2",
+  "word": "el botiquín",
+  "audio_key": "botiquin",
+  "sentence": "El botiquín está en la cocina.",
+  "sentence_key": "el_botiquin_esta_en_la_cocina"
+ },
+ {
+  "id": "w701",
+  "category": "Los estudios",
+  "level": "A2",
+  "word": "la universidad",
+  "audio_key": "universidad",
+  "sentence": "Estudio en la universidad.",
+  "sentence_key": "estudio_en_la_universidad"
+ },
+ {
+  "id": "w702",
+  "category": "Los estudios",
+  "level": "A2",
+  "word": "el estudiante",
+  "audio_key": "estudiante",
+  "sentence": "El estudiante lee mucho.",
+  "sentence_key": "el_estudiante_lee_mucho"
+ },
+ {
+  "id": "w703",
+  "category": "Los estudios",
+  "level": "A2",
+  "word": "la clase",
+  "audio_key": "clase",
+  "sentence": "La clase empieza a las nueve.",
+  "sentence_key": "la_clase_empieza_a_las_nueve"
+ },
+ {
+  "id": "w704",
+  "category": "Los estudios",
+  "level": "A2",
+  "word": "el examen",
+  "audio_key": "examen",
+  "sentence": "Tengo un examen mañana.",
+  "sentence_key": "tengo_un_examen_manana"
+ },
+ {
+  "id": "w705",
+  "category": "Los estudios",
+  "level": "A2",
+  "word": "el sacapuntas",
+  "audio_key": "sacapuntas",
+  "sentence": "El sacapuntas está en el estuche.",
+  "sentence_key": "el_sacapuntas_esta_en_el_estuche"
+ },
+ {
+  "id": "w706",
+  "category": "Los estudios",
+  "level": "A2",
+  "word": "los deberes",
+  "audio_key": "deberes",
+  "sentence": "Hago los deberes por la tarde.",
+  "sentence_key": "hago_los_deberes_por_la_tarde"
+ },
+ {
+  "id": "w707",
+  "category": "Los estudios",
+  "level": "A2",
+  "word": "el cuaderno",
+  "audio_key": "cuaderno",
+  "sentence": "Escribo en el cuaderno.",
+  "sentence_key": "escribo_en_el_cuaderno"
+ },
+ {
+  "id": "w708",
+  "category": "Los estudios",
+  "level": "A2",
+  "word": "el lápiz",
+  "audio_key": "lapiz",
+  "sentence": "Escribo con lápiz.",
+  "sentence_key": "escribo_con_lapiz"
+ },
+ {
+  "id": "w709",
+  "category": "Los estudios",
+  "level": "A2",
+  "word": "el bolígrafo",
+  "audio_key": "boligrafo",
+  "sentence": "El bolígrafo es azul.",
+  "sentence_key": "el_boligrafo_es_azul"
+ },
+ {
+  "id": "w710",
+  "category": "Los estudios",
+  "level": "A2",
+  "word": "la mochila",
+  "audio_key": "mochila",
+  "sentence": "Mi mochila pesa mucho.",
+  "sentence_key": "mi_mochila_pesa_mucho"
+ },
+ {
+  "id": "w711",
+  "category": "Los estudios",
+  "level": "A2",
+  "word": "la pizarra",
+  "audio_key": "pizarra",
+  "sentence": "El profesor escribe en la pizarra.",
+  "sentence_key": "el_profesor_escribe_en_la_pizarra"
+ },
+ {
+  "id": "w712",
+  "category": "Los estudios",
+  "level": "A2",
+  "word": "el rotulador",
+  "audio_key": "rotulador",
+  "sentence": "Marco el título con rotulador.",
+  "sentence_key": "marco_el_titulo_con_rotulador"
+ },
+ {
+  "id": "w713",
+  "category": "Los estudios",
+  "level": "A2",
+  "word": "la carpeta",
+  "audio_key": "carpeta",
+  "sentence": "Guardo los papeles en la carpeta.",
+  "sentence_key": "guardo_los_papeles_en_la_carpeta"
+ },
+ {
+  "id": "w714",
+  "category": "Los estudios",
+  "level": "A2",
+  "word": "la regla",
+  "audio_key": "regla",
+  "sentence": "Dibujo una línea con la regla.",
+  "sentence_key": "dibujo_una_linea_con_la_regla"
+ },
+ {
+  "id": "w715",
+  "category": "Los estudios",
+  "level": "A2",
+  "word": "la goma",
+  "audio_key": "goma",
+  "sentence": "Borro el error con la goma.",
+  "sentence_key": "borro_el_error_con_la_goma"
+ },
+ {
+  "id": "w716",
+  "category": "Los estudios",
+  "level": "A2",
+  "word": "el pupitre",
+  "audio_key": "pupitre",
+  "sentence": "Mi pupitre está ordenado.",
+  "sentence_key": "mi_pupitre_esta_ordenado"
+ },
+ {
+  "id": "w717",
+  "category": "Los estudios",
+  "level": "A2",
+  "word": "el diccionario",
+  "audio_key": "diccionario",
+  "sentence": "Busco la palabra en el diccionario.",
+  "sentence_key": "busco_la_palabra_en_el_diccionario"
+ },
+ {
+  "id": "w718",
+  "category": "Los estudios",
+  "level": "A2",
+  "word": "el ejercicio",
+  "audio_key": "ejercicio",
+  "sentence": "Hago los ejercicios de la página.",
+  "sentence_key": "hago_los_ejercicios_de_la_pagina"
+ },
+ {
+  "id": "w719",
+  "category": "Los estudios",
+  "level": "A2",
+  "word": "los apuntes",
+  "audio_key": "apuntes",
+  "sentence": "Escribo apuntes en clase.",
+  "sentence_key": "escribo_apuntes_en_clase"
+ },
+ {
+  "id": "w720",
+  "category": "Los estudios",
+  "level": "A2",
+  "word": "el estuche",
+  "audio_key": "estuche",
+  "sentence": "Los lápices están en el estuche.",
+  "sentence_key": "los_lapices_estan_en_el_estuche"
+ },
+ {
+  "id": "w721",
+  "category": "Los estudios",
+  "level": "A2",
+  "word": "la agenda",
+  "audio_key": "agenda",
+  "sentence": "Apunto la fecha en la agenda.",
+  "sentence_key": "apunto_la_fecha_en_la_agenda"
+ },
+ {
+  "id": "w722",
+  "category": "Los estudios",
+  "level": "A2",
+  "word": "la grapadora",
+  "audio_key": "grapadora",
+  "sentence": "La grapadora no tiene grapas.",
+  "sentence_key": "la_grapadora_no_tiene_grapas"
+ },
+ {
+  "id": "w723",
+  "category": "Los estudios",
+  "level": "A2",
+  "word": "las tijeras",
+  "audio_key": "tijeras",
+  "sentence": "Corto el papel con tijeras.",
+  "sentence_key": "corto_el_papel_con_tijeras"
+ },
+ {
+  "id": "w725",
+  "category": "Los estudios",
+  "level": "A2",
+  "word": "la tiza",
+  "audio_key": "tiza",
+  "sentence": "Escribo con tiza.",
+  "sentence_key": "escribo_con_tiza"
+ },
+ {
+  "id": "w801",
+  "category": "Los medios",
+  "level": "A2",
+  "word": "el periodista",
+  "audio_key": "periodista",
+  "sentence": "El periodista hace preguntas.",
+  "sentence_key": "el_periodista_hace_preguntas"
+ },
+ {
+  "id": "w802",
+  "category": "Los medios",
+  "level": "A2",
+  "word": "la entrevista",
+  "audio_key": "entrevista",
+  "sentence": "La entrevista es a las diez.",
+  "sentence_key": "la_entrevista_es_a_las_diez"
+ },
+ {
+  "id": "w803",
+  "category": "Los medios",
+  "level": "A2",
+  "word": "el anuncio",
+  "audio_key": "anuncio",
+  "sentence": "El anuncio sale en la tele.",
+  "sentence_key": "el_anuncio_sale_en_la_tele"
+ },
+ {
+  "id": "w804",
+  "category": "Los medios",
+  "level": "A2",
+  "word": "la publicidad",
+  "audio_key": "publicidad",
+  "sentence": "Hay mucha publicidad en la calle.",
+  "sentence_key": "hay_mucha_publicidad_en_la_calle"
+ },
+ {
+  "id": "w805",
+  "category": "Los medios",
+  "level": "A2",
+  "word": "la revista",
+  "audio_key": "revista",
+  "sentence": "Compro una revista cada mes.",
+  "sentence_key": "compro_una_revista_cada_mes"
+ },
+ {
+  "id": "w806",
+  "category": "Los medios",
+  "level": "A2",
+  "word": "el titular",
+  "audio_key": "titular",
+  "sentence": "El titular está en la primera página.",
+  "sentence_key": "el_titular_esta_en_la_primera_pagina"
+ },
+ {
+  "id": "w807",
+  "category": "Los medios",
+  "level": "A2",
+  "word": "la prensa",
+  "audio_key": "prensa",
+  "sentence": "La prensa espera fuera.",
+  "sentence_key": "la_prensa_espera_fuera"
+ },
+ {
+  "id": "w808",
+  "category": "Los medios",
+  "level": "A2",
+  "word": "el reportaje",
+  "audio_key": "reportaje",
+  "sentence": "Vi un reportaje sobre el Nilo.",
+  "sentence_key": "vi_un_reportaje_sobre_el_nilo"
+ },
+ {
+  "id": "w809",
+  "category": "Los medios",
+  "level": "A2",
+  "word": "el telediario",
+  "audio_key": "telediario",
+  "sentence": "El telediario empieza a las nueve.",
+  "sentence_key": "el_telediario_empieza_a_las_nueve"
+ },
+ {
+  "id": "w810",
+  "category": "Los medios",
+  "level": "A2",
+  "word": "la emisora",
+  "audio_key": "emisora",
+  "sentence": "Esta emisora pone música árabe.",
+  "sentence_key": "esta_emisora_pone_musica_arabe"
+ },
+ {
+  "id": "w811",
+  "category": "Los medios",
+  "level": "A2",
+  "word": "la audiencia",
+  "audio_key": "audiencia",
+  "sentence": "La audiencia aplaudió mucho.",
+  "sentence_key": "la_audiencia_aplaudio_mucho"
+ },
+ {
+  "id": "w812",
+  "category": "Los medios",
+  "level": "A2",
+  "word": "el espectador",
+  "audio_key": "espectador",
+  "sentence": "El espectador mira el partido.",
+  "sentence_key": "el_espectador_mira_el_partido"
+ },
+ {
+  "id": "w813",
+  "category": "Los medios",
+  "level": "A2",
+  "word": "el blog",
+  "audio_key": "blog",
+  "sentence": "Escribo en mi blog cada semana.",
+  "sentence_key": "escribo_en_mi_blog_cada_semana"
+ },
+ {
+  "id": "w814",
+  "category": "Los medios",
+  "level": "A2",
+  "word": "la red social",
+  "audio_key": "red_social",
+  "sentence": "Paso mucho tiempo en las redes sociales.",
+  "sentence_key": "paso_mucho_tiempo_en_las_redes_sociales"
+ },
+ {
+  "id": "w815",
+  "category": "Los medios",
+  "level": "A2",
+  "word": "el mensaje",
+  "audio_key": "mensaje",
+  "sentence": "Te mando un mensaje luego.",
+  "sentence_key": "te_mando_un_mensaje_luego"
+ },
+ {
+  "id": "w816",
+  "category": "Los medios",
+  "level": "A2",
+  "word": "la llamada",
+  "audio_key": "llamada",
+  "sentence": "Tengo una llamada perdida.",
+  "sentence_key": "tengo_una_llamada_perdida"
+ },
+ {
+  "id": "w901",
+  "category": "La limpieza",
+  "level": "A2",
+  "word": "la lavadora",
+  "audio_key": "lavadora",
+  "sentence": "La lavadora está llena.",
+  "sentence_key": "la_lavadora_esta_llena"
+ },
+ {
+  "id": "w902",
+  "category": "La limpieza",
+  "level": "A2",
+  "word": "la plancha",
+  "audio_key": "plancha",
+  "sentence": "La plancha está caliente.",
+  "sentence_key": "la_plancha_esta_caliente"
+ },
+ {
+  "id": "w903",
+  "category": "La limpieza",
+  "level": "A2",
+  "word": "barrer",
+  "audio_key": "barrer",
+  "sentence": "Barro la cocina cada mañana.",
+  "sentence_key": "barro_la_cocina_cada_manana"
+ },
+ {
+  "id": "w904",
+  "category": "La limpieza",
+  "level": "A2",
+  "word": "la fregona",
+  "audio_key": "fregona",
+  "sentence": "La fregona está en el baño.",
+  "sentence_key": "la_fregona_esta_en_el_bano"
+ },
+ {
+  "id": "w905",
+  "category": "La limpieza",
+  "level": "A2",
+  "word": "el cubo",
+  "audio_key": "cubo",
+  "sentence": "Llena el cubo de agua.",
+  "sentence_key": "llena_el_cubo_de_agua"
+ },
+ {
+  "id": "w906",
+  "category": "La limpieza",
+  "level": "A2",
+  "word": "la basura",
+  "audio_key": "basura",
+  "sentence": "Saco la basura por la noche.",
+  "sentence_key": "saco_la_basura_por_la_noche"
+ },
+ {
+  "id": "w907",
+  "category": "La limpieza",
+  "level": "A2",
+  "word": "el trapo",
+  "audio_key": "trapo",
+  "sentence": "Limpio la mesa con el trapo.",
+  "sentence_key": "limpio_la_mesa_con_el_trapo"
+ },
+ {
+  "id": "w908",
+  "category": "La limpieza",
+  "level": "A2",
+  "word": "la aspiradora",
+  "audio_key": "aspiradora",
+  "sentence": "Paso la aspiradora los sábados.",
+  "sentence_key": "paso_la_aspiradora_los_sabados"
+ },
+ {
+  "id": "w909",
+  "category": "La limpieza",
+  "level": "A2",
+  "word": "tender",
+  "audio_key": "tender",
+  "sentence": "Tiendo la ropa en el balcón.",
+  "sentence_key": "tiendo_la_ropa_en_el_balcon"
+ },
+ {
+  "id": "w910",
+  "category": "La limpieza",
+  "level": "A2",
+  "word": "planchar",
+  "audio_key": "planchar",
+  "sentence": "Tengo que planchar la camisa.",
+  "sentence_key": "tengo_que_planchar_la_camisa"
+ },
+ {
+  "id": "w911",
+  "category": "La limpieza",
+  "level": "A2",
+  "word": "fregar",
+  "audio_key": "fregar",
+  "sentence": "Friego el suelo después de comer.",
+  "sentence_key": "friego_el_suelo_despues_de_comer"
+ },
+ {
+  "id": "w912",
+  "category": "La limpieza",
+  "level": "A2",
+  "word": "la colada",
+  "audio_key": "colada",
+  "sentence": "Hoy hago la colada.",
+  "sentence_key": "hoy_hago_la_colada"
+ },
+ {
+  "id": "w913",
+  "category": "La limpieza",
+  "level": "A2",
+  "word": "la cesta",
+  "audio_key": "cesta",
+  "sentence": "La ropa está en la cesta.",
+  "sentence_key": "la_ropa_esta_en_la_cesta"
+ },
+ {
+  "id": "w914",
+  "category": "La limpieza",
+  "level": "A2",
+  "word": "el estropajo",
+  "audio_key": "estropajo",
+  "sentence": "El estropajo está en el fregadero.",
+  "sentence_key": "el_estropajo_esta_en_el_fregadero"
+ },
+ {
+  "id": "w915",
+  "category": "La limpieza",
+  "level": "A2",
+  "word": "limpiar",
+  "audio_key": "limpiar",
+  "sentence": "Limpio el baño los viernes.",
+  "sentence_key": "limpio_el_bano_los_viernes"
+ },
+ {
+  "id": "w916",
+  "category": "La limpieza",
+  "level": "A2",
+  "word": "ordenar",
+  "audio_key": "ordenar",
+  "sentence": "Ordeno mi cuarto.",
+  "sentence_key": "ordeno_mi_cuarto"
+ },
+ {
+  "id": "w917",
+  "category": "La limpieza",
+  "level": "A2",
+  "word": "sucio",
+  "audio_key": "sucio",
+  "sentence": "El suelo está sucio.",
+  "sentence_key": "el_suelo_esta_sucio"
+ },
+ {
+  "id": "w918",
+  "category": "La limpieza",
+  "level": "A2",
+  "word": "limpio",
+  "audio_key": "limpio",
+  "sentence": "El vaso está limpio.",
+  "sentence_key": "el_vaso_esta_limpio"
+ }
+]
