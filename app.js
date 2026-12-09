@@ -39,7 +39,7 @@ lv=Math.floor(e.points/Tt)+1,
 wItem=i.items.find(d=>d.kind==="words"&&!Ca(e,d)),
 stItem=i.items.find(d=>d.kind==="story"&&!Ca(e,d)),
 story=(stItem&&ja.find(d=>d.id===stItem.id))||ja.find(d=>!e.storiesDone.includes(d.id))||ja[0],
-ctaLabel=H?"\u0643\u0645\u0651\u0644 \u0627\u0644\u0632\u064A\u0627\u062F\u0629":U?"\u062E\u0637\u0629 \u0632\u064A\u0627\u062F\u0629 \u0627\u0644\u0646\u0647\u0627\u0631\u062F\u0629":"\u0627\u0628\u062F\u0623 \u062F\u0631\u0633 \u0627\u0644\u0646\u0647\u0627\u0631\u062F\u0629",
+ctaLabel=H?"\u0643\u0645\u0651\u0644 \u0627\u0644\u0632\u064A\u0627\u062F\u0629":U?"\u062E\u0637\u0629 \u0632\u064A\u0627\u062F\u0629 \u0627\u0644\u0646\u0647\u0627\u0631\u062F\u0629":"\u0627\u0628\u062f\u0623 \u0627\u0644\u062f\u0631\u0633",
 ctaOn=H?a:U?l:a,
 firstW=wItem&&wItem.wordIds&&wItem.wordIds.length?sr.find(x=>x.id===wItem.wordIds[0]):null,
 cat=firstW?Ri[firstW.id]:null,
@@ -70,29 +70,28 @@ return E("div",{className:"hp",children:[
  E("div",{className:"hp-head",children:[
    E("div",{className:"hp-head-art","aria-hidden":"true",children:E(HpStreet,{})}),
    E("div",{className:"hp-head-row",children:[
-     E("span",{className:"hp-streak",children:[E(HpFlame,{}),E("b",{dir:"ltr",children:z(e.streak||0)}),E("i",{children:(e.streak||0)<=1?"\u064a\u0648\u0645":"\u0623\u064a\u0627\u0645"})]}),
+     E("span",{className:"hp-streak",children:[E(HpFlame,{}),E("b",{dir:"ltr",children:z(e.streak||0)}),E("i",{children:(e.streak||0)<=1?"\u064a\u0648\u0645":"\u0623\u064a\u0627\u0645"}),E("span",{className:"hp-dot",children:"\u00b7"}),E("b",{dir:"ltr",children:z(e.points||0)}),E("i",{children:"\u0646\u0642\u0637\u0629"})]}),
      E("div",{className:"hp-hi",children:[
-       E("span",{className:"hp-hello",children:"\u0623\u0647\u0644\u0627\u064b \u0628\u064a\u0643 \u00a1Hola!"}),
+       E("span",{className:"hp-hello",children:["\u0623\u0647\u0644\u0627\u064b \u0628\u064a\u0643 ",E("bdi",{dir:"ltr",children:"\u00a1Hola!"})]}),
        E("span",{className:"hp-sub",children:"\u062c\u0627\u0647\u0632 \u0646\u0643\u0645\u0644 \u0631\u062d\u0644\u062a\u0643 \u0641\u064a \u0627\u0644\u0625\u0633\u0628\u0627\u0646\u064a\u061f"}),
        E("span",{className:"hp-line","aria-hidden":"true"})]}),
      E("div",{className:"hp-av",children:[
-       E("span",{className:"hp-av-circle",children:E(HpFace,{})}),
-       E("button",{type:"button",className:"hp-gear","aria-label":"\u0627\u0644\u0625\u0639\u062f\u0627\u062f\u0627\u062a",onClick:function(){var n=document.querySelector(".hp-lv");if(n)n.scrollIntoView({block:"center",behavior:"smooth"})},children:E(HpGear,{})})]})
+       E("span",{className:"hp-av-circle",children:E(HpFace,{})})]})
    ]})]}),
  E("div",{className:"hp-hero",children:[
    E("div",{className:"hp-hero-photo",children:firstW?E(bu,{className:"hp-hero-img",src:firstW.img,alt:firstW.ar}):E("span",{className:"sp-ph-fallback"})}),
    E("div",{className:"hp-hero-body",children:[
-     E("span",{className:"hp-pill",children:[E("b",{dir:"ltr",children:lvNow})," \u00B7 ",E("span",{children:"\u0627\u0644\u064a\u0648\u0645 "+z(v)})]}),
+     E("span",{className:"hp-pill",children:[E("bdi",{dir:"ltr",children:lvNow})," \u00B7 ",E("span",{children:"\u0627\u0644\u064a\u0648\u0645 "+z(v)})]}),
      E("div",{className:"hp-hero-title",children:[
        E("span",{className:"hp-hero-ar",children:heroAr}),
        E("span",{className:"hp-hero-sep",children:"|"}),
-       E("span",{className:"hp-hero-es",dir:"ltr",children:heroEs})]}),
+       E("bdi",{className:"hp-hero-es",dir:"ltr",children:heroEs})]}),
      E("div",{className:"hp-hero-row",children:[
        E("b",{className:"hp-hero-pct",dir:"ltr",children:z(pct)+"\u066A"}),
-       E("span",{className:"hp-hero-bar",children:E("span",{className:"hp-hero-fill",style:{width:pct+"%"}})})]}),
-     E("div",{className:"hp-hero-foot",children:[
-       E("span",{className:"hp-hero-min",children:[E(HpClock,{}),E("span",{children:[z(totalMin)," \u062F\u0642\u064A\u0642\u0629"]})]}),
-       E("button",{type:"button",className:"hp-hero-cta",onClick:ctaOn,children:[E(HpPlay,{}),E("span",{children:ctaLabel})]})]})]})]}),
+       E("span",{className:"hp-hero-bar",children:pct>0?E("span",{className:"hp-hero-fill",style:{width:pct+"%"}}):null})]}),
+     E("button",{type:"button",className:"hp-hero-cta",onClick:ctaOn,children:[
+       E("span",{className:"hp-cta-main",children:[E(HpPlay,{}),E("span",{children:ctaLabel})]}),
+       E("span",{className:"hp-cta-chip",children:[E(HpClock,{}),E("span",{children:[z(totalMin)," \u062f\u0642\u064a\u0642\u0629"]})]})]})]})]}),
  E("div",{className:"hp-goal",children:[
    E("div",{className:"hp-goal-top",children:[E("span",{className:"hp-goal-t",children:"\u0647\u062f\u0641\u0643 \u0627\u0644\u0646\u0647\u0627\u0631\u062f\u0647"}),E(HpTarget,{})]}),
    E("div",{className:"hp-goal-body",children:[
@@ -108,14 +107,14 @@ return E("div",{className:"hp",children:[
    E("span",{className:"hp-lv-t",children:"\u0645\u0633\u062a\u0648\u0627\u0643"}),
    E("div",{className:"hp-lv-row",children:tl.filter(function(x){return Hi[x.id]}).map(function(x){
      var on=lvNow===x.id;
-     return E("button",{type:"button",className:"hp-lv-chip","data-on":on?"yes":"no","aria-pressed":on?"true":"false",onClick:function(){on||lp(x.id)},children:[E("b",{dir:"ltr",children:x.id}),E("i",{children:x.ar})]},x.id)})}),
-   E("span",{className:"hp-lv-note",children:["\u0628\u062a\u0630\u0627\u0643\u0631 \u0645\u0646 ",E("span",{dir:"ltr",children:lvNow})]})]}),
+     return E("button",{type:"button",className:"hp-lv-chip","data-on":on?"yes":"no","aria-pressed":on?"true":"false",onClick:function(){on||lp(x.id)},children:[E("bdi",{dir:"ltr",children:x.id}),E("i",{children:x.ar})]},x.id)})}),
+   E("span",{className:"hp-lv-note",children:["\u0628\u062a\u0630\u0627\u0643\u0631 \u0645\u0646 ",E("bdi",{dir:"ltr",children:lvNow})]})]}),
  E("div",{className:"hp-quick",children:[
    E("div",{className:"hp-quick-top",children:[E(HpBolt,{}),E("span",{children:"\u062a\u062f\u0631\u064a\u0628 \u0633\u0631\u064a\u0639"})]}),
    E("div",{className:"hp-cards",children:[
      E("button",{type:"button",className:"hp-card",onClick:function(){s({kind:"convo",id:convo.id})},children:[
        E("span",{className:"hp-card-art",children:E(HpCarlos,{})}),
-       E("span",{className:"hp-card-t",children:"\u0627\u062a\u0643\u0644\u0645 \u0645\u0639 Carlos"}),
+       E("span",{className:"hp-card-t",children:["\u0627\u062a\u0643\u0644\u0645 \u0645\u0639 ",E("bdi",{dir:"ltr",children:"Carlos"})]}),
        E("span",{className:"hp-card-pill",children:"\u0645\u062d\u0627\u062f\u062b\u0629 \u062c\u0627\u0647\u0632\u0629"})]}),
      E("button",{type:"button",className:"hp-card",onClick:function(){s({kind:"story",id:story.id})},children:[
        E("span",{className:"hp-card-art",children:E(HpListen,{})}),
@@ -129,7 +128,7 @@ return E("div",{className:"hp",children:[
    E("div",{className:"hp-phrase-art","aria-hidden":"true",children:E(HpStreet,{})}),
    E("div",{className:"hp-phrase-body",children:[
      E("span",{className:"hp-phrase-k",children:[E(HpStar,{}),"\u0639\u0628\u0627\u0631\u0629 \u0627\u0644\u064a\u0648\u0645"]}),
-     E("span",{className:"hp-phrase-es",dir:"ltr",children:ph.es}),
+     E("bdi",{className:"hp-phrase-es",dir:"ltr",children:ph.es}),
      E("span",{className:"hp-phrase-ar",children:ph.ar})]}),
    E("button",{type:"button",className:"hp-phrase-play","aria-label":"\u0627\u0633\u0645\u0639 \u0627\u0644\u0639\u0628\u0627\u0631\u0629",onClick:function(){Hr(ph.id)},children:E(HpPlay,{})})]}):null
 ]});
