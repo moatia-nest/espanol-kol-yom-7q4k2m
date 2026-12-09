@@ -1,0 +1,322 @@
+{
+ "version": 1,
+ "note": "Placement test question bank. Fixed order, reviewed before wiring.",
+ "rules": {
+  "total": 24,
+  "blocks": {
+   "A": "basics: everyday words + the first three grammar lessons + two listening clips",
+   "B": "harder: A2 vocabulary + the last four grammar lessons"
+  },
+  "a2_requires": "block A >= 9 of 12 AND block B >= 6 of 12",
+  "otherwise": "A1",
+  "skip": "skip button starts at A1 without scoring"
+ },
+ "blockA": [
+  {
+   "id": "a1",
+   "type": "es-ar",
+   "block": "A",
+   "prompt": "el pan",
+   "options": [
+    "عيش",
+    "لبن",
+    "جبنة"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "a2",
+   "type": "es-ar",
+   "block": "A",
+   "prompt": "la puerta",
+   "options": [
+    "شباك",
+    "باب",
+    "سرير"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "a3",
+   "type": "es-ar",
+   "block": "A",
+   "prompt": "el tren",
+   "options": [
+    "طيارة",
+    "عربية",
+    "قطر"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "a4",
+   "type": "es-ar",
+   "block": "A",
+   "prompt": "el vaso",
+   "options": [
+    "كوباية",
+    "طبق",
+    "معلقة"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "a5",
+   "type": "ar-es",
+   "block": "A",
+   "prompt": "بيت",
+   "options": [
+    "la mesa",
+    "la casa",
+    "la cama"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "a6",
+   "type": "ar-es",
+   "block": "A",
+   "prompt": "ملح",
+   "options": [
+    "el azúcar",
+    "el aceite",
+    "la sal"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "a7",
+   "type": "ar-es",
+   "block": "A",
+   "prompt": "قهوة",
+   "options": [
+    "el café",
+    "el té",
+    "el agua"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "a8",
+   "type": "grammar",
+   "block": "A",
+   "lesson": "g1",
+   "prompt": "___ casa es grande.",
+   "promptAr": "البيت كبير.",
+   "options": [
+    "el",
+    "la",
+    "los"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "a9",
+   "type": "grammar",
+   "block": "A",
+   "lesson": "g2",
+   "prompt": "___ casas son grandes.",
+   "promptAr": "البيوت كبيرة.",
+   "options": [
+    "el",
+    "la",
+    "las"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "a10",
+   "type": "grammar",
+   "block": "A",
+   "lesson": "g3",
+   "prompt": "Yo ___ de Egipto.",
+   "promptAr": "أنا من مصر.",
+   "options": [
+    "soy",
+    "estoy",
+    "tengo"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "a11",
+   "type": "listen",
+   "block": "A",
+   "audio": "w01",
+   "promptAr": "اسمع واختار اللي سمعته",
+   "options": [
+    "el café",
+    "el queso",
+    "la casa"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "a12",
+   "type": "listen",
+   "block": "A",
+   "audio": "w17",
+   "promptAr": "اسمع واختار اللي سمعته",
+   "options": [
+    "la cama",
+    "la casa",
+    "la mesa"
+   ],
+   "answer": 1
+  }
+ ],
+ "blockB": [
+  {
+   "id": "b1",
+   "type": "es-ar",
+   "block": "B",
+   "prompt": "la nevera",
+   "options": [
+    "تلاجة",
+    "مطبخ",
+    "مراية"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b2",
+   "type": "es-ar",
+   "block": "B",
+   "prompt": "el sueldo",
+   "options": [
+    "العقد",
+    "المرتب",
+    "المدير"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b3",
+   "type": "es-ar",
+   "block": "B",
+   "prompt": "la arena",
+   "options": [
+    "الحجر",
+    "البحر",
+    "الرمل"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "b4",
+   "type": "es-ar",
+   "block": "B",
+   "prompt": "la vergüenza",
+   "options": [
+    "الكسوف",
+    "الفرح",
+    "الخوف"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b5",
+   "type": "ar-es",
+   "block": "B",
+   "prompt": "الفرن",
+   "options": [
+    "la panadería",
+    "la tienda",
+    "el mercado"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b6",
+   "type": "ar-es",
+   "block": "B",
+   "prompt": "الزعل",
+   "options": [
+    "la alegría",
+    "la tristeza",
+    "el miedo"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b7",
+   "type": "ar-es",
+   "block": "B",
+   "prompt": "المحطة",
+   "options": [
+    "la calle",
+    "el barrio",
+    "la estación"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "b8",
+   "type": "ar-es",
+   "block": "B",
+   "prompt": "الشنطة",
+   "options": [
+    "el bolso",
+    "el cinturón",
+    "la gorra"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b9",
+   "type": "grammar",
+   "block": "B",
+   "lesson": "g4",
+   "prompt": "Nosotros ___ arroz. (comer)",
+   "promptAr": "بناكل رز.",
+   "options": [
+    "comemos",
+    "comen",
+    "como"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "b10",
+   "type": "grammar",
+   "block": "B",
+   "lesson": "g5",
+   "prompt": "¿___ un café? (querer, tú)",
+   "promptAr": "عايز قهوة؟",
+   "options": [
+    "Quiero",
+    "Quieres",
+    "Quiere"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b11",
+   "type": "grammar",
+   "block": "B",
+   "lesson": "g6",
+   "prompt": "Me ___ los libros.",
+   "promptAr": "بيعجبوني الكتب.",
+   "options": [
+    "gusta",
+    "gustan",
+    "gusto"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "b12",
+   "type": "grammar",
+   "block": "B",
+   "lesson": "g7",
+   "prompt": "¿___ cuesta el café?",
+   "promptAr": "القهوة بكام؟",
+   "options": [
+    "Cuánto",
+    "Cómo",
+    "Qué"
+   ],
+   "answer": 0
+  }
+ ]
+}

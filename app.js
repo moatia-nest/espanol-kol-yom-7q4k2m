@@ -86,7 +86,7 @@ return E("div",{className:"lh",children:[
    E("button",{type:"button",className:"lh-q",onClick:()=>wItem?s(wItem):a(),children:[
      E("span",{className:"lh-q-n",dir:"ltr",children:z(mst.A1||0)+" \u0645\u0646 "+z(dl.length)}),
      E("span",{className:"lh-q-l",children:"\u0643\u0644\u0645\u0627\u062A"}),
-     E("span",{className:"lh-q-s",children:wItem?z(wItem.wordIds.length)+" \u0643\u0644\u0645\u0629 \u062C\u062F\u064A\u062F\u0629":"\u0631\u0627\u062C\u0639 \u0643\u0644\u0645\u0627\u062A\u0643"})]}),
+     E("span",{className:"lh-q-s",children:wItem?z(wItem.wordIds.length)+" \u0643\u0644\u0645\u0629 \u062C\u062F\u064A\u062F\u0629 \u0627\u0644\u0646\u0647\u0627\u0631\u062F\u0629":"\u0631\u0627\u062C\u0639 \u0643\u0644\u0645\u0627\u062A\u0643"})]}),
    E("button",{type:"button",className:"lh-q",onClick:story?()=>os(story):void 0,disabled:!story,children:[
      E("span",{className:"lh-q-n",dir:"ltr",children:z(e.storiesDone.length)+" \u0645\u0646 "+z(ja.length)}),
      E("span",{className:"lh-q-l",children:"\u0642\u0635\u0629"}),
