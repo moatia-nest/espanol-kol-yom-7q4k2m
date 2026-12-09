@@ -37,3 +37,6 @@ Licences: 9 public domain or CC0, 5 CC BY, 11 CC BY-SA. Every attribution and sh
 - el azucar shows sugar sachets with printing on them; it is the one card where the subject itself carries text.
 - reservar rests on a printed "Table Reservee" card, which is the object itself rather than overlaid text.
 - cocina (next) must not reuse the camarero motif: servir should show the ladle in the pot, not a server carrying plates.
+
+## Dedupe swap (image version 26)
+13 cards replaced because their Spanish word already existed in an A1 category: plato, vaso, tenedor, cuchillo, cuchara, sopa, ensalada, helado, carne, pescado, sal, aceite, azúcar became copa, paella, pizza, hamburguesa, bocadillo, tarta, vino, cerveza, terraza, churros, cóctel, barra, chef (ids w353-w373). Credits for these are in the app's credit map. Cocina (nevera, olla, huevo, ajo, cebolla, fuego), rutina (toalla, espejo, ducha, pijama) and animales (pájaro, caballo) were swapped the same way. Kept on purpose: ratón, mañana, tarde (different meanings).
