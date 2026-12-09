@@ -216,15 +216,15 @@
   },
   {
    "id": "b5",
-   "type": "ar-es",
+   "type": "es-ar",
    "block": "B",
-   "prompt": "الفرن",
+   "prompt": "el horno",
    "options": [
-    "la panadería",
-    "la tienda",
-    "el mercado"
+    "حلة",
+    "الفرن",
+    "تلاجة"
    ],
-   "answer": 0
+   "answer": 1
   },
   {
    "id": "b6",
