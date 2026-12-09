@@ -1,6 +1,6 @@
 # La rutina (A2): where every photograph came from
 
-25 words, ids w401-w425, category `rutina`, level A2. Images are `img/rutina/<id>.jpg`, 960x640, served at `?v=18`.
+25 words, ids w401-w425, category `rutina`, level A2. Images are `img/rutina/<id>.jpg`, 960x640, served at `?v=19`.
 
 | id | word | Arabic | photo | creator | licence | source page | crop |
 |---|---|---|---|---|---|---|---|
@@ -10,7 +10,7 @@
 | w404 | lavarse | يغسل إيديه | Person rinsing a hand under a black faucet at a bathroom sink.jpg | Shixart1985 | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Person_rinsing_a_hand_under_a_black_faucet_at_a_bathroom_sink.jpg | centred crop 3:2 |
 | w405 | peinarse | يسرّح شعره | Woman With Wet Hair Using Hairbrush (51548089114).jpg | Gee Hair | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Woman_With_Wet_Hair_Using_Hairbrush_(51548089114).jpg | centred crop 3:2 |
 | w406 | afeitarse | يحلق دقنه | 7092224129 - Flickr - Cecilia Pipolo.jpg | Cecilia Pipolo | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:7092224129_-_Flickr_-_Cecilia_Pipolo.jpg | centred crop 3:2 |
-| w407 | vestirse | يلبس | Demonstration of Donning (Putting On) Personal Protective Equipment (PPE).webm | Centers for Disease Control and Prevention | Public domain | https://commons.wikimedia.org/wiki/File:Demonstration_of_Donning_(Putting_On)_Personal_Protective_Equipment_(PPE).webm | centred crop 3:2 |
+| w407 | vestirse | يلبس | Pulling sweater over her head (Unsplash).jpg | Brooke Cagle brookecagle | CC0 | https://commons.wikimedia.org/wiki/File:Pulling_sweater_over_her_head_(Unsplash).jpg | centred crop 3:2 |
 | w408 | acostarse | ينام في السرير | 1am (EST) (2744681657).jpg | Morgan from Montreal, Quebec, Canada | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:1am_(EST)_(2744681657).jpg | centred crop 3:2 |
 | w409 | el despertador | المنبه | DCF77-Wecker, analog und digital, 1.jpeg | Renardo la vulpo | CC0 | https://commons.wikimedia.org/wiki/File:DCF77-Wecker,_analog_und_digital,_1.jpeg | centred crop 3:2 |
 | w410 | el cepillo de dientes | فرشة الأسنان | Toothbrush 20050716 004.jpg | Jonas Bergsten | Public domain | https://commons.wikimedia.org/wiki/File:Toothbrush_20050716_004.jpg | centred crop 3:2 |
@@ -36,5 +36,5 @@
 - acostarse is a person lying in bed at night in blue light; it is the closest to going to bed that was found.
 - dormirse is a person asleep on a tree root, not a sofa; no free photo of someone asleep on a sofa exists. la siesta is a man in a hammock, so the two are both outdoor rest.
 - volver a casa is a house front door, no person. No clean free photo of someone walking up to a door was found.
-- levantarse is an unmade bed in daylight. vestirse is a person pulling a garment over their head (a gown demonstration).
+- levantarse is an unmade bed in daylight. vestirse is a woman pulling a knit jumper over her head.
 - almorzar and cenar were chosen so they differ: a shared table of dishes from above, and a roast dinner on a plate at an angle. desayuno is also a plate, from above.
