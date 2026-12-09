@@ -53,3 +53,5 @@ html,body,#root{margin:0;min-height:100%}html.theme-wine{--sp-bg1: #4a0722;--sp-
 .sp-word-audio{position:absolute;top:5px;inset-inline-start:5px;width:28px;height:28px;padding:0;border-radius:50%;border:0;display:grid;place-items:center;background:rgba(20,1,10,.78);color:#fff;z-index:2;box-shadow:0 1px 5px rgba(0,0,0,.45)}
 .sp-word-audio:active{transform:scale(.92)}
 .sp-word-audio svg{width:15px;height:15px}
+
+.sp-photo.sp-dayart{background-image:repeating-linear-gradient(45deg,rgba(212,175,55,.055) 0 1px,transparent 1px 18px),repeating-linear-gradient(-45deg,rgba(212,175,55,.055) 0 1px,transparent 1px 18px),linear-gradient(160deg,var(--sp-node-a),var(--sp-node-b));border-color:rgba(212,175,55,.4);box-shadow:0 16px 30px var(--sp-shadow),inset 0 0 0 7px rgba(212,175,55,.07),inset 0 0 0 8px rgba(212,175,55,.22)}
