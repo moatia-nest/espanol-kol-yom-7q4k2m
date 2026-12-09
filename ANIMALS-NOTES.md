@@ -18,7 +18,7 @@ subject-centred), served with `?v=10`. Word data lives in `app.js` in the catego
 | --- | --- | --- | --- | --- | --- | --- |
 | w326 | el perro | DSC09611a Search and Rescue Dog, Austrian Red Cross Perchtoldsdorf, 2024-10.jpg | Aciarium | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:DSC09611a_Search_and_Rescue_Dog,_Austrian_Red_Cross_Perchtoldsdorf,_2024-10.jpg | **flag: attribution licence** |
 | w327 | el gato | Cat November 2010-1a.jpg | Alvesgaspar | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Cat_November_2010-1a.jpg | **flag: attribution licence** |
-| w328 | el pájaro | Ploceus velatus beak open.jpg | Prosthetic Head | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Ploceus_velatus_beak_open.jpg | **flag: attribution licence** |
+| w328 | el pájaro | House Sparrow, England - May 09.jpg | Diliff | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:House_Sparrow,_England_-_May_09.jpg | **flag: share-alike licence** |
 | w329 | el caballo | Biandintz eta zaldiak - modified2.jpg | Mikel Ortega from Errenteria, Basque Country, Spain, with a  | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Biandintz_eta_zaldiak_-_modified2.jpg | **flag: attribution licence** |
 | w330 | la vaca | Cow (Fleckvieh breed) Oeschinensee Slaunger 2009-07-07.jpg | Kim Hansen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Cow_(Fleckvieh_breed)_Oeschinensee_Slaunger_2009-07-07.jpg | **flag: attribution licence** |
 | w331 | la oveja | Swaledale Sheep, Lake District, England - June 2009.jpg | User:Diliff | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Swaledale_Sheep,_Lake_District,_England_-_June_2009.jpg | **flag: attribution licence** |
@@ -42,7 +42,7 @@ subject-centred), served with `?v=10`. Word data lives in `app.js` in the catego
 | w340 | el mono | Monkey eating.jpg | Muhammad Mahdi Karim | GFDL 1.2 | https://commons.wikimedia.org/wiki/File:Monkey_eating.jpg |  |
 | w341 | el oso | Kamchatka Brown Bear near Dvuhyurtochnoe on 2015-07-23.jpg | Robert F. Tobler | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Kamchatka_Brown_Bear_near_Dvuhyurtochnoe_on_2015-07-23.jpg | **flag: attribution licence** |
 | w342 | la serpiente | AD2009Aug07 Natrix helvetica 01.jpg | Bernie | Public domain | https://commons.wikimedia.org/wiki/File:AD2009Aug07_Natrix_helvetica_01.jpg |  |
-| w343 | la araña | Stabilimentum in a garden spider web (43943).jpg | Rhododendrites | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Stabilimentum_in_a_garden_spider_web_(43943).jpg | **flag: attribution licence** |
+| w343 | la araña | Araneus diadematus (Clerck, 1757).JPG | Michael Gäbler | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Araneus_diadematus_(Clerck,_1757).JPG | **flag: share-alike licence** |
 | w344 | la mosca | Musca domestica September 2007-1.jpg | Alvesgaspar | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Musca_domestica_September_2007-1.jpg | **flag: attribution licence** |
 | w345 | la abeja | Honeybee landing on milkthistle02.jpg | Fir0002 | GFDL 1.2 | https://commons.wikimedia.org/wiki/File:Honeybee_landing_on_milkthistle02.jpg |  |
 | w346 | la mariposa | Peacock butterfly (Aglais io) 2.jpg | Charles J. Sharp | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Peacock_butterfly_(Aglais_io)_2.jpg | **flag: attribution licence** |
@@ -53,8 +53,7 @@ subject-centred), served with `?v=10`. Word data lives in `app.js` in the catego
 
 ## Open items
 
-- la araña is a spider in a web against leaves, the least clean frame of the 25.
-- el pájaro is a small yellow bird rather than a generic songbird; honest, but the
-  most common bird of a city is a pigeon or a sparrow if a better shot turns up.
+- la araña and el pájaro were replaced on 9 Dec with cleaner Commons shots (both CC BY-SA 3.0, flagged).
+
 - Sourcing notes: Wikimedia Commons text search worked for the animals one at a time;
   Openverse rate-limited after a few dozen requests, so Commons was the reliable path.
