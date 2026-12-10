@@ -401,7 +401,7 @@ html.home-on .sp-tab[aria-current=true]:after{content:"";position:absolute;inset
 .ai-ent-b{display:flex;flex-direction:column;gap:3px;text-align:right;padding:12px;border-radius:16px;border:1px solid var(--sp-hair);background:var(--sp-card);box-shadow:0 6px 16px var(--sp-shadow)}
 .ai-ent-t{font-size:13.5px;font-weight:900;color:#4a0722}
 .ai-ent-s{font-size:11px;font-weight:700;color:var(--sp-ink2);line-height:1.5}
-.ai-wrap{padding:0 0 10px;height:calc(100dvh - 150px);min-height:430px;display:flex;flex-direction:column}
+.ai-wrap{padding:0 0 8px;height:calc(100dvh - 54px - env(safe-area-inset-bottom,0px));min-height:430px;display:flex;flex-direction:column}
 .ai-list{display:flex;flex-direction:column;gap:8px;margin:6px 0 10px;flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding-bottom:4px}
 .ai-b{max-width:86%;border-radius:16px;padding:10px 12px;display:flex;flex-direction:column;gap:6px;border:1px solid var(--sp-hair)}
 .ai-b[data-r=user]{align-self:flex-start;background:#7a0d2e;border-color:transparent;color:#fff}
