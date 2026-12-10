@@ -29,7 +29,7 @@ const MAX_OUT = 300;            // max output tokens per Gemini call
 function cors(res) {
   res.headers.set("Access-Control-Allow-Origin", ALLOWED_ORIGIN);
   res.headers.set("Access-Control-Allow-Methods", "POST, OPTIONS");
-  res.headers.set("Access-Control-Allow-Headers", "content-type");
+  res.headers.set("Access-Control-Allow-Headers", "content-type, x-app-token");
   res.headers.set("Access-Control-Max-Age", "86400");
   res.headers.set("Vary", "Origin");
   return res;
