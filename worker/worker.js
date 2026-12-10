@@ -15,6 +15,8 @@ const MSG_BUSY = "الخدمة مشغولة دلوقتي. جرّب تاني بع
 const MSG_DOWN = "مش قادر أوصل للمدرّس دلوقتي. جرّب تاني بعد شوية.";
 const MSG_BAD = "مش فاهم الطلب. جرّب تاني.";
 const MSG_LONG = "الكلام طويل شوية. قصّره وجرّب تاني.";
+const MSG_SLOW = "استنى شوية بين كل رسالة والتانية.";
+const MSG_CAP = "وصلت لحد الاستخدام النهاردة. جرّب تاني بكرة.";
 
 // Guards. Nothing here is authentication: the app token ships in the public bundle too.
 // It only raises the bar above scanners and bots.
@@ -23,7 +25,9 @@ const MAX_BODY_BYTES = 12000;   // reject bigger request bodies outright
 const MAX_HISTORY = 10;         // messages of chat history kept per call
 const MAX_MSG_CHARS = 400;      // characters kept per message
 const RL_PER_MIN = 12;          // requests per IP per minute
-const DAY_CAP = 300;            // Gemini calls per UTC day, all callers together
+const COOLDOWN_SEC = 3;         // minimum gap between two calls from the same IP
+const IP_DAY_CAP = 120;         // Gemini calls per IP per UTC day
+const DAY_CAP = 600;            // Gemini calls per UTC day, all callers together
 const MAX_OUT = 300;            // max output tokens per Gemini call
 const MAX_VOICE_BYTES = 3200000; // /voice takes an audio clip, so it gets its own, bigger cap
 const MAX_AUDIO_CHARS = 3000000; // base64 characters of audio
@@ -202,6 +206,27 @@ async function bumpCounter(key, ttlSeconds) {
   }
 }
 
+// Minimum gap between two calls from one IP. Stored in the colo cache with a short
+// s-maxage, so it needs no storage product and expires on its own.
+async function cooldownOk(ip, seconds) {
+  try {
+    const cache = caches.default;
+    const req = new Request("https://rl.internal/cool/" + ip);
+    const now = Date.now();
+    const hit = await cache.match(req);
+    if (hit) {
+      const last = parseInt(await hit.text(), 10) || 0;
+      if (now - last < seconds * 1000) return false;
+    }
+    await cache.put(req, new Response(String(now), {
+      headers: { "cache-control": "s-maxage=" + (seconds + 5) },
+    }));
+    return true;
+  } catch (e) {
+    return true;
+  }
+}
+
 async function handleChat(body, key, dbg) {
   const level = clean(body.level, 8) || "A1";
   const raw = Array.isArray(body.messages) ? body.messages.slice(-MAX_HISTORY) : [];
@@ -299,11 +324,17 @@ export default {
     const cap = path === "/voice" ? MAX_VOICE_BYTES : MAX_BODY_BYTES;
     if (cl > cap) return cors(fail("too_large", MSG_LONG, 413));
     const ip = request.headers.get("cf-connecting-ip") || "unknown";
+    if (!(await cooldownOk(ip, COOLDOWN_SEC))) {
+      return cors(fail("cooldown", MSG_SLOW, 429));
+    }
     const minute = Math.floor(Date.now() / 60000);
     if ((await bumpCounter("https://rl.internal/ip/" + ip + "/" + minute, 120)) > RL_PER_MIN) {
       return cors(fail("rate_limited", MSG_BUSY, 429));
     }
     const day = new Date().toISOString().slice(0, 10);
+    if ((await bumpCounter("https://rl.internal/ipday/" + ip + "/" + day, 90000)) > IP_DAY_CAP) {
+      return cors(fail("ip_cap", MSG_CAP, 429));
+    }
     if ((await bumpCounter("https://rl.internal/day/" + day, 90000)) > DAY_CAP) {
       return cors(fail("rate_limited", MSG_BUSY, 429));
     }

@@ -423,3 +423,6 @@ html.home-on .sp-tab[aria-current=true]:after{content:"";position:absolute;inset
 .ai-spk-ico{width:15px;height:15px;display:block}
 .ph-btn[data-send=yes]{width:auto;height:30px;padding:0 10px;gap:5px;font-size:11.5px;font-weight:800;background:linear-gradient(180deg,var(--sp-primary-a),var(--sp-primary-b));border-color:transparent;color:#3a0716}
 .ph-btn[data-send=yes] .mic-ico{width:15px;height:15px}
+
+/* Privacy line above the AI inputs: the text leaves the device, the word audio does not. */
+.ai-priv{font-size:11px;line-height:1.7;color:#95606f;margin:8px 2px 6px;text-align:right}
