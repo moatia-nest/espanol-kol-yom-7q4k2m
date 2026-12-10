@@ -34,3 +34,27 @@ Credits: `/downloads/verbs/limpieza_credits.json`.
 - `sucio` and `limpio` are the adjective pair, shown as dirty sink vs spotless white bathroom (different motifs).
 - `la lavadora` needed four search rounds; the chosen frame is a single machine rather than a laundromat row.
 - `el cubo` needed three rounds; museum buckets with colour scale bars were rejected, the wooden bucket is a plain studio object.
+
+
+## Filled to 25 (December 2026)
+Added 7 words, ids w919-w925. Each has a photo, word audio, a Spanish example
+with Arabic translation, and an example clip.
+
+| id | word | Arabic | photo |
+| --- | --- | --- | --- |
+| w919 | la escoba | المقشة | fibre broom lying on grey (British Museum, Han dynasty) |
+| w920 | el recogedor | الجرّاف | dustpan with its brush on white |
+| w921 | el plumero | المنفضة | ostrich feather duster on white |
+| w922 | el tendedero | حبل الغسيل | washing hung on an outdoor line |
+| w923 | la lavandería | المغسلة | laundromat, rows of front-load machines |
+| w924 | la tintorería | الدراي كلين | dry-cleaning machines in a shop back room |
+| w925 | el guante de goma | الجوانتي المطاطي | yellow rubber gloves cleaning a stove |
+
+Decisions:
+- The earlier note said Commons had no clean broom photo. That was wrong: the
+  British Museum's Han dynasty broom is a plain object on grey, so la escoba is
+  in after all. barer keeps its own card.
+- la lavandería vs la tintorería: one is self-service machines, the other is the
+  pressing machines behind a dry cleaner's counter.
+- w925 shows the gloves at work rather than a pair of gloves on a shelf, because
+  every product shot on Commons carried packaging.

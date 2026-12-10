@@ -27,3 +27,10 @@ Photo notes:
 
 All images Wikimedia Commons, cropped to 3:2. Credits in img credits map (var il),
 machine copy in /downloads/verbs/estudios_credits.json.
+
+
+## Filled to 25 (December 2026)
+Added la graduación (w726), التخرّج: a graduate in cap and gown at a ceremony.
+Photo by Yu Chu Chin, CC BY-SA 4.0, cropped 3:2 from a portrait so the cap, the
+face and the edge of the gown all read at card size. Word audio, example, and
+example clip are in place like every other card.
