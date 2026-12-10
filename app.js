@@ -408,7 +408,7 @@ let mc=function(c){return c.words.filter(function(w){return mst[w.id]}).length};
 let lvLabel=function(x){return Hi[x.id]?x.id+" \u00b7 "+x.ar:x.id+" \u00b7 "+"\u0642\u0631\u064a\u0628\u0627\u064b"};
 return E("div",{dir:"rtl",children:[
  E("h2",{className:"sp-h2",children:"\u0627\u0644\u0645\u0648\u0633\u0648\u0639\u0629"}),
- E("p",{className:"sp-sub",children:or(sr.length)+" \u0643\u0644\u0645\u0629 \u0641\u064a "+or(Zr.length)+" \u0645\u062c\u0645\u0648\u0639\u0629."}),E("p",{className:"sp-note",style:{margin:"2px 0 8px",fontSize:"11px",opacity:0.5},children:["\u0627\u0644\u0646\u0633\u062e\u0629 ",E("span",{dir:"ltr",children:"34"})]}),
+ E("p",{className:"sp-sub",children:or(sr.length)+" \u0643\u0644\u0645\u0629 \u0641\u064a "+or(Zr.length)+" \u0645\u062c\u0645\u0648\u0639\u0629."}),E("p",{className:"sp-note",style:{margin:"2px 0 8px",fontSize:"12px",opacity:0.7},children:["\u0627\u0644\u0646\u0633\u062e\u0629 ",E("span",{dir:"ltr",children:"34"})]}),
  E("div",{className:"sp-search",children:[
    E("input",{className:"sp-search-in",value:a,onChange:function(h){s(h.target.value)},placeholder:"\u062f\u0648\u0651\u0631 \u0639\u0644\u0649 \u0643\u0644\u0645\u0629\u2026",inputMode:"search","aria-label":"\u0628\u062d\u062b"}),
    a?E("button",{type:"button",className:"sp-search-x",onClick:function(){s("")},"aria-label":"\u0627\u0645\u0633\u062d",children:"\u00d7"}):null]}),
