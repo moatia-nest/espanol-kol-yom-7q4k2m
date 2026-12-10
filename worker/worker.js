@@ -106,6 +106,29 @@ async function callGemini(key, system, contents, schema, dbg) {
   } catch (e) {
     return { error: fail("upstream", MSG_DOWN, 502) };
   }
+  // One retry when Google is briefly overloaded; it is a real condition, not a config error.
+  if (res.status === 503) {
+    await new Promise(function (r) { setTimeout(r, 500); });
+    try {
+      res = await fetch(url, {
+        method: "POST",
+        headers: { "content-type": "application/json", "x-goog-api-key": key },
+        body: JSON.stringify({
+          systemInstruction: { parts: [{ text: system }] },
+          contents: contents,
+          generationConfig: {
+            temperature: 0.6,
+            maxOutputTokens: MAX_OUT,
+            responseMimeType: "application/json",
+            responseSchema: schema,
+          },
+          safetySettings: [],
+        }),
+      });
+    } catch (e) {
+      return { error: fail("upstream", MSG_DOWN, 502) };
+    }
+  }
   if (res.status === 429) return { error: fail("rate_limited", MSG_BUSY, 429) };
   if (!res.ok) {
     let detail = "";
