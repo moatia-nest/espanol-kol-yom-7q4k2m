@@ -137,6 +137,8 @@ function bu({src:e,alt:r,className:i}){let[t,n]=(0,T.useState)(!1);return t||!e?
 function PlOn(){if(PlGate)return!0;try{return localStorage.getItem("sp.place")==="1"}catch(e){return!1}}
 
 var AI_URL=(function(){try{return window.__AI_URL||sessionStorage.getItem("ai.url")||""}catch(e){return ""}})();
+var AI_RUN="([\\u00ab\\u00bb\\u201c\\u201d\"]?[\\u00c0-\\u024fA-Za-z0-9][\\u00c0-\\u024fA-Za-z0-9'\\u2019\\-]*(?:[ ][\\u00c0-\\u024fA-Za-z0-9'\\u2019\\-]+)*[.!?,:;]?[\\u00ab\\u00bb\\u201c\\u201d\"]?)";
+function AiBi({t:e}){var s=String(e==null?"":e);var p=s.split(new RegExp(AI_RUN));return(0,o.jsx)("span",{children:p.map(function(x,n){return x&&/[A-Za-z\u00c0-\u024f]/.test(x)?(0,o.jsx)("bdi",{dir:"ltr",children:x},n):x})})}
 function aiErr(e){return (e&&e.message)?e.message:"\u0645\u0634 \u0642\u0627\u062f\u0631 \u0623\u0648\u0635\u0644 \u0644\u0644\u0645\u062f\u0631\u0651\u0633 \u062f\u0644\u0648\u0642\u062a\u064a. \u062c\u0631\u0651\u0628 \u062a\u0627\u0646\u064a."}
 function aiPost(path,payload){
 let url=AI_URL.replace(/\/+$/,"")+path;
@@ -165,9 +167,9 @@ E(Rr,{title:"\u0645\u062f\u0631\u0651\u0633 \u0627\u0644\u0645\u062d\u0627\u062f
 E("div",{className:"ai-list",children:msgs.map(function(m,n){
 return E("div",{className:"ai-b","data-r":m.role==="user"?"user":"tutor",children:[
 E("span",{className:"ai-bt",dir:m.role==="user"?"auto":"ltr",children:m.text}),
-m.corr?E("span",{className:"ai-corr",children:m.corr}):null]},n)}).concat([
+m.corr?E("span",{className:"ai-corr",children:E(AiBi,{t:m.corr})}):null]},n)}).concat([
 busy?E("div",{className:"ai-b","data-r":"tutor",children:E("span",{className:"ai-bt",children:"\u0628\u064a\u0641\u0643\u0631\u2026"})},"busy"):null,
-err?E("p",{className:"ai-note",children:err},"err"):null,
+err?E("p",{className:"ai-note",children:E(AiBi,{t:err})},"err"):null,
 E("div",{ref:endRef},void 0,"end")])}),
 E("div",{className:"ai-in-row",children:[
 E("input",{className:"ai-in",value:inp,dir:"auto",onChange:function(x){setInp(x.target.value)},onKeyDown:function(x){if(x.key==="Enter")send()},placeholder:"\u0627\u0643\u062a\u0628 \u0628\u0627\u0644\u0625\u0633\u0628\u0627\u0646\u064a\u2026","aria-label":"\u0631\u0633\u0627\u0644\u062a\u0643"}),
@@ -188,10 +190,10 @@ E(Rr,{title:"\u0635\u062d\u0651\u062d \u062c\u0645\u0644\u062a\u0643",onBack:e})
 E("p",{className:"sp-sub",children:"\u0627\u0643\u062a\u0628 \u062c\u0645\u0644\u0629 \u0628\u0627\u0644\u0625\u0633\u0628\u0627\u0646\u064a \u0648\u0647\u0646\u0635\u062d\u062d\u0647\u0627 \u0644\u0643 \u0648\u0646\u0642\u0648\u0644\u0643 \u0627\u0644\u063a\u0644\u0637 \u0641\u064a\u0646."}),
 E("textarea",{className:"ai-ta",value:txt,dir:"ltr",rows:3,onChange:function(x){setTxt(x.target.value)},placeholder:"Escribo espa\u00f1ol\u2026","aria-label":"\u0627\u0644\u062c\u0645\u0644\u0629"}),
 E("button",{type:"button",className:"sp-btn sp-btn-main",onClick:run,disabled:busy||!txt.trim(),children:busy?"\u0628\u0646\u0635\u062d\u062d\u2026":"\u0635\u062d\u0651\u062d"}),
-err?E("p",{className:"ai-note",children:err}):null,
+err?E("p",{className:"ai-note",children:E(AiBi,{t:err})}):null,
 res?E("div",{className:"ai-res",children:[
 E("p",{className:"ai-fix",dir:"ltr",children:res.corrected}),
-E("p",{className:"ai-why",children:res.explanation})]}):null
+E("p",{className:"ai-why",children:E(AiBi,{t:res.explanation})})]}):null
 ]})}
 var PL_N=25,PL_ORD=["pic","mean","gram","listen"];
 function plShuffle(a){var b=a.slice();for(var i=b.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=b[i];b[i]=b[j];b[j]=t}return b}
