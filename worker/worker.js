@@ -16,6 +16,16 @@ const MSG_DOWN = "مش قادر أوصل للمدرّس دلوقتي. جرّب �
 const MSG_BAD = "مش فاهم الطلب. جرّب تاني.";
 const MSG_LONG = "الكلام طويل شوية. قصّره وجرّب تاني.";
 
+// Guards. Nothing here is authentication: the app token ships in the public bundle too.
+// It only raises the bar above scanners and bots.
+const TOKEN_HEADER = "x-app-token";
+const MAX_BODY_BYTES = 12000;   // reject bigger request bodies outright
+const MAX_HISTORY = 10;         // messages of chat history kept per call
+const MAX_MSG_CHARS = 400;      // characters kept per message
+const RL_PER_MIN = 12;          // requests per IP per minute
+const DAY_CAP = 300;            // Gemini calls per UTC day, all callers together
+const MAX_OUT = 300;            // max output tokens per Gemini call
+
 function cors(res) {
   res.headers.set("Access-Control-Allow-Origin", ALLOWED_ORIGIN);
   res.headers.set("Access-Control-Allow-Methods", "POST, OPTIONS");
@@ -82,7 +92,7 @@ async function callGemini(key, system, contents, schema) {
         contents: contents,
         generationConfig: {
           temperature: 0.6,
-          maxOutputTokens: 400,
+          maxOutputTokens: MAX_OUT,
           responseMimeType: "application/json",
           responseSchema: schema,
         },
@@ -116,12 +126,28 @@ function clean(v, max) {
   return typeof v === "string" ? v.trim().slice(0, max) : "";
 }
 
+// Approximate counter kept in the colo cache. No storage product, no cost, no logs.
+async function bumpCounter(key, ttlSeconds) {
+  try {
+    const cache = caches.default;
+    const req = new Request(key);
+    const hit = await cache.match(req);
+    const n = (hit ? parseInt(await hit.text(), 10) || 0 : 0) + 1;
+    await cache.put(req, new Response(String(n), {
+      headers: { "cache-control": "s-maxage=" + ttlSeconds },
+    }));
+    return n;
+  } catch (e) {
+    return 0;
+  }
+}
+
 async function handleChat(body, key) {
   const level = clean(body.level, 8) || "A1";
-  const raw = Array.isArray(body.messages) ? body.messages.slice(-8) : [];
+  const raw = Array.isArray(body.messages) ? body.messages.slice(-MAX_HISTORY) : [];
   const contents = [];
   for (let i = 0; i < raw.length; i++) {
-    const text = clean(raw[i] && raw[i].text, 600);
+    const text = clean(raw[i] && raw[i].text, MAX_MSG_CHARS);
     if (!text) continue;
     contents.push({
       role: raw[i].role === "model" ? "model" : "user",
@@ -157,9 +183,13 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     const path = url.pathname.replace(/\/+$/, "");
-    // Health check: safe to open in a browser. It never shows the key, only whether one is set.
-    if (request.method === "GET" && (path === "" || path === "/health")) {
-      return cors(json({ ok: true, service: "espanol-ai", key: !!(env && env.GEMINI_API_KEY), model: MODEL }));
+    // Bare liveness: nothing about the key, the model or the account.
+    if (request.method === "GET" && path === "") return cors(json({ ok: true }));
+    // Detailed check, for us only: it needs the app token, and still never shows the key.
+    if (request.method === "GET" && path === "/health") {
+      const t = request.headers.get(TOKEN_HEADER) || "";
+      if (!env || !env.APP_TOKEN || t !== env.APP_TOKEN) return cors(fail("forbidden", MSG_BAD, 403));
+      return cors(json({ ok: true, key: !!env.GEMINI_API_KEY, model: MODEL, token: true }));
     }
     const origin = request.headers.get("Origin") || "";
     if (request.method === "OPTIONS") {
@@ -168,8 +198,21 @@ export default {
     }
     if (origin !== ALLOWED_ORIGIN) return new Response(JSON.stringify({ ok: false, code: "forbidden" }), { status: 403, headers: { "content-type": "application/json" } });
     if (request.method !== "POST") return cors(fail("method_not_allowed", MSG_BAD, 405));
-    const key = env && env.GEMINI_API_KEY;
+    if (!env || !env.APP_TOKEN) return cors(fail("not_configured", MSG_DOWN, 500));
+    if ((request.headers.get(TOKEN_HEADER) || "") !== env.APP_TOKEN) return cors(fail("forbidden", MSG_BAD, 403));
+    const key = env.GEMINI_API_KEY;
     if (!key) return cors(fail("not_configured", MSG_DOWN, 500));
+    const cl = parseInt(request.headers.get("content-length") || "0", 10) || 0;
+    if (cl > MAX_BODY_BYTES) return cors(fail("too_large", MSG_LONG, 413));
+    const ip = request.headers.get("cf-connecting-ip") || "unknown";
+    const minute = Math.floor(Date.now() / 60000);
+    if ((await bumpCounter("https://rl.internal/ip/" + ip + "/" + minute, 120)) > RL_PER_MIN) {
+      return cors(fail("rate_limited", MSG_BUSY, 429));
+    }
+    const day = new Date().toISOString().slice(0, 10);
+    if ((await bumpCounter("https://rl.internal/day/" + day, 90000)) > DAY_CAP) {
+      return cors(fail("rate_limited", MSG_BUSY, 429));
+    }
     let body;
     try {
       body = await request.json();

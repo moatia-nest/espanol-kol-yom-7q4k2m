@@ -137,12 +137,13 @@ function bu({src:e,alt:r,className:i}){let[t,n]=(0,T.useState)(!1);return t||!e?
 function PlOn(){if(PlGate)return!0;try{return localStorage.getItem("sp.place")==="1"}catch(e){return!1}}
 
 var AI_URL=(function(){try{return window.__AI_URL||sessionStorage.getItem("ai.url")||""}catch(e){return ""}})();
+var AI_TOKEN="8a11199e9455efded5df447588ff2f87";
 var AI_RUN="([\\u00ab\\u00bb\\u201c\\u201d\"]?[\\u00c0-\\u024fA-Za-z0-9][\\u00c0-\\u024fA-Za-z0-9'\\u2019\\-]*(?:[ ][\\u00c0-\\u024fA-Za-z0-9'\\u2019\\-]+)*[.!?,:;]?[\\u00ab\\u00bb\\u201c\\u201d\"]?)";
 function AiBi({t:e}){var s=String(e==null?"":e);var p=s.split(new RegExp(AI_RUN));return(0,o.jsx)("span",{children:p.map(function(x,n){return x&&/[A-Za-z\u00c0-\u024f]/.test(x)?(0,o.jsx)("bdi",{dir:"ltr",children:x},n):x})})}
 function aiErr(e){return (e&&e.message)?e.message:"\u0645\u0634 \u0642\u0627\u062f\u0631 \u0623\u0648\u0635\u0644 \u0644\u0644\u0645\u062f\u0631\u0651\u0633 \u062f\u0644\u0648\u0642\u062a\u064a. \u062c\u0631\u0651\u0628 \u062a\u0627\u0646\u064a."}
 function aiPost(path,payload){
 let url=AI_URL.replace(/\/+$/,"")+path;
-return fetch(url,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(payload)}).then(function(r){
+return fetch(url,{method:"POST",headers:{"content-type":"application/json","x-app-token":AI_TOKEN},body:JSON.stringify(payload)}).then(function(r){
 return r.text().then(function(t){let d=null;try{d=JSON.parse(t)}catch(x){}
 if(!r.ok||!d||d.ok===false)throw new Error((d&&d.message)||aiErr(null));
 return d})}).catch(function(e){throw new Error(aiErr(e))})}
