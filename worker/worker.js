@@ -155,6 +155,12 @@ async function handleCorrect(body, key) {
 
 export default {
   async fetch(request, env) {
+    const url = new URL(request.url);
+    const path = url.pathname.replace(/\/+$/, "");
+    // Health check: safe to open in a browser. It never shows the key, only whether one is set.
+    if (request.method === "GET" && (path === "" || path === "/health")) {
+      return cors(json({ ok: true, service: "espanol-ai", key: !!(env && env.GEMINI_API_KEY), model: MODEL }));
+    }
     const origin = request.headers.get("Origin") || "";
     if (request.method === "OPTIONS") {
       if (origin && origin !== ALLOWED_ORIGIN) return new Response(null, { status: 403 });
@@ -170,7 +176,6 @@ export default {
     } catch (e) {
       return cors(fail("bad_request", MSG_BAD, 400));
     }
-    const path = new URL(request.url).pathname.replace(/\/+$/, "");
     if (path === "/chat") return cors(await handleChat(body || {}, key));
     if (path === "/correct") return cors(await handleCorrect(body || {}, key));
     return cors(fail("not_found", MSG_BAD, 404));

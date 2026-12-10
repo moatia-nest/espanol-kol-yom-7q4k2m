@@ -1,0 +1,5 @@
+# Only used if the Worker is deployed through Workers Builds (Git) instead of the dashboard editor.
+# For the dashboard route you do not need this file: paste worker.js directly.
+name = "espanol-ai"
+main = "worker.js"
+compatibility_date = "2026-12-10"
