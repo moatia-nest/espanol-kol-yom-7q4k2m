@@ -60,6 +60,7 @@ const TUTOR_SYSTEM = [
   "3. If there is no mistake, the correction field must be an empty string.",
   "4. Never answer in Arabic inside the reply field; Arabic belongs only in the correction field.",
   "5. Keep both fields short. No lists, no markdown, no emojis.",
+  "6. Spanish text uses Latin punctuation only: ? ! , . and the opening marks ¿ ¡. Never use Arabic punctuation such as \u061f or \u060c inside Spanish.",
 ].join(" ");
 
 const CORRECT_SYSTEM = [
@@ -68,6 +69,7 @@ const CORRECT_SYSTEM = [
   "Return the explanation in the explanation field: one or two short sentences in Egyptian Arabic saying what was wrong and why.",
   "If the sentence is already correct, repeat it unchanged and say in Arabic that it is correct.",
   "No markdown, no lists, no emojis. Arabic only in the explanation field.",
+  "Spanish text uses Latin punctuation only: ? ! , . and the opening marks ¿ ¡. Never use Arabic punctuation such as \u061f or \u060c inside the corrected sentence.",
 ].join(" ");
 
 const VOICE_SYSTEM = [
@@ -76,6 +78,7 @@ const VOICE_SYSTEM = [
   "2. reply: answer him in Spanish at his level, one or two short sentences, and end with one simple question that keeps the conversation going.",
   "3. correction: if his Spanish had a mistake, one short Egyptian Arabic sentence (110 characters at most) with the fix and why. Otherwise leave it empty.",
   "No markdown, no lists, no emojis.",
+  "Spanish text uses Latin punctuation only: ? ! , . and the opening marks ¿ ¡. Never use Arabic punctuation such as \u061f or \u060c inside the reply.",
 ].join(" ");
 
 const VOICE_SCHEMA = {
@@ -178,6 +181,11 @@ function clean(v, max) {
   return typeof v === "string" ? v.trim().slice(0, max) : "";
 }
 
+// Spanish fields only: an Arabic question mark or comma has no place in Spanish text.
+function latinPunct(v) {
+  return typeof v === "string" ? v.replace(/\u061f/g, "?").replace(/\u060c/g, ",").replace(/\u061b/g, ";") : "";
+}
+
 // Approximate counter kept in the colo cache. No storage product, no cost, no logs.
 async function bumpCounter(key, ttlSeconds) {
   try {
@@ -212,7 +220,7 @@ async function handleChat(body, key, dbg) {
   if (r.error) return r.error;
   const reply = clean(r.value.reply, 600);
   if (!reply) return fail("upstream", MSG_DOWN, 502);
-  return json({ ok: true, reply: reply, correction: clean(r.value.correction, 140) });
+  return json({ ok: true, reply: latinPunct(reply), correction: clean(r.value.correction, 140) });
 }
 
 async function handleCorrect(body, key, dbg) {
@@ -229,7 +237,7 @@ async function handleCorrect(body, key, dbg) {
   if (r.error) return r.error;
   const corrected = clean(r.value.corrected, 600);
   if (!corrected) return fail("upstream", MSG_DOWN, 502);
-  return json({ ok: true, corrected: corrected, explanation: clean(r.value.explanation, 400) });
+  return json({ ok: true, corrected: latinPunct(corrected), explanation: clean(r.value.explanation, 400) });
 }
 
 async function handleVoice(body, key, dbg) {
@@ -259,7 +267,7 @@ async function handleVoice(body, key, dbg) {
   return json({
     ok: true,
     transcript: clean(r.value.transcript, 300),
-    reply: reply,
+    reply: latinPunct(reply),
     correction: clean(r.value.correction, 140),
   });
 }
