@@ -171,7 +171,7 @@ let fr=new FileReader();
 fr.onerror=function(){setBusy(!1);setWhat("");setErr("\u0645\u0634 \u0642\u0627\u062f\u0631 \u0623\u0642\u0631\u0627 \u0627\u0644\u062a\u0633\u062c\u064a\u0644. \u062c\u0631\u0651\u0628 \u062a\u0627\u0646\u064a.")};
 fr.onload=function(){
 let s2=String(fr.result||"");let i=s2.indexOf(",");if(i>=0)s2=s2.slice(i+1);
-aiPost("/voice",{level:lv||"A1",mime:b.type||"audio/webm",audio:s2,messages:hist()}).then(function(d){
+aiPost("/voice",{level:lv||"A1",mime:String(b.type||"audio/webm").split(";")[0],audio:s2,messages:hist()}).then(function(d){
 let said=String(d.transcript||"").trim();
 if(!said){setBusy(!1);setWhat("");setErr("\u0645\u0634 \u0633\u0627\u0645\u0639\u0643 \u0643\u0648\u064a\u0633. \u062c\u0631\u0651\u0628 \u062a\u0627\u0646\u064a \u0642\u0631\u064a\u0628 \u0645\u0646 \u0627\u0644\u0645\u0627\u064a\u0643.");return}
 setMsgs(function(cur){return cur.concat([{role:"user",text:said},{role:"model",text:d.reply,corr:d.correction||""}])});

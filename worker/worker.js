@@ -233,7 +233,7 @@ async function handleCorrect(body, key, dbg) {
 }
 
 async function handleVoice(body, key, dbg) {
-  const mime = String((body && body.mime) || "audio/webm").toLowerCase();
+  const mime = String((body && body.mime) || "audio/webm").toLowerCase().split(";")[0].trim();
   if (!MIME_OK[mime]) return fail("bad_audio", MSG_BAD, 415);
   const audio = typeof body.audio === "string" ? body.audio : "";
   if (!audio) return fail("bad_request", MSG_BAD, 400);
