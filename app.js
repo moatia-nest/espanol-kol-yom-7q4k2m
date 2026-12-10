@@ -211,7 +211,7 @@ E("div",{className:"sp-place-lv",children:[
 E("span",{className:"sp-place-lv-n",dir:"ltr",children:f.eff}),
 E("span",{className:"sp-place-lv-t",children:f.eff==="A2"?"\u0623\u0633\u0627\u0633\u064a":"\u0645\u0628\u062a\u062f\u0626"})]}),
 E("p",{className:"sp-note sp-note-center",children:["\u0635\u062d ",z(f.c),"\u00a0\u0645\u0646\u00a0",z(f.n)]}),
-E("p",{className:"pl-exp",children:exp}),
+f.nk==="keep"?null:E("p",{className:"pl-exp",children:exp}),
 noteEl,
 E("button",{type:"button",className:"sp-btn sp-btn-main",onClick:function(){r(f.eff,f.apply)},children:f.apply?"\u064a\u0644\u0627 \u0646\u0628\u062f\u0623":("\u0643\u0645\u0651\u0644 \u0639\u0644\u0649 "+f.eff)}),
 E("button",{type:"button",className:"sp-linkbtn",onClick:begin,children:"\u0623\u0639\u064a\u062f \u0627\u0644\u0627\u062e\u062a\u0628\u0627\u0631"})
