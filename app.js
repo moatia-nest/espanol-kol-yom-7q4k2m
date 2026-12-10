@@ -192,7 +192,7 @@ if(st==="intro")return E("div",{className:"sp-place",children:[
 E(Rr,{title:"\u0627\u062e\u062a\u0628\u0627\u0631 \u062a\u062d\u062f\u064a\u062f \u0627\u0644\u0645\u0633\u062a\u0648\u0649",onBack:e}),
 E("div",{className:"sp-card-body",children:[
 E("div",{className:"pl-intro",children:[
-E("span",{className:"pl-intro-n",dir:"ltr",children:"25"}),
+E("span",{className:"pl-intro-n",dir:"ltr",children:z(PL_N)}),
 E("span",{className:"pl-intro-t",children:"\u0633\u0624\u0627\u0644 \u00b7 \u0666-\u0667 \u062f\u0642\u0627\u064a\u0642"})]}),
 E("p",{className:"sp-sub",children:"\u0635\u0648\u0631\u060c \u0645\u0639\u0627\u0646\u064a\u060c \u0642\u0648\u0627\u0639\u062f\u060c \u0648\u0633\u0645\u0639. \u0644\u0648 \u062c\u0627\u0648\u0628\u062a \u0635\u062d \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0628\u062a\u0635\u0639\u0628\u060c \u0648\u0644\u0648 \u063a\u0644\u0637\u062a \u0628\u062a\u0647\u0648\u0646\u060c \u0639\u0634\u0627\u0646 \u0646\u0637\u0644\u0639 \u0645\u0633\u062a\u0648\u0627\u0643 \u0628\u062f\u0642\u0629."}),
 E("button",{type:"button",className:"sp-btn sp-btn-main",onClick:begin,children:"\u064a\u0644\u0627 \u0646\u0628\u062f\u0623"}),
@@ -221,7 +221,7 @@ if(!q)return null;
 let answered=pick!==null;
 let opts=q.o.map(function(m,c){
 let d=answered?(c===q.a?"ok":(c===pick?"bad":"idle")):"idle";
-if(q.t==="pic")return E("button",{type:"button",className:"pl-pic","data-state":d,onClick:function(){choose(c)},"aria-label":"\u0635\u0648\u0631\u0629"},E(bu,{src:m.img,alt:"",className:"pl-pic-img"}),c);
+if(q.t==="pic")return E("button",{type:"button",className:"pl-pic","data-state":d,onClick:function(){choose(c)},"aria-label":"\u0635\u0648\u0631\u0629",children:E(bu,{src:m.img,alt:"",className:"pl-pic-img"})},c);
 return E("div",{className:"sp-opt-row","data-state":d,children:
 E("button",{type:"button",className:"sp-opt-pick",onClick:function(){choose(c)},children:
 E("span",{className:"sp-opt-es",dir:q.t==="gram"?"ltr":"rtl",children:q.t==="gram"?m:m.ar})})},c)});
