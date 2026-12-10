@@ -8,7 +8,7 @@
 // Errors: {ok:false, code, message} with message already in Egyptian Arabic.
 
 const ALLOWED_ORIGIN = "https://moatia-nest.github.io";
-const MODEL = "gemini-2.5-flash-lite";
+const MODEL = "gemini-3.5-flash-lite";
 const API = "https://generativelanguage.googleapis.com/v1beta/models/";
 
 const MSG_BUSY = "الخدمة مشغولة دلوقتي. جرّب تاني بعد شوية.";
@@ -40,8 +40,12 @@ function json(obj, status) {
     headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" },
   });
 }
-function fail(code, message, status) {
-  return json({ ok: false, code: code, message: message }, status);
+function fail(code, message, status, upstreamStatus, detail) {
+  const out = { ok: false, code: code, message: message };
+  // Diagnosis for us only: the upstream HTTP status, and Gemini's own words when asked for with ?debug=1.
+  if (upstreamStatus) out.upstream_status = upstreamStatus;
+  if (detail && detail.length) out.upstream_detail = detail;
+  return json(out, status);
 }
 
 const TUTOR_SYSTEM = [
@@ -80,7 +84,7 @@ const CORRECT_SCHEMA = {
   required: ["corrected", "explanation"],
 };
 
-async function callGemini(key, system, contents, schema) {
+async function callGemini(key, system, contents, schema, dbg) {
   const url = API + MODEL + ":generateContent";
   let res;
   try {
@@ -103,7 +107,11 @@ async function callGemini(key, system, contents, schema) {
     return { error: fail("upstream", MSG_DOWN, 502) };
   }
   if (res.status === 429) return { error: fail("rate_limited", MSG_BUSY, 429) };
-  if (!res.ok) return { error: fail("upstream", MSG_DOWN, 502) };
+  if (!res.ok) {
+    let detail = "";
+    try { detail = (await res.text()).slice(0, 200); } catch (e) {}
+    return { error: fail("upstream", MSG_DOWN, 502, res.status, dbg ? detail : "") };
+  }
   let data;
   try {
     data = await res.json();
@@ -142,7 +150,7 @@ async function bumpCounter(key, ttlSeconds) {
   }
 }
 
-async function handleChat(body, key) {
+async function handleChat(body, key, dbg) {
   const level = clean(body.level, 8) || "A1";
   const raw = Array.isArray(body.messages) ? body.messages.slice(-MAX_HISTORY) : [];
   const contents = [];
@@ -156,14 +164,14 @@ async function handleChat(body, key) {
   }
   if (!contents.length || contents[contents.length - 1].role !== "user") return fail("bad_request", MSG_BAD, 400);
   const system = TUTOR_SYSTEM + " His current level in the app is " + level + ".";
-  const r = await callGemini(key, system, contents, CHAT_SCHEMA);
+  const r = await callGemini(key, system, contents, CHAT_SCHEMA, dbg);
   if (r.error) return r.error;
   const reply = clean(r.value.reply, 600);
   if (!reply) return fail("upstream", MSG_DOWN, 502);
   return json({ ok: true, reply: reply, correction: clean(r.value.correction, 140) });
 }
 
-async function handleCorrect(body, key) {
+async function handleCorrect(body, key, dbg) {
   const text = clean(body.text, 600);
   if (!text) return fail("bad_request", MSG_BAD, 400);
   if (text.length > 400) return fail("too_long", MSG_LONG, 413);
@@ -171,7 +179,8 @@ async function handleCorrect(body, key) {
     key,
     CORRECT_SYSTEM,
     [{ role: "user", parts: [{ text: text }] }],
-    CORRECT_SCHEMA
+    CORRECT_SCHEMA,
+    dbg
   );
   if (r.error) return r.error;
   const corrected = clean(r.value.corrected, 600);
@@ -219,8 +228,9 @@ export default {
     } catch (e) {
       return cors(fail("bad_request", MSG_BAD, 400));
     }
-    if (path === "/chat") return cors(await handleChat(body || {}, key));
-    if (path === "/correct") return cors(await handleCorrect(body || {}, key));
+    const dbg = url.searchParams.get("debug") === "1";
+    if (path === "/chat") return cors(await handleChat(body || {}, key, dbg));
+    if (path === "/correct") return cors(await handleCorrect(body || {}, key, dbg));
     return cors(fail("not_found", MSG_BAD, 404));
   },
 };
