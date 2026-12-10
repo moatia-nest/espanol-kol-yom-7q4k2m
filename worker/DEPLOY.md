@@ -40,3 +40,16 @@ the code editor does not work on a phone.
 - `POST /chat` -> `{ok, reply, correction}`; the correction is short Egyptian Arabic
 - `POST /correct` -> `{ok, corrected, explanation}`
 - Requests are only accepted with `Origin: https://moatia-nest.github.io`.
+
+## Abuse limits (in worker.js)
+
+| Limit | Value | Cache key | Answer when hit |
+| --- | --- | --- | --- |
+| Gap between two calls, same IP | 3 s | `rl.internal/cool/<ip>` | 429 `cooldown` - "استنى شوية بين كل رسالة والتانية." |
+| Calls per IP per UTC day | 120 | `rl.internal/ipday/<ip>/<date>` | 429 `ip_cap` - "وصلت لحد الاستخدام النهاردة. جرّب تاني بكرة." |
+| Calls per IP per minute | 12 | `rl.internal/ip/<ip>/<minute>` | 429 `rate_limited` |
+| Calls per UTC day, everyone | 600 | `rl.internal/day/<date>` | 429 `rate_limited` |
+
+All counters live in the per-colo cache (`caches.default`) with an s-maxage, so
+they need no storage product and expire on their own. They are per colo and
+approximate, not a global ledger.
