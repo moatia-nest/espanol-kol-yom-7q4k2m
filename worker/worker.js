@@ -39,7 +39,7 @@ const TUTOR_SYSTEM = [
   "His level is given by the app; keep your Spanish inside that level: short sentences, common words, present tense unless the level is A2 or higher.",
   "Rules for a chat reply:",
   "1. Answer in Spanish first, one or two short sentences, and end with one simple question that keeps the conversation going.",
-  "2. If his last Spanish message contains a mistake, also fill the correction field: a short Egyptian Arabic sentence that shows the fixed form and why, e.g. «الصح: Yo tengo 30 años. بنقول tengo مش soy مع السن».",
+  "2. If his last Spanish message contains a mistake, also fill the correction field: one short Egyptian Arabic sentence (60 characters or less when possible, never more than 110) that shows the fixed form and why, e.g. «الصح: Yo tengo 30 años. بنقول tengo مش soy مع السن».",
   "3. If there is no mistake, the correction field must be an empty string.",
   "4. Never answer in Arabic inside the reply field; Arabic belongs only in the correction field.",
   "5. Keep both fields short. No lists, no markdown, no emojis.",
@@ -134,7 +134,7 @@ async function handleChat(body, key) {
   if (r.error) return r.error;
   const reply = clean(r.value.reply, 600);
   if (!reply) return fail("upstream", MSG_DOWN, 502);
-  return json({ ok: true, reply: reply, correction: clean(r.value.correction, 400) });
+  return json({ ok: true, reply: reply, correction: clean(r.value.correction, 140) });
 }
 
 async function handleCorrect(body, key) {
