@@ -1,0 +1,6 @@
+# Used by Workers Builds, which runs from the repository root.
+# The same Worker config lives in worker/wrangler.toml for local runs from that folder;
+# each file is read relative to its own directory, so they do not conflict.
+name = "espanol-ai"
+main = "worker/worker.js"
+compatibility_date = "2026-12-10"
