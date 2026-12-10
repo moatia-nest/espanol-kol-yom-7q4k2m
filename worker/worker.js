@@ -25,6 +25,9 @@ const MAX_MSG_CHARS = 400;      // characters kept per message
 const RL_PER_MIN = 12;          // requests per IP per minute
 const DAY_CAP = 300;            // Gemini calls per UTC day, all callers together
 const MAX_OUT = 300;            // max output tokens per Gemini call
+const MAX_VOICE_BYTES = 3200000; // /voice takes an audio clip, so it gets its own, bigger cap
+const MAX_AUDIO_CHARS = 3000000; // base64 characters of audio
+const MIME_OK = { "audio/webm": 1, "audio/ogg": 1, "audio/mp4": 1, "audio/mpeg": 1, "audio/wav": 1, "audio/x-wav": 1, "audio/aac": 1, "audio/m4a": 1, "audio/3gpp": 1 };
 
 function cors(res) {
   res.headers.set("Access-Control-Allow-Origin", ALLOWED_ORIGIN);
@@ -66,6 +69,24 @@ const CORRECT_SYSTEM = [
   "If the sentence is already correct, repeat it unchanged and say in Arabic that it is correct.",
   "No markdown, no lists, no emojis. Arabic only in the explanation field.",
 ].join(" ");
+
+const VOICE_SYSTEM = [
+  "You receive a short audio clip of an Egyptian man learning Spanish, speaking into his study app.",
+  "1. transcript: write exactly what he said. Spanish stays in Spanish; if he mixed in Arabic, write that part in Arabic script. No more than 200 characters. If you cannot make out the words, leave it empty.",
+  "2. reply: answer him in Spanish at his level, one or two short sentences, and end with one simple question that keeps the conversation going.",
+  "3. correction: if his Spanish had a mistake, one short Egyptian Arabic sentence (110 characters at most) with the fix and why. Otherwise leave it empty.",
+  "No markdown, no lists, no emojis.",
+].join(" ");
+
+const VOICE_SCHEMA = {
+  type: "OBJECT",
+  properties: {
+    transcript: { type: "STRING" },
+    reply: { type: "STRING" },
+    correction: { type: "STRING" },
+  },
+  required: ["transcript", "reply", "correction"],
+};
 
 const CHAT_SCHEMA = {
   type: "OBJECT",
@@ -211,6 +232,38 @@ async function handleCorrect(body, key, dbg) {
   return json({ ok: true, corrected: corrected, explanation: clean(r.value.explanation, 400) });
 }
 
+async function handleVoice(body, key, dbg) {
+  const mime = String((body && body.mime) || "audio/webm").toLowerCase();
+  if (!MIME_OK[mime]) return fail("bad_audio", MSG_BAD, 415);
+  const audio = typeof body.audio === "string" ? body.audio : "";
+  if (!audio) return fail("bad_request", MSG_BAD, 400);
+  if (audio.length > MAX_AUDIO_CHARS) return fail("too_large", MSG_LONG, 413);
+  if (!/^[A-Za-z0-9+/=]+$/.test(audio.slice(0, 200))) return fail("bad_audio", MSG_BAD, 415);
+  const level = clean(body.level, 8) || "A1";
+  const contents = [];
+  const raw = Array.isArray(body.messages) ? body.messages.slice(-6) : [];
+  for (let i = 0; i < raw.length; i++) {
+    const t = clean(raw[i] && raw[i].text, MAX_MSG_CHARS);
+    if (!t) continue;
+    contents.push({ role: raw[i].role === "model" ? "model" : "user", parts: [{ text: t }] });
+  }
+  contents.push({
+    role: "user",
+    parts: [{ inlineData: { mimeType: mime, data: audio } }],
+  });
+  const system = VOICE_SYSTEM + " His current level in the app is " + level + ".";
+  const r = await callGemini(key, system, contents, VOICE_SCHEMA, dbg);
+  if (r.error) return r.error;
+  const reply = clean(r.value.reply, 600);
+  if (!reply) return fail("upstream", MSG_DOWN, 502);
+  return json({
+    ok: true,
+    transcript: clean(r.value.transcript, 300),
+    reply: reply,
+    correction: clean(r.value.correction, 140),
+  });
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -235,7 +288,8 @@ export default {
     const key = env.GEMINI_API_KEY;
     if (!key) return cors(fail("not_configured", MSG_DOWN, 500));
     const cl = parseInt(request.headers.get("content-length") || "0", 10) || 0;
-    if (cl > MAX_BODY_BYTES) return cors(fail("too_large", MSG_LONG, 413));
+    const cap = path === "/voice" ? MAX_VOICE_BYTES : MAX_BODY_BYTES;
+    if (cl > cap) return cors(fail("too_large", MSG_LONG, 413));
     const ip = request.headers.get("cf-connecting-ip") || "unknown";
     const minute = Math.floor(Date.now() / 60000);
     if ((await bumpCounter("https://rl.internal/ip/" + ip + "/" + minute, 120)) > RL_PER_MIN) {
@@ -254,6 +308,7 @@ export default {
     const dbg = url.searchParams.get("debug") === "1";
     if (path === "/chat") return cors(await handleChat(body || {}, key, dbg));
     if (path === "/correct") return cors(await handleCorrect(body || {}, key, dbg));
+    if (path === "/voice") return cors(await handleVoice(body || {}, key, dbg));
     return cors(fail("not_found", MSG_BAD, 404));
   },
 };

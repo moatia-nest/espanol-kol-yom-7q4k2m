@@ -418,3 +418,8 @@ html.home-on .sp-tab[aria-current=true]:after{content:"";position:absolute;inset
 .ai-fix{margin:0 0 8px;font-size:16px;font-weight:900;color:#4a0722;line-height:1.5}
 .ai-why{margin:0;font-size:12.5px;font-weight:700;color:var(--sp-ink2);line-height:1.7}
 
+.ai-spk{margin-top:2px;align-self:flex-start;width:26px;height:26px;border-radius:999px;border:1px solid var(--sp-hair);background:var(--sp-card-2);color:#7a0d2e;display:inline-flex;align-items:center;justify-content:center;padding:0}
+.ai-spk[data-on=yes]{background:var(--sp-gold-soft);border-color:var(--sp-gold-line)}
+.ai-spk-ico{width:15px;height:15px;display:block}
+.ph-btn[data-send=yes]{width:auto;height:30px;padding:0 10px;gap:5px;font-size:11.5px;font-weight:800;background:linear-gradient(180deg,var(--sp-primary-a),var(--sp-primary-b));border-color:transparent;color:#3a0716}
+.ph-btn[data-send=yes] .mic-ico{width:15px;height:15px}
