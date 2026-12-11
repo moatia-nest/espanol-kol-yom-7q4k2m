@@ -6,6 +6,19 @@ Scope: all 618 files under `img/` (the 600 words plus category extras), checked 
    not the object, is the subject.
 3. A visual pass over every image, 40 to a sheet with the word printed under each.
 
+## Status after build 44
+Replaced: w027 (bathroom), w625 (first aid box), w141 (employee, colour), w255 (school
+facade), w726 (graduates). Image cache version bumped 48 to 49. Credits added for each.
+
+Still open, found by the bottom-right corner pass:
+- w331 la oveja: "CANON" printed in the corner, likely a camera watermark.
+- w077 caro: a date stamp reading 2026.01.17 19:13 next to the price tags.
+
+Kept on purpose: w460 (the cup is the subject, the face is beside it), w263 (the marquee
+is the cinema), w523 (shelf packaging is incidental), w030 (packets are inside the fridge,
+the fridge is the subject), w118 (the label is on the bag itself), w210 (a newspaper page
+is the idea of "today"), w148 and w385 (no better openly licensed photo found yet).
+
 ## Must replace (5)
 
 | id | word | problem |
