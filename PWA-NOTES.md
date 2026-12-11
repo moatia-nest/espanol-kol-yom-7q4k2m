@@ -34,3 +34,26 @@ Live: manifest 200 `application/manifest+json`, all icons 200 `image/png`,
 sw.js 200, worker active and controlling, cache holds index.html + current
 `app.js?v=` + `app.css?v=` + icons. Not tested: Chrome's install prompt and a
 real offline open (needs a device).
+
+## One-item screens: the prev/next pattern (build 41)
+Every screen that opens one item from a list carries the same nav row, directly under
+the page header: `div.wc-nav` with the previous button on the right (`\u203a`), the
+position in the middle (`N من M`, Arabic-Indic via `or()`), and the next button on the
+left (`\u2039`). Buttons are `button.wc-nav-b`, disabled at the ends.
+
+Rules the pattern follows:
+- The arrows walk **the list the item was opened from**, not the whole category.
+  Callers pass that list when they open the screen: category grid passes its
+  `words`, the encyclopedia grid and the search results pass the visible `hits`,
+  the قواعد tab passes `du`, the grammar search results pass `ghits`, the عبارات
+  tab and the phrase group screen pass their `phrases`.
+- Router state carries the list: `{kind:"word",word,list}`, `{kind:"phrase",phrase,list,grp}`,
+  `{kind:"gram",sec,list}`. A missing list falls back to the old full-category scan.
+- Moving between items must not carry state: every nav handler calls `Ti()` (stop any
+  clip) and `window.scrollTo(0,0)`, and quiz components are keyed by item id
+  (`Gq` in the grammar lesson) so a half-answered quiz resets. The say button (`Ha`)
+  already clears its failure line when its `id` changes.
+- Screens covered: word card (`h0`), phrase card (`ph0`, opened from the phrases tab,
+  the phrase group screen and the encyclopedia search), grammar lesson (`d0`).
+  Conversations and stories are multi-step sessions, not detail views, so they have
+  no arrows.
