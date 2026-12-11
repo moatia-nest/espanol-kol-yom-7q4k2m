@@ -437,3 +437,16 @@ html.home-on .sp-tab[aria-current=true]:after{content:"";position:absolute;inset
 .ph-card-ar{font-size:16px;color:var(--sp-ink2);margin-top:8px}
 .ph-row-btn{background:none;border:0;padding:0;font:inherit;color:inherit;text-align:right;display:flex;flex-direction:column;gap:2px;flex:1;min-width:0;cursor:pointer}
 .sp-phrase-btn{background:none;border:0;padding:0;font:inherit;color:inherit;text-align:right;width:100%;cursor:pointer}
+
+/* review entry + known-words count on the home screen */
+.hp-rev{margin:14px 14px 0;padding:14px 16px;border-radius:20px;background:#fff;border:1px solid rgba(122,13,46,.12);box-shadow:0 6px 18px rgba(122,13,46,.06)}
+.hp-rev-top{display:flex;align-items:center;gap:8px;margin-bottom:10px;color:#7a0d2e}
+.hp-rev-t{font-weight:800;font-size:16px}
+.hp-rev-n{margin-inline-start:auto;font-size:12.5px;color:#8a6a72;background:rgba(122,13,46,.06);padding:3px 9px;border-radius:999px}
+.hp-rev-btn{width:100%;display:flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:14px;padding:12px 14px;background:#7a0d2e;color:#fff;font:inherit;font-weight:700;font-size:15px;cursor:pointer}
+.hp-rev-btn:active{transform:scale(.99)}
+.hp-know{margin-top:12px}
+.hp-know-t{display:block;font-size:12.5px;color:#6b5560;margin-bottom:6px}
+.hp-know-t b{color:#7a0d2e}
+.hp-know-bar{display:block;height:7px;border-radius:999px;background:rgba(122,13,46,.12);overflow:hidden}
+.hp-know-fill{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#b0731f,#e0a93c)}
