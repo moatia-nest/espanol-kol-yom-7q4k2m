@@ -10,9 +10,13 @@ Scope: all 618 files under `img/` (the 600 words plus category extras), checked 
 Replaced: w027 (bathroom), w625 (first aid box), w141 (employee, colour), w255 (school
 facade), w726 (graduates). Image cache version bumped 48 to 49. Credits added for each.
 
-Still open, found by the bottom-right corner pass:
-- w331 la oveja: "CANON" printed in the corner, likely a camera watermark.
-- w077 caro: a date stamp reading 2026.01.17 19:13 next to the price tags.
+Replaced after the corner pass (build 46, image cache ?v=50):
+- w331 la oveja: had a CANON camera watermark in the corner. Now a USDA public-domain
+  sheep in a green field.
+- w077 caro: had a date stamp 2026.01.17 19:13 next to the price tags. Now molten gold
+  being poured, no text or numbers.
+
+Seven replaced in total: w027, w625, w141, w255, w726, w331, w077.
 
 Kept on purpose: w460 (the cup is the subject, the face is beside it), w263 (the marquee
 is the cinema), w523 (shelf packaging is incidental), w030 (packets are inside the fridge,
