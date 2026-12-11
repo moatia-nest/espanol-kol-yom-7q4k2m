@@ -6,6 +6,21 @@ Scope: all 618 files under `img/` (the 600 words plus category extras), checked 
    not the object, is the subject.
 3. A visual pass over every image, 40 to a sheet with the word printed under each.
 
+## Body category, build 48 (image cache ?v=52)
+Ten of the twenty-five replaced after he flagged the nose by eye. The automated passes
+had cleared all of these.
+
+Replaced: w104 la nariz (pores close-up), w105 la boca (inside of a mouth), w107 el diente
+(a portrait, tooth incidental), w102 el pelo (mall background), w112 el dedo (dark, pointing
+at a lamp), w115 la espalda (lying face down on a bed), w116 el corazón (doctor with a
+stethoscope, no heart), w119 el hueso (cut bone specimens on black), w111 la mano (clasped
+hands in the dark), w117 el estómago (clutching the stomach in pain).
+
+Kept: w103 ojo, w106 oreja, w108 cuello, w109 hombro, w110 brazo, w113 pierna, w114 pie,
+w118 sangre, w124 rodilla, w123 lengua, w122 labio, w121 cara, w101 cabeza, w125 cuerpo.
+w120 la piel kept but flagged: a skin macro is the only honest treatment and every
+alternative was a dermatology photo.
+
 ## Status after build 44
 Replaced: w027 (bathroom), w625 (first aid box), w141 (employee, colour), w255 (school
 facade), w726 (graduates). Image cache version bumped 48 to 49. Credits added for each.
