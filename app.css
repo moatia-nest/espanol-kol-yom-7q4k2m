@@ -450,3 +450,6 @@ html.home-on .sp-tab[aria-current=true]:after{content:"";position:absolute;inset
 .hp-know-t b{color:#7a0d2e}
 .hp-know-bar{display:block;height:7px;border-radius:999px;background:rgba(122,13,46,.12);overflow:hidden}
 .hp-know-fill{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#b0731f,#e0a93c)}
+
+.hp-rev-top svg{width:22px;height:22px;display:block;flex:0 0 auto}
+.hp-rev-top>span:first-of-type{display:flex}
