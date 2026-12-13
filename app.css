@@ -484,3 +484,10 @@ html.home-on .sp-tab[aria-current=true]:after{content:"";position:absolute;inset
 .gr-lvh-code{font-size:12px;font-weight:900;letter-spacing:.08em;color:var(--sp-gold)}
 .gr-lvh-ar{font-size:12px;font-weight:700;color:var(--sp-ink3)}
 .gr-lvh:first-of-type{margin-top:6px}
+.lv-bar{display:flex;gap:4px;align-items:stretch;margin:2px 0 12px;padding:4px;border-radius:16px;background:var(--sp-card);border:1px solid var(--sp-hair);box-shadow:0 6px 16px var(--sp-shadow)}
+.lv-chip{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:7px 2px;border-radius:12px;border:1px solid transparent;background:transparent;color:var(--sp-card-ink);font:inherit;cursor:pointer}
+.lv-code{font-size:13px;font-weight:900;letter-spacing:.04em;direction:ltr}
+.lv-ar{font-size:10px;font-weight:700;color:var(--sp-card-ink2);white-space:nowrap}
+.lv-on{background:var(--sp-gold-soft);border-color:var(--sp-gold-line)}
+.lv-on .lv-code{color:var(--sp-gold-2)}
+.lv-lock{opacity:.42}
