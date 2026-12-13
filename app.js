@@ -452,7 +452,8 @@ let E=function(a,b){return(0,o.jsx)(a,b||{})};
 let done={};try{done=JSON.parse(localStorage.getItem("sp.gram")||"{}")}catch(x){}
 let hero=du.filter(function(x){return x.id==="g4"})[0]||du[0];
 let rows=(hero.tables&&hero.tables[0]&&hero.tables[0].rows)||[];
-let chips=rows.slice(0,3).map(function(r){return r[1]});
+let chips=rows.slice(0,3).map(function(r){return String(r[0]).split(" / ")[0]+" "+r[1]});
+let nextId=(du.filter(function(x){return !done[x.id]})[0]||{}).id;
 return E("div",{dir:"rtl",children:[
  E("h2",{className:"sp-h2",children:"\u0627\u0644\u0642\u0648\u0627\u0639\u062f"}),
  E("p",{className:"sp-sub",children:"\u0627\u0644\u0623\u0633\u0627\u0633\u064a\u0627\u062a \u0628\u062c\u062f\u0627\u0648\u0644 \u0648\u0623\u0645\u062b\u0644\u0629."}),
@@ -460,7 +461,7 @@ return E("div",{dir:"rtl",children:[
    E("span",{className:"gr-pill",children:"\u0642\u0627\u0639\u062f\u0629 \u0627\u0644\u0646\u0647\u0627\u0631\u062f\u0629"}),
    E("h3",{className:"gr-title",children:["\u0623\u0641\u0639\u0627\u0644 \u062a\u0646\u062a\u0647\u064a \u0628\u0640 ",E("bdi",{dir:"ltr",children:"-ar"})]}),
    E("p",{className:"gr-sub",children:"trabajar, hablar, estudiar"}),
-   E("div",{className:"gr-chips",children:chips.map(function(c,n){return E("span",{className:"gr-chip",key:n,children:c})})}),
+   E("div",{className:"gr-chips",children:chips.map(function(c,n){return E("span",{className:"gr-chip",dir:"ltr",key:n,children:c})})}),
    E("button",{type:"button",className:"gr-cta",onClick:function(){e(hero,du)},children:"\u0627\u0641\u062a\u062d \u0627\u0644\u062f\u0631\u0633"})]}),
  E("div",{className:"gr-head",children:[E("span",{className:"gr-head-t",children:"\u0643\u0644 \u0627\u0644\u0642\u0648\u0627\u0639\u062f"}),E("span",{className:"gr-head-n",children:z(du.length)+" \u062f\u0631\u0648\u0633"})]}),
  du.map(function(r,n){var d=done[r.id];return E("button",{type:"button",className:"gr-row",onClick:function(){e(r,du)},children:[
@@ -468,7 +469,7 @@ return E("div",{dir:"rtl",children:[
      E("span",{className:"gr-t",children:E(Mix,{t:r.ar})}),
      E("span",{className:"gr-s",dir:"ltr",children:r.es})]}),
    E("span",{className:"gr-num",children:z(n+1)}),
-   d?E("span",{className:"gr-chipst gr-chipst-done",children:"\u062a\u0645"}):(r.id==="g4"?E("span",{className:"gr-chipst",children:"\u062c\u062f\u064a\u062f"}):null)]},r.id)})
+   d?E("span",{className:"gr-chipst gr-chipst-done",children:"\u062a\u0645"}):(r.id===nextId?E("span",{className:"gr-chipst",children:"\u062c\u062f\u064a\u062f"}):E("span",{className:"gr-chipst",style:{opacity:.55},children:"\u0644\u0633\u0647"}))]},r.id)})
 ]})}function Gq({sec:e}){let[i,setI]=(0,T.useState)(0),[pick,setPick]=(0,T.useState)(null),[sc,setSc]=(0,T.useState)(0),[fin,setFin]=(0,T.useState)(false);let qs=e.quiz||[];if(!qs.length)return null;let save=q=>{try{let g=JSON.parse(localStorage.getItem("sp.gram")||"{}");g[e.id]={score:q,total:qs.length,at:Date.now()};localStorage.setItem("sp.gram",JSON.stringify(g))}catch(x){}};if(fin)return(0,o.jsxs)("div",{className:"sp-feedback","data-ok":sc===qs.length?"yes":"no",children:[(0,o.jsx)("p",{className:"sp-feedback-title",children:"\u062E\u0644\u0635\u062A: "+z(sc)+" \u0645\u0646 "+z(qs.length)+" \u0635\u062D"}),(0,o.jsx)("button",{type:"button",className:"sp-btn",onClick:()=>{setI(0);setPick(null);setSc(0);setFin(false)},children:"\u0623\u0639\u064A\u062F \u0627\u0644\u062F\u0631\u0633"})]});let q=qs[i];return(0,o.jsxs)("div",{children:[(0,o.jsx)("h3",{className:"sp-h3",children:"\u062C\u0631\u0651\u0628 \u0646\u0641\u0633\u0643"}),(0,o.jsxs)("p",{className:"sp-qcount",children:["\u0633\u0624\u0627\u0644 ",z(i+1)," \u0645\u0646 ",z(qs.length)]}),(0,o.jsx)(Ne,{es:q.q,ar:q.qAr,className:"sp-q"}),(0,o.jsx)("div",{className:"sp-options",children:q.options.map((m,c)=>{let d=pick===null?"idle":c===q.answer?"ok":c===pick?"bad":"idle";return(0,o.jsx)(Eu,{es:m,ar:q.optionsAr[c],state:d,onPick:()=>{if(pick===null){setPick(c);if(c===q.answer)setSc(v=>v+1)}}},c)})}),pick!==null?(0,o.jsxs)("div",{className:"sp-feedback","data-ok":pick===q.answer?"yes":"no",children:[(0,o.jsx)("p",{className:"sp-feedback-title",children:pick===q.answer?"\u0635\u062D":("\u0627\u0644\u0635\u062D: "+q.options[q.answer])}),(0,o.jsx)("button",{type:"button",className:"sp-btn",onClick:()=>{if(i+1<qs.length){setI(i+1);setPick(null)}else{setFin(true);save(sc)}},children:i+1<qs.length?"\u0627\u0644\u0633\u0624\u0627\u0644 \u0627\u0644\u0644\u064A \u0628\u0639\u062F\u0647":"\u062E\u0644\u0651\u0635 \u0627\u0644\u062F\u0631\u0633"})]}):null]})}function d0({sec:e,onBack:r,list:ls,onOpen:op}){
 (0,T.useEffect)(function(){try{window.scrollTo(0,0)}catch(x){}},[]);
 var _l=(ls&&ls.length)?ls:du,_i=-1;
