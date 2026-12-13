@@ -472,3 +472,7 @@ html.home-on .sp-tab[aria-current=true]:after{content:"";position:absolute;inset
 .sp-card-body .sp-note,.sp-notes .sp-note{font-size:13.5px;font-weight:600;color:var(--sp-card-ink);text-align:right;line-height:1.75}
 .sp-cat-hits{margin:2px 0 12px}
 .sp-cat-hits .gr-row{margin-bottom:6px}
+.ph-row-ar{font-size:14px;font-weight:600;color:var(--sp-card-ink);margin-top:3px;line-height:1.6}
+.ph-today-ar{font-size:14px;font-weight:600;color:var(--sp-card-ink);margin-top:4px;line-height:1.6}
+.gr-t{font-size:14px}
+.gr-s{font-size:12.5px}
