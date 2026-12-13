@@ -498,7 +498,7 @@ return E("div",{dir:"rtl",children:[
      E("span",{className:"ph-play-star",children:E(HpStar,{})}),
      E("span",{className:"ph-play-t",children:"\u0627\u0633\u0645\u0639 \u0627\u0644\u0639\u0628\u0627\u0631\u0629"}),
      E("span",{className:"ph-play-ico",children:(0,o.jsx)(ul,{size:18})})]})]}):null,
- E("div",{className:"ph-list",children:g?g.phrases.map(function(p){return E("div",{className:"ph-row",children:[
+ E("div",{className:"ph-list",children:g?g.phrases.filter(function(p){return !tp||p.id!==tp.id}).map(function(p){return E("div",{className:"ph-row",children:[
     E("button",{type:"button",className:"ph-row-txt ph-row-btn",onClick:function(){OP&&OP(p,g.phrases,g)},children:[
       E("span",{className:"ph-row-es",dir:"ltr",children:p.es}),
       E("span",{className:"ph-row-ar",children:p.ar})]}),
