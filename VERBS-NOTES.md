@@ -83,3 +83,23 @@ Second pass, after the four cards that read wrong at card size:
 - `/downloads/verbs/install.py` — 3:2 crop at 960x640, writes `img/verbs/`, deletes the png.
 - Note: `index.html` pins `app.js` with a content hash. Any change to `app.js` must bump
   that hash, or phones keep the cached old bundle.
+
+## Verb photo pass (build 61b, in progress)
+
+Target: the seven verb words whose photos say nothing about the verb.
+ser (w276), estar (w277), tener (w278), venir (w279), querer (w280), poder (w281), saber (w282).
+
+Judged at 88px (the tile size on a 390pt phone). Rules unchanged: real photograph,
+one clear subject, no lettering/brand/packaging, no drawing or painting, no black and
+white, no two cards in a category sharing a motif, credit every image.
+
+First sweep (Wikimedia Commons API, 3 candidates per verb) FAILED the standard:
+- ser: only museum paintings came back.
+- estar / tener / venir / poder: subjects too small or wrong action.
+- querer: two usable apple frames, but they read as "holding", not "wanting".
+Nothing shipped from it. Commons search matches titles, which is thin for abstract verbs.
+
+Next approach: source from the visual photo libraries the app already draws on
+(StockSnap / Pexels, CC0), in the cloud browser because curl gets a 403 from their
+search pages. Several candidates per verb, contact-sheet them at 88px, pick, then
+crop square (tiles are aspect-ratio 1/1, object-fit cover) and wire the credits.
