@@ -449,8 +449,8 @@ return E("div",{dir:"rtl",children:[
  E("p",{className:"sp-sub",children:"\u0627\u0644\u0623\u0633\u0627\u0633\u064a\u0627\u062a \u0628\u062c\u062f\u0627\u0648\u0644 \u0648\u0623\u0645\u062b\u0644\u0629."}),
  E("div",{className:"gr-hero",children:[
    E("span",{className:"gr-pill",children:"\u0642\u0627\u0639\u062f\u0629 \u0627\u0644\u0646\u0647\u0627\u0631\u062f\u0629"}),
-   E("h3",{className:"gr-title",children:["\u0623\u0641\u0639\u0627\u0644 \u062a\u0646\u062a\u0647\u064a \u0628\u0640 ",E("bdi",{dir:"ltr",children:"-ar"})]}),
-   E("p",{className:"gr-sub",children:"trabajar, hablar, estudiar"}),
+   E("h3",{className:"gr-title",children:E(Mix,{t:hero.ar})}),
+   E("p",{className:"gr-sub",dir:"ltr",children:hero.es}),
    E("div",{className:"gr-chips",children:chips.map(function(c,n){return E("span",{className:"gr-chip",dir:"ltr",key:n,children:c})})}),
    E("button",{type:"button",className:"gr-cta",onClick:function(){e(hero,list)},children:"\u0627\u0641\u062a\u062d \u0627\u0644\u062f\u0631\u0633"})]}),
  E("div",{className:"gr-head",children:[E("span",{className:"gr-head-t",children:"\u0643\u0644 \u0627\u0644\u0642\u0648\u0627\u0639\u062f"}),E("span",{className:"gr-head-n",children:z(list.length)+" \u062f\u0631\u0648\u0633"})]}),
