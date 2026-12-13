@@ -455,3 +455,6 @@ html.home-on .sp-tab[aria-current=true]:after{content:"";position:absolute;inset
 
 .hp-rev-top svg{width:22px;height:22px;display:block;flex:0 0 auto}
 .hp-rev-top>span:first-of-type{display:flex}
+.hp-cj-ico{width:22px;height:22px;border-radius:7px;background:linear-gradient(135deg,#b0731f,#e0a93c);color:#fff;font-size:12px;font-weight:900;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.hp-cj-btn{background:#fff;color:#7a0d2e;border:1.5px solid rgba(122,13,46,.45)}
+.hp-cj-btn svg{color:#7a0d2e}
