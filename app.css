@@ -476,3 +476,7 @@ html.home-on .sp-tab[aria-current=true]:after{content:"";position:absolute;inset
 .ph-today-ar{font-size:14px;font-weight:600;color:var(--sp-card-ink);margin-top:4px;line-height:1.6}
 .gr-t{font-size:14px}
 .gr-s{font-size:12.5px}
+.sp-ph-neutral{display:block;width:100%;aspect-ratio:4 / 3;border-radius:12px;background:radial-gradient(circle at 50% 48%,var(--sp-gold-soft) 0 9%,transparent 40%),linear-gradient(160deg,var(--sp-card-2),var(--sp-card));border:1px solid var(--sp-hair)}
+.sp-photo.sp-ph-neutral{aspect-ratio:4/3;border-radius:0}
+.sp-cat .sp-ph-neutral{width:64px;height:64px;flex:0 0 auto;border-radius:14px}
+.sp-word-tile .sp-ph-neutral,.sp-opt-img .sp-ph-neutral{aspect-ratio:1/1}
