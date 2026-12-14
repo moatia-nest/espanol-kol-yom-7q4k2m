@@ -61,7 +61,7 @@ if problems:
     sys.exit(1)
 # Level badge: the pill in the top bar must show the level the screen is rendering,
 # not the first open chip. Both the badge and the level chips must read the same value.
-badge_call = 'jsx)(a0,{points:t.points,streak:t.streak,level:(w&&w!=="all")?w:"A1"})'
+badge_call = 'jsx)(a0,{points:t.points,streak:t.streak,level:(w&&w!=="all")?w:((t.place&&t.place!=="all")?t.place:"A1")})'
 badge_fn = 'function a0({points:e,streak:r,level:lvp})'
 if badge_call not in src:
     problems.append("level badge is not wired to the screen level (the top bar would show the wrong level)")
