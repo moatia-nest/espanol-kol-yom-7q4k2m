@@ -1,0 +1,62 @@
+# -*- coding: utf-8 -*-
+"""Static level audit: every category must sit on a level the app can actually show.
+
+Run by dev/check.sh. Fails loudly if a category is orphaned on a level that has
+no chip in the level bar (the way A2 categories were invisible when the level
+switch did not take effect).
+"""
+import json
+import re
+import sys
+
+src = open('app.js', encoding='utf-8').read()
+
+# categories
+key = 'var au={"categories":'
+i = src.index(key)
+cats, _ = json.JSONDecoder().raw_decode(src[i + len(key):])
+
+# levels the bar offers, and which of them are open
+m = re.search(r'tl=\[(.*?)\],Hi=', src, re.S)
+if not m:
+    print("levels.py: could not find the level bar (tl)")
+    sys.exit(1)
+levels = re.findall(r'\{id:"([A-Z0-9]+)"[^}]*?open:!0', m.group(1))
+if not levels:
+    levels = re.findall(r'id:"([A-Z0-9]+)"', m.group(1))
+
+problems = []
+seen = {}
+by_level = {}
+for c in cats:
+    cid = c.get('id')
+    if not cid:
+        problems.append("category without id")
+        continue
+    if cid in seen:
+        problems.append("duplicate category id %s" % cid)
+    seen[cid] = 1
+    lvl = c.get('level') or 'A1'
+    by_level.setdefault(lvl, [0, 0])
+    by_level[lvl][0] += 1
+    by_level[lvl][1] += len(c.get('words') or [])
+    if lvl not in levels:
+        problems.append("category %s sits on level %s, which has no chip in the level bar" % (cid, lvl))
+    if not (c.get('words') or []):
+        problems.append("category %s has no words" % cid)
+    for w in c.get('words') or []:
+        if not w.get('ar') or not w.get('es'):
+            problems.append("word %s in %s is missing ar or es" % (w.get('id'), cid))
+
+order = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']
+print("levels:", ", ".join("%s %d cats / %d words" % (l, by_level[l][0], by_level[l][1])
+                           for l in order if l in by_level))
+for l in by_level:
+    if l not in levels:
+        print("  note: level %s has content but no open chip" % l)
+
+if problems:
+    for p in problems:
+        print("LEVEL PROBLEM:", p)
+    sys.exit(1)
+print("levels OK")
