@@ -289,3 +289,33 @@ if problems:
         print('LEVEL PROBLEM:', p)
     sys.exit(1)
 print('levels OK (twelve A2 tramites cards, photos, cues and audio)')
+
+# Phrase groups with Kore audio (A2): Pedir y dar direcciones and Hablar por
+# teléfono. Twelve phrases each, every phrase with its own clip file, wired, and
+# no id shared with another group.
+_si = src.index("var su=")
+grp_src = src[_si:src.index("]};", _si)]
+groups = {}
+for gid in ('direcciones', 'telefono'):
+    at = grp_src.find('"id":"%s"' % gid)
+    if at < 0:
+        problems.append('%s: phrase group missing' % gid)
+        continue
+    end = grp_src.find(']', at)
+    body = grp_src[at:end]
+    ids = re.findall(r'"id":"([a-z]+[0-9]{2})"', body)
+    if len(ids) != 12:
+        problems.append('%s: expected twelve phrases, found %d' % (gid, len(ids)))
+    groups[gid] = ids
+    for pid in ids:
+        path = 'clips/%s.mp3' % pid
+        if not Path(path).is_file() or ('"%s":"./%s"' % (pid, path)) not in src:
+            problems.append('%s: clip is missing or not wired for %s' % (gid, pid))
+all_ids = [i for v in groups.values() for i in v]
+if len(all_ids) != len(set(all_ids)):
+    problems.append('phrase ids are not unique across the two new groups')
+if problems:
+    for p in problems:
+        print('LEVEL PROBLEM:', p)
+    sys.exit(1)
+print('levels OK (two A2 phrase groups with twelve wired clips each)')
