@@ -136,7 +136,7 @@ print("levels OK (conversations and stories: unique ids, explicit levels)")
 # already count it; minutes used to stop at the plan.
 if src.count('dayActs:[...(F.dayActs||[])') != 2:
     problems.append("story or conversation completion does not log the day's minutes, so the goal ring ignores quick-action work")
-if 'doneMin=sumMin(steps.filter(d=>Ca(e,d)),"all")+extraMin' not in src:
+if 'doneMin=sumMin(unloggedDone,"all")+actMin("all")' not in src:
     problems.append("the day goal ring only counts plan items")
 if 'convosDone:[],dayActs:[],' not in src:
     problems.append("the day activity log is missing from the saved state")
