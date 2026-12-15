@@ -55,7 +55,7 @@ const wait = (ms) => new Promise((r) => setTimeout(r, ms));
       card.dispatchEvent(new win.MouseEvent('click', { bubbles: true }));
       await wait(600);
       const t = doc.body.textContent || '';
-      if (!/سؤال\s*١\s*من\s*١٠/.test(t)) problems.push('listening screen: question counter missing');
+      if (!/سؤال\s*١\s*من\s*٣٠/.test(t)) problems.push('listening screen: question counter missing');
       const opts = doc.querySelectorAll('.cv-opt');
       if (opts.length !== 3) problems.push(`listening screen: expected 3 answers, found ${opts.length}`);
       if (!doc.querySelector('.cv-bubble .cv-bubble-ar')) problems.push('listening screen: the Arabic question is missing');

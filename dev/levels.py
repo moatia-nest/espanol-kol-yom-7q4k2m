@@ -494,8 +494,8 @@ if _at < 0 or _items_at < 0:
     problems.append('listening: the listening screen or its items are missing')
 else:
     _items, _ = json.JSONDecoder().raw_decode(src[_items_at + len('let items='):])
-    if len(_items) != 10:
-        problems.append('listening: expected ten items, found %d' % len(_items))
+    if len(_items) != 30:
+        problems.append('listening: expected thirty items, found %d' % len(_items))
     _slots = []
     for _it in _items:
         _clip = _it.get('clip')
@@ -514,4 +514,4 @@ if problems:
     for p in problems:
         print('LEVEL PROBLEM:', p)
     sys.exit(1)
-print('levels OK (listening: ten items, hidden text, three answers each)')
+print('levels OK (listening: thirty items, hidden text, three answers each)')
