@@ -400,5 +400,4 @@ if problems:
         print('LEVEL PROBLEM:', p)
     sys.exit(1)
 print('levels OK (caracter and relaciones: fifteen cards each, the twelve new ones with photo, clips and cues)')
-if _silent:
-    print('NOTE: %d older cards in these two categories still have no clips: %s' % (len(_silent), ' '.join(sorted(_silent))))
+print('NOTE: silent cards left in these two categories: %d%s' % (len(_silent), (': ' + ' '.join(sorted(_silent))) if _silent else ''))
