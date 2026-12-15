@@ -194,3 +194,24 @@ if problems:
         print('LEVEL PROBLEM:', p)
     sys.exit(1)
 print('levels OK (A2 story audio and full-line playback)')
+
+# Familia cards added to close the nine documented word holes.
+family = next((c for c in cats if c.get('id') == 'familia'), {})
+family_words = {w['id']: w for w in family.get('words', [])}
+for no in range(16, 25):
+    fid = f'f{no}'
+    if fid not in family_words or (family.get('level') or 'A1') != 'A1':
+        problems.append(f'{fid}: missing A1 Familia card')
+        continue
+    if (no >= 19) != bool(family_words[fid].get('cue')):
+        problems.append(f'{fid}: incorrect photo-cue setup')
+    for path, audio_id in ((f'audio/{fid}.mp3', fid), (f'clips/s{fid}.mp3', 's'+fid)):
+        if not Path(path).is_file() or f'"{audio_id}":"./{path}"' not in src:
+            problems.append(f'{fid}: audio is missing or not wired for {audio_id}')
+    if not Path(f'img/familia/{fid}.jpg').is_file():
+        problems.append(f'{fid}: missing family photo')
+if problems:
+    for p in problems:
+        print('LEVEL PROBLEM:', p)
+    sys.exit(1)
+print('levels OK (nine Familia cards, cues and audio)')
