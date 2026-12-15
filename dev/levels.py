@@ -216,18 +216,18 @@ if problems:
     sys.exit(1)
 print('levels OK (nine Familia cards, cues and audio)')
 
-# La vivienda y el alquiler (A2): twelve cards, each with its own photograph and
-# both Kore clips, and a photo cue on the three roles a stock photo cannot prove.
+# La vivienda y el alquiler (A2): fourteen cards, each with its own photograph and
+# both Kore clips, and a photo cue on the roles and costs a stock photo cannot prove.
 viv = next((c for c in cats if c.get('id') == 'vivienda'), {})
 viv_words = {w['id']: w for w in viv.get('words', [])}
-if (viv.get('level') or '') != 'A2' or len(viv_words) != 12:
-    problems.append('vivienda: expected a twelve-word A2 category')
-for no in range(1, 13):
+if (viv.get('level') or '') != 'A2' or len(viv_words) != 14:
+    problems.append('vivienda: expected a fourteen-word A2 category')
+for no in range(1, 15):
     wid = 'vi%02d' % no
     if wid not in viv_words:
         problems.append('%s: missing vivienda card' % wid)
         continue
-    if bool(viv_words[wid].get('cue')) != (wid in ('vi04', 'vi05', 'vi06')):
+    if bool(viv_words[wid].get('cue')) != (wid in ('vi04', 'vi05', 'vi06', 'vi13', 'vi14')):
         problems.append('%s: incorrect photo-cue setup' % wid)
     for path, audio_id in (('audio/%s.mp3' % wid, wid), ('clips/s%s.mp3' % wid, 's' + wid)):
         if not Path(path).is_file() or ('"%s":"./%s"' % (audio_id, path)) not in src:
@@ -238,7 +238,7 @@ if problems:
     for p in problems:
         print('LEVEL PROBLEM:', p)
     sys.exit(1)
-print('levels OK (twelve A2 vivienda cards, photos, cues and audio)')
+print('levels OK (fourteen A2 vivienda cards, photos, cues and audio)')
 
 # Las fiestas y las celebraciones (A2): twelve cards, each with its own photo and
 # both Kore clips; only el invitado carries a photo cue.
@@ -264,18 +264,18 @@ if problems:
     sys.exit(1)
 print('levels OK (twelve A2 fiestas cards, photos, cue and audio)')
 
-# Los trámites y los servicios (A2): twelve cards, each with its own photo and
-# both Kore clips; el trámite, el turno and el plazo carry a photo cue.
+# Los trámites y los servicios (A2): fifteen cards, each with its own photo and
+# both Kore clips; the abstract ones carry a photo cue.
 tram = next((c for c in cats if c.get('id') == 'tramites'), {})
 tram_words = {w['id']: w for w in tram.get('words', [])}
-if (tram.get('level') or '') != 'A2' or len(tram_words) != 12:
-    problems.append('tramites: expected a twelve-word A2 category')
-for no in range(1, 13):
+if (tram.get('level') or '') != 'A2' or len(tram_words) != 15:
+    problems.append('tramites: expected a fifteen-word A2 category')
+for no in range(1, 16):
     wid = 'tr%02d' % no
     if wid not in tram_words:
         problems.append('%s: missing tramites card' % wid)
         continue
-    if bool(tram_words[wid].get('cue')) != (wid in ('tr01', 'tr08', 'tr09')):
+    if bool(tram_words[wid].get('cue')) != (wid in ('tr01', 'tr08', 'tr09', 'tr13', 'tr15')):
         problems.append('%s: incorrect photo-cue setup' % wid)
     if tram_words[wid].get('cue') and not tram_words[wid].get('cueShort'):
         problems.append('%s: cue without a short form for the grid' % wid)
@@ -288,7 +288,7 @@ if problems:
     for p in problems:
         print('LEVEL PROBLEM:', p)
     sys.exit(1)
-print('levels OK (twelve A2 tramites cards, photos, cues and audio)')
+print('levels OK (fifteen A2 tramites cards, photos, cues and audio)')
 
 # Phrase groups with Kore audio: every group named in audio_groups must have a
 # clip for every one of its phrases, wired into the audio map, and no group may
