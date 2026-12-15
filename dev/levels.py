@@ -74,4 +74,24 @@ if problems:
         print("LEVEL PROBLEM:", p)
     sys.exit(1)
 
+# Level-aware plan: the daily plan must record the level it was built for and be
+# rebuilt when the learner's level differs, or a stored plan keeps serving the
+# old level's story and conversation (a conversation that exists but is unreachable).
+plan_level = 'return{day:De(),dayNo:i,level:(e.place||"A1"),items:t}}'
+plan_guard = 'c=!!t.plan&&t.plan.day===De()&&t.plan.level===(t.place||"A1")'
+if plan_level not in src:
+    problems.append("the daily plan does not record the level it was built for")
+if plan_guard not in src:
+    problems.append("the daily plan is not rebuilt when the learner level changes")
+convo_picker = src.replace('Ct.find(oe=>oe.id===D.id)', '')
+if 'Ct.find(' in convo_picker:
+    problems.append("a conversation picker ignores the learner level")
+story_picker = src.replace('ja.find(d=>d.id===stItem.id)', '').replace('ja.find(oe=>oe.id===D.id)', '')
+if 'ja.find(' in story_picker:
+    problems.append("a story picker ignores the learner level")
+if problems:
+    for p in problems:
+        print("LEVEL PROBLEM:", p)
+    sys.exit(1)
+
 print("levels OK")
