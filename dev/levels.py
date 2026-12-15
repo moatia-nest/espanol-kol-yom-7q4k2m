@@ -484,3 +484,34 @@ if problems:
         print('LEVEL PROBLEM:', p)
     sys.exit(1)
 print('levels OK (oficios, muebles and calle: every card voiced)')
+
+# The A2 listening exercise: ten items inside the listening screen, each playing
+# a clip that already exists, three Arabic answers with exactly one right, and
+# the right answer rotating through all three slots.
+_at = src.find('function kListenScreen(')
+_items_at = src.find('let items=[', _at) if _at >= 0 else -1
+if _at < 0 or _items_at < 0:
+    problems.append('listening: the listening screen or its items are missing')
+else:
+    _items, _ = json.JSONDecoder().raw_decode(src[_items_at + len('let items='):])
+    if len(_items) != 10:
+        problems.append('listening: expected ten items, found %d' % len(_items))
+    _slots = []
+    for _it in _items:
+        _clip = _it.get('clip')
+        if not _clip or ('"%s":' % _clip) not in src:
+            problems.append('listening %s: clip %s is not wired' % (_it.get('id'), _clip))
+        _opts = _it.get('options') or []
+        if len(_opts) != 3 or sum(1 for _o in _opts if _o.get('ok')) != 1:
+            problems.append('listening %s: needs three answers with exactly one right' % _it.get('id'))
+        else:
+            _slots.append([i for i, _o in enumerate(_opts) if _o.get('ok')][0])
+        if not _it.get('qAr'):
+            problems.append('listening %s: missing the Arabic question' % _it.get('id'))
+    if set(_slots) != {0, 1, 2}:
+        problems.append('listening: the right answer does not rotate through all three slots')
+if problems:
+    for p in problems:
+        print('LEVEL PROBLEM:', p)
+    sys.exit(1)
+print('levels OK (listening: ten items, hidden text, three answers each)')
