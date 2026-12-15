@@ -95,3 +95,38 @@ if problems:
     sys.exit(1)
 
 print("levels OK")
+
+# Conversations and stories: every entry needs an explicit level and a unique id.
+# A missing level silently defaults to A1 (CtLv/StLv fall back), so an A2 entry
+# without one is invisible at A2; a reused id makes a finished A2 conversation
+# mark the A1 one done and the home quick-action card name the wrong person.
+def entries(var, pat):
+    i = src.index(var + '=[')
+    body = src[i:i + 220000]
+    starts = [(m.start(), m.group(1)) for m in re.finditer(r'(?:\{id:"|\{"id":")(%s)"' % pat, body)]
+    out = []
+    for n, (pos, eid) in enumerate(starts):
+        end = starts[n + 1][0] if n + 1 < len(starts) else pos + 12000
+        chunk = body[pos:min(end, pos + 12000)]
+        lv = re.search(r'(?:level:"|"level":")(A\d)"', chunk)
+        out.append((eid, lv.group(1) if lv else None))
+    return out
+
+
+for var, pat, label in (('Ct', r'c\d+', 'conversation'), ('ja', r'st\d+', 'story')):
+    seen = {}
+    for eid, lvl in entries(var, pat):
+        if eid in seen:
+            problems.append("%s id %s is used twice (progress and pickers collide)" % (label, eid))
+        seen[eid] = 1
+        if not lvl:
+            problems.append("%s %s has no level, so it falls back to A1" % (label, eid))
+    if not seen:
+        problems.append("no %ss found in %s" % (label, var))
+
+if problems:
+    for p in problems:
+        print("LEVEL PROBLEM:", p)
+    sys.exit(1)
+
+print("levels OK (conversations and stories: unique ids, explicit levels)")
