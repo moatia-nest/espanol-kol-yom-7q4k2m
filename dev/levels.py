@@ -337,3 +337,36 @@ if problems:
     sys.exit(1)
 print('levels OK (phrase groups by level: A1 %d, A2 %d, and the tab filters by level)'
       % (_grp_counts.get('A1', 0), _grp_counts.get('A2', 0)))
+
+
+# The three A2 grammar lessons added for the level: perfecto vs indefinido, the
+# negative imperative with pronouns, and the futuro simple. Each one must carry a
+# full lesson body, not a stub.
+_ou_at = src.index('var ou=') + len('var ou=')
+_ou, _ = json.JSONDecoder().raw_decode(src[_ou_at:])
+for _sid in ('g35', 'g36', 'g37'):
+    _sec = next((x for x in _ou['sections'] if x.get('id') == _sid), None)
+    if not _sec:
+        problems.append('%s: grammar lesson missing' % _sid)
+        continue
+    if _sec.get('level') != 'A2':
+        problems.append('%s: grammar lesson is not on A2' % _sid)
+    if len(_sec.get('intro') or '') < 80:
+        problems.append('%s: intro is too thin' % _sid)
+    if len(_sec.get('tables') or []) < 2:
+        problems.append('%s: needs at least two tables' % _sid)
+    if len(_sec.get('examples') or []) < 5:
+        problems.append('%s: needs at least five examples' % _sid)
+    if len(_sec.get('notes') or []) < 4:
+        problems.append('%s: needs at least four notes' % _sid)
+    _quiz = _sec.get('quiz') or []
+    if len(_quiz) < 5:
+        problems.append('%s: needs five quiz questions' % _sid)
+    for _q in _quiz:
+        if not isinstance(_q.get('answer'), int) or not (0 <= _q['answer'] < len(_q.get('options', []))):
+            problems.append('%s: a quiz answer points at no option' % _sid)
+if problems:
+    for p in problems:
+        print('LEVEL PROBLEM:', p)
+    sys.exit(1)
+print('levels OK (three A2 grammar lessons: body, examples, notes and quizzes)')
