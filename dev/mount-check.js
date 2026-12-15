@@ -26,6 +26,7 @@ const dom = new JSDOM(html, {
 });
 
 const wantListen = process.argv.includes('--expect-listen');
+const wantSayIt = process.argv.includes('--expect-sayit');
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 
 (async () => {
@@ -61,9 +62,28 @@ const wait = (ms) => new Promise((r) => setTimeout(r, ms));
       if (!doc.querySelector('.cv-bubble .cv-bubble-ar')) problems.push('listening screen: the Arabic question is missing');
     }
   }
+  if (wantSayIt) {
+    const card = [...doc.querySelectorAll('.hp-card')].find((c) => c.textContent.includes('اتكلم بنفسك'));
+    if (!card) problems.push('say-it card: not on the home screen');
+    else {
+      card.dispatchEvent(new win.MouseEvent('click', { bubbles: true }));
+      await wait(600);
+      const picks = [...doc.querySelectorAll('.cv-opt')];
+      if (picks.length !== 12) problems.push(`say-it picker: expected 12 conversations, found ${picks.length}`);
+      if (picks.length) {
+        picks[0].dispatchEvent(new win.MouseEvent('click', { bubbles: true }));
+        await wait(600);
+        const t = doc.body.textContent || '';
+        if (!/جملة\s*١\s*من\s*٦/.test(t)) problems.push('say-it walk: step counter missing');
+        const marks = [...doc.querySelectorAll('.cv-opt')].map((b) => b.textContent.trim());
+        if (!marks.includes('قلتها زي كوريا') || !marks.includes('محتاج أعيد')) problems.push('say-it walk: the two self-mark buttons are missing');
+        if (!doc.querySelector('.cv-bubble-ar')) problems.push('say-it walk: the Arabic intent is missing');
+      }
+    }
+  }
   if (problems.length) {
     console.log('MOUNT PROBLEM: ' + problems.join(' | '));
     process.exit(1);
   }
-  console.log(`mount OK (tabs ${tabs.length}, level chips ${chips.length}, home cards ${cards.length}${wantListen ? ', listening screen draws' : ''})`);
+  console.log(`mount OK (tabs ${tabs.length}, level chips ${chips.length}, home cards ${cards.length}${wantListen ? ', listening screen draws' : ''}${wantSayIt ? ', say-it screen draws' : ''})`);
 })();

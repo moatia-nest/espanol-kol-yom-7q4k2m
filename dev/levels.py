@@ -515,3 +515,31 @@ if problems:
         print('LEVEL PROBLEM:', p)
     sys.exit(1)
 print('levels OK (listening: thirty items, hidden text, three answers each)')
+
+# The self-marked say-it mode: every A2 conversation must be walkable, each step
+# with the Arabic intent of the learner's own line and its model clip wired.
+_at = src.find('function kSayItScreen(')
+if _at < 0:
+    problems.append('say-it: the screen is missing')
+else:
+    if 'CtLv("A2")' not in src:
+        problems.append('say-it: the screen does not read the A2 conversations')
+    if 'u.kind==="sayit"' not in src:
+        problems.append('say-it: the route is not wired')
+    if 'onOpenSayIt:' not in src:
+        problems.append('say-it: the home card is not wired')
+    for _cid in ('c13', 'c14', 'c15', 'c16', 'c17', 'c18', 'c19', 'c20', 'c21', 'c22', 'c23', 'c24'):
+        _i = src.find('{"id":"%s"' % _cid)
+        _c, _ = json.JSONDecoder().raw_decode(src[_i:])
+        for _n, _st in enumerate(_c.get('steps') or [], 1):
+            _ok = [x for x in _st.get('options') or [] if x.get('ok')]
+            if len(_ok) != 1 or not _ok[0].get('ar'):
+                problems.append('say-it %s step %d: no Arabic intent for the learner line' % (_cid, _n))
+            _key = '%s-reply-%d' % (_cid, _n)
+            if not Path('clips/%s.mp3' % _key).is_file() or ('"%s":"./clips/%s.mp3"' % (_key, _key)) not in src:
+                problems.append('say-it %s step %d: model clip missing or unwired' % (_cid, _n))
+if problems:
+    for p in problems:
+        print('LEVEL PROBLEM:', p)
+    sys.exit(1)
+print('levels OK (say-it: twelve conversations walkable with Arabic intent and model clips)')
