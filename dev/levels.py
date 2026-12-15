@@ -487,11 +487,11 @@ print('levels OK (oficios, muebles and calle: every card voiced)')
 
 # The A2 listening exercise: ten items, each playing a clip that already exists,
 # three Arabic answers with exactly one right, the right answer rotating.
-_li_at = src.find('var Li=')
+_li_at = src.find('var ListenData=')
 if _li_at < 0:
     problems.append('listening: no items found')
 else:
-    _li, _ = json.JSONDecoder().raw_decode(src[_li_at + len('var Li='):])
+    _li, _ = json.JSONDecoder().raw_decode(src[_li_at + len('var ListenData='):])
     _items = _li.get('items') or []
     if len(_items) != 10:
         problems.append('listening: expected ten items, found %d' % len(_items))
