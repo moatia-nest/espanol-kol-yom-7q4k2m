@@ -370,3 +370,35 @@ if problems:
         print('LEVEL PROBLEM:', p)
     sys.exit(1)
 print('levels OK (three A2 grammar lessons: body, examples, notes and quizzes)')
+
+# The two topped-up A2 categories (El carácter and Las relaciones personales):
+# fifteen cards each, photo and both clips for every one, cues only on the two
+# cards whose photo cannot say the word on its own.
+_new_cards = {'ch03', 'ch04', 'ch07', 'ch08', 'ch11', 'ch15', 're01', 're05', 're06', 're10', 're11', 're12'}
+_silent = []
+for _cat, _cue_ids in (('caracter', ()), ('relaciones', ('re01', 're05'))):
+    _c = next((x for x in cats if x.get('id') == _cat), {})
+    _w = {x['id']: x for x in _c.get('words', [])}
+    if (len(_w) != 15):
+        problems.append('%s: expected fifteen cards, found %d' % (_cat, len(_w)))
+    for _wid, _x in _w.items():
+        if _wid not in _new_cards:
+            if not Path('audio/%s.mp3' % _wid).is_file():
+                _silent.append(_wid)
+            continue
+        if not Path('img/%s/%s.jpg' % (_cat, _wid)).is_file():
+            problems.append('%s: missing photo for %s' % (_cat, _wid))
+        for _path, _aid in (('audio/%s.mp3' % _wid, _wid), ('clips/s%s.mp3' % _wid, 's' + _wid)):
+            if not Path(_path).is_file() or ('"%s":"./%s"' % (_aid, _path)) not in src:
+                problems.append('%s: audio missing or unwired for %s' % (_cat, _aid))
+        if bool(_x.get('cue')) != (_wid in _cue_ids):
+            problems.append('%s: wrong photo-cue setup on %s' % (_cat, _wid))
+        if _x.get('cue') and not _x.get('cueShort'):
+            problems.append('%s: cue without a short form on %s' % (_cat, _wid))
+if problems:
+    for p in problems:
+        print('LEVEL PROBLEM:', p)
+    sys.exit(1)
+print('levels OK (caracter and relaciones: fifteen cards each, the twelve new ones with photo, clips and cues)')
+if _silent:
+    print('NOTE: %d older cards in these two categories still have no clips: %s' % (len(_silent), ' '.join(sorted(_silent))))
