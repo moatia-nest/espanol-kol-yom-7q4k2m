@@ -401,3 +401,34 @@ if problems:
     sys.exit(1)
 print('levels OK (caracter and relaciones: fifteen cards each, the twelve new ones with photo, clips and cues)')
 print('NOTE: silent cards left in these two categories: %d%s' % (len(_silent), (': ' + ' '.join(sorted(_silent))) if _silent else ''))
+
+# The A2 job-interview conversation: six steps, three options each with exactly
+# one right answer, and both clips (counterpart line and model reply) wired.
+_c19_at = src.find('{"id":"c19"')
+_c19 = None
+if _c19_at >= 0:
+    try:
+        _c19, _ = json.JSONDecoder().raw_decode(src[_c19_at:])
+    except Exception:
+        _c19 = None
+
+if not _c19:
+    problems.append('c19: the job-interview conversation is missing')
+else:
+    if _c19.get('level') != 'A2':
+        problems.append('c19: conversation is not on A2')
+    if len(_c19.get('steps') or []) != 6:
+        problems.append('c19: expected six steps, found %d' % len(_c19.get('steps') or []))
+    for _n, _st in enumerate(_c19.get('steps') or [], 1):
+        _opts = _st.get('options') or []
+        if len(_opts) != 3 or sum(1 for _o in _opts if _o.get('ok')) != 1:
+            problems.append('c19 step %d: needs three options with exactly one right' % _n)
+        for _key in ('c19-%d' % _n, 'c19-reply-%d' % _n):
+            _path = 'clips/%s.mp3' % _key
+            if not Path(_path).is_file() or ('"%s":"./%s"' % (_key, _path)) not in src:
+                problems.append('c19 step %d: clip missing or unwired for %s' % (_n, _key))
+if problems:
+    for p in problems:
+        print('LEVEL PROBLEM:', p)
+    sys.exit(1)
+print('levels OK (c19 job interview: six steps, one right answer each, twelve clips wired)')
