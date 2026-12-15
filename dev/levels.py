@@ -215,3 +215,27 @@ if problems:
         print('LEVEL PROBLEM:', p)
     sys.exit(1)
 print('levels OK (nine Familia cards, cues and audio)')
+
+# La vivienda y el alquiler (A2): twelve cards, each with its own photograph and
+# both Kore clips, and a photo cue on the three roles a stock photo cannot prove.
+viv = next((c for c in cats if c.get('id') == 'vivienda'), {})
+viv_words = {w['id']: w for w in viv.get('words', [])}
+if (viv.get('level') or '') != 'A2' or len(viv_words) != 12:
+    problems.append('vivienda: expected a twelve-word A2 category')
+for no in range(1, 13):
+    wid = 'vi%02d' % no
+    if wid not in viv_words:
+        problems.append('%s: missing vivienda card' % wid)
+        continue
+    if bool(viv_words[wid].get('cue')) != (wid in ('vi04', 'vi05', 'vi06')):
+        problems.append('%s: incorrect photo-cue setup' % wid)
+    for path, audio_id in (('audio/%s.mp3' % wid, wid), ('clips/s%s.mp3' % wid, 's' + wid)):
+        if not Path(path).is_file() or ('"%s":"./%s"' % (audio_id, path)) not in src:
+            problems.append('%s: audio is missing or not wired for %s' % (wid, audio_id))
+    if not Path('img/vivienda/%s.jpg' % wid).is_file():
+        problems.append('%s: missing vivienda photo' % wid)
+if problems:
+    for p in problems:
+        print('LEVEL PROBLEM:', p)
+    sys.exit(1)
+print('levels OK (twelve A2 vivienda cards, photos, cues and audio)')
