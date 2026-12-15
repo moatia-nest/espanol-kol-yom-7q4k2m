@@ -474,7 +474,7 @@ let E=function(a,b){return(0,o.jsx)(a,b||{})};
 let nl=PhLv(LVP||"A1");
 let[a,s]=(0,T.useState)(0);
 let g=nl[a]||nl[0];
-let all=T.useMemo(function(){return nl.reduce(function(acc,x){return acc.concat(x.phrases)},[])},[]);
+let all=T.useMemo(function(){return nl.reduce(function(acc,x){return acc.concat(x.phrases)},[])},[nl]);
 let tp=all.length?all[((d||1)%all.length)]:null;
 return E("div",{dir:"rtl",children:[
  E("h2",{className:"sp-h2",children:"\u0639\u0628\u0627\u0631\u0627\u062a \u062c\u0627\u0647\u0632\u0629"}),
