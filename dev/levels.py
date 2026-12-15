@@ -239,3 +239,27 @@ if problems:
         print('LEVEL PROBLEM:', p)
     sys.exit(1)
 print('levels OK (twelve A2 vivienda cards, photos, cues and audio)')
+
+# Las fiestas y las celebraciones (A2): twelve cards, each with its own photo and
+# both Kore clips; only el invitado carries a photo cue.
+fies = next((c for c in cats if c.get('id') == 'fiestas'), {})
+fies_words = {w['id']: w for w in fies.get('words', [])}
+if (fies.get('level') or '') != 'A2' or len(fies_words) != 12:
+    problems.append('fiestas: expected a twelve-word A2 category')
+for no in range(1, 13):
+    wid = 'fi%02d' % no
+    if wid not in fies_words:
+        problems.append('%s: missing fiestas card' % wid)
+        continue
+    if bool(fies_words[wid].get('cue')) != (wid == 'fi02'):
+        problems.append('%s: incorrect photo-cue setup' % wid)
+    for path, audio_id in (('audio/%s.mp3' % wid, wid), ('clips/s%s.mp3' % wid, 's' + wid)):
+        if not Path(path).is_file() or ('"%s":"./%s"' % (audio_id, path)) not in src:
+            problems.append('%s: audio is missing or not wired for %s' % (wid, audio_id))
+    if not Path('img/fiestas/%s.jpg' % wid).is_file():
+        problems.append('%s: missing fiestas photo' % wid)
+if problems:
+    for p in problems:
+        print('LEVEL PROBLEM:', p)
+    sys.exit(1)
+print('levels OK (twelve A2 fiestas cards, photos, cue and audio)')
