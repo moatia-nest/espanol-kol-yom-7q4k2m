@@ -176,3 +176,21 @@ if problems:
         print('LEVEL PROBLEM:', p)
     sys.exit(1)
 print('levels OK (A2 dialogue audio, unique choices and varied answer slots)')
+
+for match in re.finditer(r'\{"id":"st\d+","title":', src):
+    story, _ = json.JSONDecoder().raw_decode(src[match.start():])
+    if story.get('level') != 'A2':
+        continue
+    sid = story['id']
+    for n, line in enumerate(story['lines'], 1):
+        key = f'{sid}-{n}'
+        path = f'clips/{key}.mp3'
+        if f'"{key}":"./{path}"' not in src or not Path(path).is_file():
+            problems.append(f'{sid} line {n}: missing narration clip {key}')
+if 'n.onended=function(){ok();if(atEnd&&!done)' not in src:
+    problems.append('stories must wait for audio to end before moving to the next line')
+if problems:
+    for p in problems:
+        print('LEVEL PROBLEM:', p)
+    sys.exit(1)
+print('levels OK (A2 story audio and full-line playback)')
