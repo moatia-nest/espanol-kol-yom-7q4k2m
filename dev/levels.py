@@ -263,3 +263,29 @@ if problems:
         print('LEVEL PROBLEM:', p)
     sys.exit(1)
 print('levels OK (twelve A2 fiestas cards, photos, cue and audio)')
+
+# Los trámites y los servicios (A2): twelve cards, each with its own photo and
+# both Kore clips; el trámite, el turno and el plazo carry a photo cue.
+tram = next((c for c in cats if c.get('id') == 'tramites'), {})
+tram_words = {w['id']: w for w in tram.get('words', [])}
+if (tram.get('level') or '') != 'A2' or len(tram_words) != 12:
+    problems.append('tramites: expected a twelve-word A2 category')
+for no in range(1, 13):
+    wid = 'tr%02d' % no
+    if wid not in tram_words:
+        problems.append('%s: missing tramites card' % wid)
+        continue
+    if bool(tram_words[wid].get('cue')) != (wid in ('tr01', 'tr08', 'tr09')):
+        problems.append('%s: incorrect photo-cue setup' % wid)
+    if tram_words[wid].get('cue') and not tram_words[wid].get('cueShort'):
+        problems.append('%s: cue without a short form for the grid' % wid)
+    for path, audio_id in (('audio/%s.mp3' % wid, wid), ('clips/s%s.mp3' % wid, 's' + wid)):
+        if not Path(path).is_file() or ('"%s":"./%s"' % (audio_id, path)) not in src:
+            problems.append('%s: audio is missing or not wired for %s' % (wid, audio_id))
+    if not Path('img/tramites/%s.jpg' % wid).is_file():
+        problems.append('%s: missing tramites photo' % wid)
+if problems:
+    for p in problems:
+        print('LEVEL PROBLEM:', p)
+    sys.exit(1)
+print('levels OK (twelve A2 tramites cards, photos, cues and audio)')
