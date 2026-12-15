@@ -7,4 +7,5 @@ node --check app.js
 npx eslint --config dev/eslint-no-undef.mjs app.js 2>&1 | grep -v -E "setImmediate|MessageChannel|MSApp|reportError|MediaRecorder|__REACT_DEVTOOLS_GLOBAL_HOOK__|problems" || true
 python3 dupcheck.py | tail -1
 python3 dev/levels.py
+node dev/mount-check.js
 echo CHECK_OK
