@@ -315,4 +315,25 @@ if problems:
     for p in problems:
         print('LEVEL PROBLEM:', p)
     sys.exit(1)
-print('levels OK (phrase groups: %d with full audio, none half-wired)' % len(audio_groups))
+
+# Phrase groups must carry their own level, and the phrases tab must filter by it.
+# Without a level a group shows at every level, which is how A2 groups used to sit
+# in front of A1 learners.
+for _g in _su['groups']:
+    if _g.get('level') not in ('A1', 'A2'):
+        problems.append('%s: phrase group has no level, so it shows at every level' % _g['id'])
+if 'function PhLv(' not in src:
+    problems.append('the level filter for phrase groups (PhLv) is missing')
+if 'let nl=PhLv(LVP' not in src:
+    problems.append('the phrases tab does not filter its groups by level')
+if 'level:t.place||"A1",dayNo:t.plan' not in src.replace(' ', ''):
+    problems.append('the phrases tab is not given the learner level')
+_grp_counts = {}
+for _g in _su['groups']:
+    _grp_counts[_g.get('level')] = _grp_counts.get(_g.get('level'), 0) + 1
+if problems:
+    for p in problems:
+        print('LEVEL PROBLEM:', p)
+    sys.exit(1)
+print('levels OK (phrase groups by level: A1 %d, A2 %d, and the tab filters by level)'
+      % (_grp_counts.get('A1', 0), _grp_counts.get('A2', 0)))
