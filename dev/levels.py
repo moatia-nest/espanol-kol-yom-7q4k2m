@@ -147,3 +147,32 @@ if problems:
     sys.exit(1)
 
 print("levels OK (day goal ring counts work done outside the plan)")
+
+# A2 conversations must have varied fixed answer positions and one audio clip
+# for both sides of every turn. Opening the exercise twice must not change it.
+from pathlib import Path
+
+for match in re.finditer(r'\{"id":"c\d+","level":"A2"', src):
+    convo, _ = json.JSONDecoder().raw_decode(src[match.start():])
+    cid = convo['id']
+    positions = []
+    for n, turn in enumerate(convo['steps'], 1):
+        options = turn['options']
+        correct = [i for i, option in enumerate(options) if option['ok']]
+        if len(options) != 3 or len(correct) != 1 or len({o['es'] for o in options}) != 3:
+            problems.append(f'{cid} turn {n}: expected three distinct options and one correct')
+        positions.extend(correct)
+        for key in (f'{cid}-{n}', f'{cid}-reply-{n}'):
+            path = f'clips/{key}.mp3'
+            if f'"{key}":"./{path}"' not in src or not Path(path).is_file():
+                problems.append(f'{cid} turn {n}: missing audio for {key}')
+    if len(positions) >= 3 and set(positions) != {0, 1, 2}:
+        problems.append(f'{cid}: answers never occupy all three positions')
+    if not convo.get('brief'):
+        problems.append(f'{cid}: no learner setup for the scene')
+
+if problems:
+    for p in problems:
+        print('LEVEL PROBLEM:', p)
+    sys.exit(1)
+print('levels OK (A2 dialogue audio, unique choices and varied answer slots)')
