@@ -466,3 +466,25 @@ if problems:
         print('LEVEL PROBLEM:', p)
     sys.exit(1)
 print('levels OK (c20-c24: six steps each, one right answer, twelve clips each)')
+
+# The three A2 categories that had no word audio at all: every card must now
+# carry both Kore clips, wired. ca11 (el anden) is held back until its rewritten
+# example line is recorded, so it is the one documented exception.
+for _cid, _want in (('oficios', 14), ('muebles', 23), ('calle', 12)):
+    _c = next((c for c in cats if c.get('id') == _cid), {})
+    _ws = _c.get('words') or []
+    if len(_ws) != _want:
+        problems.append('%s: expected %d cards, found %d' % (_cid, _want, len(_ws)))
+    for _w in _ws:
+        if _cid == 'calle' and _w['id'] == 'ca11':
+            if _w['id'] in src and '"ca11":"./audio/ca11.mp3"' in src:
+                problems.append('ca11: audio wired but its example line is being re-recorded')
+            continue
+        for _p, _a in (('audio/%s.mp3' % _w['id'], _w['id']), ('clips/s%s.mp3' % _w['id'], 's' + _w['id'])):
+            if not Path(_p).is_file() or ('"%s":"./%s"' % (_a, _p)) not in src:
+                problems.append('%s: audio missing or unwired for %s' % (_w['id'], _a))
+if problems:
+    for p in problems:
+        print('LEVEL PROBLEM:', p)
+    sys.exit(1)
+print('levels OK (oficios, muebles and calle: every card voiced except ca11)')
