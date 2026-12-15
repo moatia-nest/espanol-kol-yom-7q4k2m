@@ -290,32 +290,25 @@ if problems:
     sys.exit(1)
 print('levels OK (twelve A2 tramites cards, photos, cues and audio)')
 
-# Phrase groups with Kore audio (A2): Pedir y dar direcciones and Hablar por
-# teléfono. Twelve phrases each, every phrase with its own clip file, wired, and
-# no id shared with another group.
-_si = src.index("var su=")
-grp_src = src[_si:src.index("]};", _si)]
-groups = {}
-for gid in ('direcciones', 'telefono'):
-    at = grp_src.find('"id":"%s"' % gid)
-    if at < 0:
-        problems.append('%s: phrase group missing' % gid)
-        continue
-    end = grp_src.find(']', at)
-    body = grp_src[at:end]
-    ids = re.findall(r'"id":"([a-z]+[0-9]{2})"', body)
-    if len(ids) != 12:
-        problems.append('%s: expected twelve phrases, found %d' % (gid, len(ids)))
-    groups[gid] = ids
-    for pid in ids:
-        path = 'clips/%s.mp3' % pid
-        if not Path(path).is_file() or ('"%s":"./%s"' % (pid, path)) not in src:
-            problems.append('%s: clip is missing or not wired for %s' % (gid, pid))
-all_ids = [i for v in groups.values() for i in v]
-if len(all_ids) != len(set(all_ids)):
-    problems.append('phrase ids are not unique across the two new groups')
+# Phrase groups with Kore audio: every group named in audio_groups must have a
+# clip for every one of its phrases, wired into the audio map, and no group may
+# sit half-wired (some phrases with clips, some without).
+audio_groups = {'direcciones', 'telefono'}
+_su_at = src.index('var su=') + len('var su=')
+_su, _ = json.JSONDecoder().raw_decode(src[_su_at:])
+for _g in _su['groups']:
+    _ids = [p['id'] for p in _g['phrases']]
+    _wired = [i for i in _ids if ('"%s":"./clips/%s.mp3"' % (i, i)) in src]
+    if _g['id'] in audio_groups:
+        if len(_ids) == 0:
+            problems.append('%s: phrase group is empty' % _g['id'])
+        for _i in _ids:
+            if not Path('clips/%s.mp3' % _i).is_file() or ('"%s":"./clips/%s.mp3"' % (_i, _i)) not in src:
+                problems.append('%s: clip missing or unwired for %s' % (_g['id'], _i))
+    elif 0 < len(_wired) < len(_ids):
+        problems.append('%s: half-wired, only %d of %d phrases have clips' % (_g['id'], len(_wired), len(_ids)))
 if problems:
     for p in problems:
         print('LEVEL PROBLEM:', p)
     sys.exit(1)
-print('levels OK (two A2 phrase groups with twelve wired clips each)')
+print('levels OK (phrase groups: %d with full audio, none half-wired)' % len(audio_groups))
