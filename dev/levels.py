@@ -484,3 +484,33 @@ if problems:
         print('LEVEL PROBLEM:', p)
     sys.exit(1)
 print('levels OK (oficios, muebles and calle: every card voiced)')
+
+# The A2 listening exercise: ten items, each playing a clip that already exists,
+# three Arabic answers with exactly one right, the right answer rotating.
+_li_at = src.find('var Li=')
+if _li_at < 0:
+    problems.append('listening: no items found')
+else:
+    _li, _ = json.JSONDecoder().raw_decode(src[_li_at + len('var Li='):])
+    _items = _li.get('items') or []
+    if len(_items) != 10:
+        problems.append('listening: expected ten items, found %d' % len(_items))
+    _slots = []
+    for _it in _items:
+        _clip = _it.get('clip')
+        if not _clip or ('"%s":' % _clip) not in src:
+            problems.append('listening %s: clip %s is not wired' % (_it.get('id'), _clip))
+        _opts = _it.get('options') or []
+        if len(_opts) != 3 or sum(1 for _o in _opts if _o.get('ok')) != 1:
+            problems.append('listening %s: needs three answers with exactly one right' % _it.get('id'))
+        else:
+            _slots.append([i for i, _o in enumerate(_opts) if _o.get('ok')][0])
+        if not _it.get('qAr'):
+            problems.append('listening %s: missing the Arabic question' % _it.get('id'))
+    if set(_slots) != {0, 1, 2}:
+        problems.append('listening: the right answer does not rotate through all three slots')
+if problems:
+    for p in problems:
+        print('LEVEL PROBLEM:', p)
+    sys.exit(1)
+print('levels OK (listening: ten items, hidden text, three answers each)')
