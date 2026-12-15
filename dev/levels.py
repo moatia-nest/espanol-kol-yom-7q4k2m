@@ -293,10 +293,12 @@ print('levels OK (twelve A2 tramites cards, photos, cues and audio)')
 # Phrase groups with Kore audio: every group named in audio_groups must have a
 # clip for every one of its phrases, wired into the audio map, and no group may
 # sit half-wired (some phrases with clips, some without).
-audio_groups = {'direcciones', 'telefono', 'desc', 'gustos', 'permiso', 'tiempo', 'acuerdo', 'relato', 'invita', 'opinion', 'consejo'}
+audio_groups = {'direcciones', 'telefono', 'desc', 'gustos', 'permiso', 'clima', 'diaria', 'acuerdo', 'relato', 'invita', 'opinion', 'consejo'}
 _su_at = src.index('var su=') + len('var su=')
 _su, _ = json.JSONDecoder().raw_decode(src[_su_at:])
+_seen_groups = set()
 for _g in _su['groups']:
+    _seen_groups.add(_g['id'])
     _ids = [p['id'] for p in _g['phrases']]
     _wired = [i for i in _ids if ('"%s":"./clips/%s.mp3"' % (i, i)) in src]
     if _g['id'] in audio_groups:
@@ -307,6 +309,8 @@ for _g in _su['groups']:
                 problems.append('%s: clip missing or unwired for %s' % (_g['id'], _i))
     elif 0 < len(_wired) < len(_ids):
         problems.append('%s: half-wired, only %d of %d phrases have clips' % (_g['id'], len(_wired), len(_ids)))
+for _want in sorted(audio_groups - _seen_groups):
+    problems.append('%s: listed for audio but the group does not exist' % _want)
 if problems:
     for p in problems:
         print('LEVEL PROBLEM:', p)
