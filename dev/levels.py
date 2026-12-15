@@ -293,7 +293,7 @@ print('levels OK (twelve A2 tramites cards, photos, cues and audio)')
 # Phrase groups with Kore audio: every group named in audio_groups must have a
 # clip for every one of its phrases, wired into the audio map, and no group may
 # sit half-wired (some phrases with clips, some without).
-audio_groups = {'direcciones', 'telefono'}
+audio_groups = {'direcciones', 'telefono', 'desc', 'gustos'}
 _su_at = src.index('var su=') + len('var su=')
 _su, _ = json.JSONDecoder().raw_decode(src[_su_at:])
 for _g in _su['groups']:
