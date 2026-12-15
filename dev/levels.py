@@ -432,3 +432,37 @@ if problems:
         print('LEVEL PROBLEM:', p)
     sys.exit(1)
 print('levels OK (c19 job interview: six steps, one right answer each, twelve clips wired)')
+
+# The A2 conversations c20-c24: six steps, three options each with exactly one
+# right answer, the right answer rotating, and both clips wired.
+for _cid in ('c20', 'c21', 'c22', 'c23', 'c24'):
+    _at = src.find('{"id":"%s"' % _cid)
+    _conv = None
+    if _at >= 0:
+        try:
+            _conv, _ = json.JSONDecoder().raw_decode(src[_at:])
+        except Exception:
+            _conv = None
+    if not _conv:
+        problems.append('%s: conversation is missing' % _cid)
+        continue
+    if len(_conv.get('steps') or []) != 6:
+        problems.append('%s: expected six steps' % _cid)
+    _slots = []
+    for _n, _st in enumerate(_conv.get('steps') or [], 1):
+        _opts = _st.get('options') or []
+        if len(_opts) != 3 or sum(1 for _o in _opts if _o.get('ok')) != 1:
+            problems.append('%s step %d: needs three options with exactly one right' % (_cid, _n))
+        else:
+            _slots.append([i for i, _o in enumerate(_opts) if _o.get('ok')][0])
+        for _key in ('%s-%d' % (_cid, _n), '%s-reply-%d' % (_cid, _n)):
+            _path = 'clips/%s.mp3' % _key
+            if not Path(_path).is_file() or ('"%s":"./%s"' % (_key, _path)) not in src:
+                problems.append('%s step %d: clip missing or unwired for %s' % (_cid, _n, _key))
+    if set(_slots) != {0, 1, 2}:
+        problems.append('%s: the right answer does not rotate through all three slots' % _cid)
+if problems:
+    for p in problems:
+        print('LEVEL PROBLEM:', p)
+    sys.exit(1)
+print('levels OK (c20-c24: six steps each, one right answer, twelve clips each)')
