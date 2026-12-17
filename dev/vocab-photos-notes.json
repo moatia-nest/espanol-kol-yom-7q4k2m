@@ -1170,5 +1170,241 @@
   "artist": "imo.un",
   "page": "https://www.flickr.com/photos/62937028@N02/8739948881",
   "q": "podium speaker congress hall"
+ },
+ "rf01": {
+  "title": "Bald man's head Rembrandt van",
+  "licence": "CC0 1.0",
+  "artist": "",
+  "page": "https://www.rawpixel.com/image/8923859/bald-mans-head",
+  "q": "bald man head",
+  "rejected": "a Rembrandt drawing"
+ },
+ "rf02": {
+  "title": "Gradina Botanica",
+  "licence": "BY 2.0",
+  "artist": "bortescristian",
+  "page": "https://www.flickr.com/photos/79653482@N00/8704906699",
+  "q": "curly hair close up"
+ },
+ "rf03": {
+  "title": "Grids Gaps and Glass :: #building #face #grid #windows #openings #sf #",
+  "licence": "BY 2.0",
+  "artist": "Peter Alfred Hess",
+  "page": "https://www.flickr.com/photos/22799676@N03/19302473861",
+  "q": "glasses on face",
+  "rejected": "a building facade"
+ },
+ "rf04": {
+  "title": "Angry Face",
+  "licence": "BY-SA 2.0",
+  "artist": "RLHyde",
+  "page": "https://www.flickr.com/photos/36655009@N05/4704953402",
+  "q": "beard close up man",
+  "reused_from": "rf05, a bearded man"
+ },
+ "rf05": {
+  "title": "Close-up of Mike Mozart's Beard to show its actual color as close as p",
+  "licence": "BY 2.0",
+  "artist": "JeepersMedia",
+  "page": "https://www.flickr.com/photos/39160147@N03/10830665144",
+  "q": "moustache close up"
+ },
+ "ac01": {
+  "title": "At The Cutting Edge ...",
+  "licence": "BY-SA 2.0",
+  "artist": "Andrew Dyer",
+  "page": "https://www.flickr.com/photos/93571856@N00/350938953",
+  "q": "man shaving razor"
+ },
+ "ac02": {
+  "title": "Toothbrushes, scissors, ponytails",
+  "licence": "BY 2.0",
+  "artist": "sidewalk flying",
+  "page": "https://www.flickr.com/photos/76994867@N00/2206957188",
+  "q": "combing hair mirror",
+  "rejected": "toothbrush and scissors"
+ },
+ "ac03": {
+  "title": "dog lying on sofa - Credit to https://myfriendscoffee.com/",
+  "licence": "BY 2.0",
+  "artist": "John Beans",
+  "page": "https://www.flickr.com/photos/147592390@N06/33791611318",
+  "q": "lying on sofa",
+  "rejected": "a dog on a sofa"
+ },
+ "ac04": {
+  "title": "DSC 6416 An older person bending down to pick up a bucket on a quiet c",
+  "licence": "BY-SA 4.0",
+  "artist": "PattayaPatrol",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=200568723",
+  "q": "person bending down"
+ },
+ "ac05": {
+  "title": "Hey teacher! I know the answer!",
+  "licence": "BY 2.0",
+  "artist": "kevin dooley",
+  "page": "https://www.flickr.com/photos/12836528@N00/3364591795",
+  "q": "raising hand classroom"
+ },
+ "se01": {
+  "title": "Drink Pink",
+  "licence": "BY-SA 2.0",
+  "artist": "Eldkvast",
+  "page": "https://www.flickr.com/photos/84159903@N00/10246255394",
+  "q": "drinking water glass"
+ },
+ "se02": {
+  "title": "Safe",
+  "licence": "BY-SA 2.0",
+  "artist": "hernanpba",
+  "page": "https://www.flickr.com/photos/67430875@N03/16376147010",
+  "q": "yawning person",
+  "rejected": "black and white"
+ },
+ "se03": {
+  "title": "Memory Lane",
+  "licence": "BY 2.0",
+  "artist": "physiognomist",
+  "page": "https://www.flickr.com/photos/18636155@N00/315728765",
+  "q": "pain back ache",
+  "rejected": "a person sitting on grass"
+ },
+ "se04": {
+  "title": "Brain freeze-01",
+  "licence": "BY 2.0",
+  "artist": "Flickr user: Jayel Aheram ( https://www.flickr.com",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=6341115",
+  "q": "headache hand forehead",
+  "rejected": "a boy drinking"
+ },
+ "se05": {
+  "title": "A tired man rests on a bridge in Hatir Jheel, Dhaka, Bangladesh",
+  "licence": "BY-SA 4.0",
+  "artist": "Tanvir Rahat",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=140847710",
+  "q": "tired man resting",
+  "rejected": "scaffolding at night"
+ },
+ "dp01": {
+  "title": "Ayollari sallasimon bosh kiyimi",
+  "licence": "BY 4.0",
+  "artist": "AIDEPCUL",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=197145624",
+  "q": "form marital status",
+  "rejected": "purple fabric"
+ },
+ "dp02": {
+  "title": "www.mastercard.com down - The major shitstorm has begun",
+  "licence": "BY 2.0",
+  "artist": "Remko van Dokkum",
+  "page": "https://www.flickr.com/photos/24034951@N00/5243534659",
+  "q": "id card name",
+  "rejected": "a redacted name list"
+ },
+ "dp03": {
+  "title": "Miam Monster Miam Et Les Loved Drones : J'Aurai Ta Peau",
+  "licence": "BY 2.0",
+  "artist": "Marc Wathieu",
+  "page": "https://www.flickr.com/photos/88133570@N00/13102913725",
+  "q": "single man portrait",
+  "rejected": "a band photo"
+ },
+ "dp04": {
+  "title": "The wedding ring",
+  "licence": "BY-SA 2.0",
+  "artist": "☺ Lee J Haywood",
+  "page": "https://www.flickr.com/photos/45034206@N06/5165061932",
+  "q": "wedding ring finger"
+ },
+ "doc01": {
+  "title": "New uni, new Student ID card #",
+  "licence": "BY-SA 2.0",
+  "artist": "영국에서 미투하는 지호",
+  "page": "https://www.flickr.com/photos/42821160@N04/7109760915",
+  "q": "student id card"
+ },
+ "doc02": {
+  "title": "THEY COME ALL THIS WAY AND THE DOOR BELL DOES NOT WORK",
+  "licence": "BY-SA 2.0",
+  "artist": "infomatique",
+  "page": "https://www.flickr.com/photos/80824546@N00/2549061174",
+  "q": "driving licence card",
+  "rejected": "a door with a sign"
+ },
+ "doc03": {
+  "title": "Harris: Finding 'real people' to test civic apps",
+  "licence": "BY 2.0",
+  "artist": "danxoneil",
+  "page": "https://www.flickr.com/photos/36521980095@N01/9352135245",
+  "q": "residence permit card",
+  "rejected": "a newspaper page"
+ },
+ "fam01": {
+  "title": "Janet Elliott Wulsin 1921",
+  "licence": "BY 2.0",
+  "artist": "puzzlemaster",
+  "page": "https://www.flickr.com/photos/10771167@N00/21442776623",
+  "q": "divorced couple documents",
+  "rejected": "a 1921 portrait"
+ },
+ "fam02": {
+  "title": "Mom Holding Twin Baby Lemurs",
+  "licence": "BY-SA 2.0",
+  "artist": "Eric Kilby",
+  "page": "https://www.flickr.com/photos/8749778@N06/8674530576",
+  "q": "twin babies",
+  "rejected": "twin lemurs"
+ },
+ "fam03": {
+  "title": "Ampex - Reading - July 1979 - Victory is So Sweet",
+  "licence": "BY 2.0",
+  "artist": "Gareth1953 All Right Now",
+  "page": "https://www.flickr.com/photos/40837632@N05/5384507603",
+  "q": "only child playing alone",
+  "rejected": "black and white group photo"
+ },
+ "fam04": {
+  "title": "A tortured soul",
+  "licence": "BY-SA 2.0",
+  "artist": "Renegade98",
+  "page": "https://www.flickr.com/photos/63428572@N00/4042288777",
+  "q": "mother in law elderly woman",
+  "rejected": "a portrait"
+ },
+ "fam05": {
+  "title": "Henry David Thoreau quote - Library Way - NY City",
+  "licence": "BY 2.0",
+  "artist": "Kathleen Tyler Conklin",
+  "page": "https://www.flickr.com/photos/79865753@N00/2334279457",
+  "q": "two men brothers in law",
+  "rejected": "a quote on the pavement"
+ },
+ "beb01": {
+  "title": "What flavor would you like?",
+  "licence": "BY 2.0",
+  "artist": "Carol (vanhookc)",
+  "page": "https://www.flickr.com/photos/97651299@N00/15776901814",
+  "q": "glass without ice drink"
+ },
+ "beb02": {
+  "title": "Smoke on the water",
+  "licence": "BY 2.0",
+  "artist": "Marcin Chylinski",
+  "page": "https://www.flickr.com/photos/26731813@N03/3222822789",
+  "q": "sparkling water glass"
+ },
+ "beb03": {
+  "title": "Orange juice glass in HDR fx",
+  "licence": "BY-SA 2.0",
+  "artist": "Retinafunk",
+  "page": "https://www.flickr.com/photos/59328597@N00/5453632542",
+  "q": "orange juice glass"
+ },
+ "beb04": {
+  "title": "Someone finally out-weirds Nudie",
+  "licence": "BY-SA 2.0",
+  "artist": "maebmij",
+  "page": "https://www.flickr.com/photos/84395561@N00/23708218",
+  "q": "juice bottles fridge"
  }
 }
