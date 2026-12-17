@@ -304,5 +304,176 @@
  },
  "lb11": {
   "rejected": "no honest photo"
+ },
+ "jp01": {
+  "title": "Winning Blackjack hand",
+  "licence": "BY 2.0",
+  "artist": "Images_of_Money",
+  "page": "https://www.flickr.com/photos/59937401@N07/5857826966",
+  "q": "playing cards game table"
+ },
+ "jp02": {
+  "title": "Free chess board pieces photo",
+  "licence": "CC0 1.0",
+  "artist": "",
+  "page": "https://www.rawpixel.com/image/5914376/image-public-domain-free-game",
+  "q": "chess board pieces"
+ },
+ "jp03": {
+  "title": "LUDO COLOR WHEEL WITH GAME PIECES AND DICE",
+  "licence": "BY-SA 2.0",
+  "artist": "▓▒░ TORLEY ░▒▓",
+  "page": "https://www.flickr.com/photos/70285332@N00/23745189096",
+  "q": "ludo board game pieces"
+ },
+ "jp04": {
+  "title": "CUBAN DOUBLE 9 DOMINOES",
+  "licence": "BY 2.0",
+  "artist": "JustoRuiz, Capturing smiles one shot at a time ©",
+  "page": "https://www.flickr.com/photos/29067672@N05/3679125413",
+  "q": "domino tiles game",
+  "rejected": "black and white"
+ },
+ "jp05": {
+  "title": "IMG_3234",
+  "licence": "BY 2.0",
+  "artist": "Allan Ferguson",
+  "page": "https://www.flickr.com/photos/99129911@N00/133521185",
+  "q": "playing cards spread table",
+  "rejected": "a market stall, no cards"
+ },
+ "jp06": {
+  "title": "Colored dice",
+  "licence": "BY 2.0",
+  "artist": "~Pawsitive~Candie_N",
+  "page": "https://www.flickr.com/photos/66301564@N00/5500745019",
+  "q": "red dice white dots"
+ },
+ "jp07": {
+  "title": "mieces to pieces",
+  "licence": "BY 2.0",
+  "artist": "the sea the sea",
+  "page": "https://www.flickr.com/photos/33721019@N00/1582790578",
+  "q": "wooden board game pieces",
+  "rejected": "shelves of toy mice"
+ },
+ "jp08": {
+  "title": "Children playing on the witch’s hat at Point Pelee National Park, Onta",
+  "licence": "BY 2.0",
+  "artist": "BiblioArchives / LibraryArchives",
+  "page": "https://www.flickr.com/photos/28853433@N02/8157969875",
+  "q": "children playing board game",
+  "rejected": "black and white playground"
+ },
+ "jp09": {
+  "title": "Brentford - The Play-Offs - May 2013 - The Crowd Are On The Pitch",
+  "licence": "BY 2.0",
+  "artist": "Gareth1953 All Right Now",
+  "page": "https://www.flickr.com/photos/40837632@N05/8727834947",
+  "q": "trophy winner celebration",
+  "rejected": "a crowd at a match"
+ },
+ "jp10": {
+  "title": "MP Reykjavík Open 2010",
+  "licence": "BY-SA 2.0",
+  "artist": "Helgi Halldórsson/Freddi",
+  "page": "https://www.flickr.com/photos/8058853@N06/4393957264",
+  "q": "losing chess player"
+ },
+ "jp12": {
+  "title": "Mage Knight Board Game In Progress",
+  "licence": "BY-SA 2.0",
+  "artist": "Farley Santos",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=110612807",
+  "q": "board game in progress"
+ },
+ "co01": {
+  "title": "Write more Letters",
+  "licence": "BY 2.0",
+  "artist": "Markus Reinhardt",
+  "page": "https://www.flickr.com/photos/58836902@N00/5381256047",
+  "q": "handwritten letter paper"
+ },
+ "co02": {
+  "title": "Business-Envelope_73295-480x360",
+  "licence": "BY 2.0",
+  "artist": "Public Domain Photos",
+  "page": "https://www.flickr.com/photos/28958738@N06/4904341547",
+  "q": "white envelope letter paper"
+ },
+ "co03": {
+  "title": "Bosnia and Herzegovina postage stamp collection (1830-1910)",
+  "licence": "BY-SA 4.0",
+  "artist": "BiHVolim",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=42867544",
+  "q": "postage stamps collection"
+ },
+ "co04": {
+  "title": "Soviet printed stationery 1962",
+  "licence": "BY-SA 2.0",
+  "artist": "sludgegulper",
+  "page": "https://www.flickr.com/photos/28179929@N08/3230949637",
+  "q": "address written envelope"
+ },
+ "co05": {
+  "title": "Mailbox",
+  "licence": "BY 2.0",
+  "artist": "Markus Grossalber",
+  "page": "https://www.flickr.com/photos/58883622@N02/7988605111",
+  "q": "posting letter mailbox hand",
+  "rejected": "black and white"
+ },
+ "co06": {
+  "title": "Woman Reading a Letter (ca. 1663) by Johannes Vermeer. Original from T",
+  "licence": "BY 2.0",
+  "artist": "Free Public Domain Illustrations by rawpixel",
+  "page": "https://www.flickr.com/photos/153584064@N07/51913750725",
+  "q": "woman reading a letter"
+ },
+ "co07": {
+  "title": "The Guildhall, The Broadway, Winchester - red post box - ER - SO23 9",
+  "licence": "BY 2.0",
+  "artist": "ell brown",
+  "page": "https://www.flickr.com/photos/39415781@N06/9384131939",
+  "q": "yellow post box street"
+ },
+ "co08": {
+  "title": "Mona Lake Postcard",
+  "licence": "BY 2.0",
+  "artist": "Eridony (Instagram: eridony_prime)",
+  "page": "https://www.flickr.com/photos/33988281@N00/6644769013",
+  "q": "postcard travel writing"
+ },
+ "co09": {
+  "title": "SPF",
+  "licence": "BY-SA 3.0",
+  "artist": "Ale2006-from-en",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=24650591",
+  "q": "envelope sender address",
+  "rejected": "a network diagram",
+  "reused_from": "co04"
+ },
+ "co10": {
+  "title": "Soviet printed stationery 1962",
+  "licence": "BY-SA 2.0",
+  "artist": "sludgegulper",
+  "page": "https://www.flickr.com/photos/28179929@N08/3230949637",
+  "q": "envelope recipient address"
+ },
+ "co11": {
+  "title": "FREE PHOTOS",
+  "licence": "BY 2.0",
+  "artist": "Pink Poppy Photography",
+  "page": "https://www.flickr.com/photos/64620837@N05/5886243344",
+  "q": "signing letter pen",
+  "rejected": "a FREE PHOTOS chalkboard",
+  "reused_from": "co12"
+ },
+ "co12": {
+  "title": "closing",
+  "licence": "BY 2.0",
+  "artist": "Tim Pierce",
+  "page": "https://www.flickr.com/photos/48439369@N00/3446221502",
+  "q": "signature on paper close"
  }
 }
