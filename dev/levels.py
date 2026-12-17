@@ -579,3 +579,15 @@ if problems:
         print('LEVEL PROBLEM:', p)
     sys.exit(1)
 print('levels OK (grammar: g38-g48 intro, tables, examples, notes and quizzes)')
+# Every vocabulary card must either have its square photo on disk or carry the
+# noPic flag. A card with neither draws an empty image frame on the tile.
+_bad_pics = []
+for _c in cats:
+    for _w in (_c.get('words') or []):
+        if not Path('img/%s/%s.jpg' % (_c['id'], _w['id'])).is_file() and not _w.get('noPic'):
+            _bad_pics.append('%s/%s' % (_c['id'], _w['id']))
+if _bad_pics:
+    for _b in _bad_pics:
+        print('LEVEL PROBLEM: %s has neither a photo nor the noPic flag' % _b)
+    sys.exit(1)
+print('levels OK (every vocabulary card has a photo or the plain flag)')
