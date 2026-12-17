@@ -1,0 +1,614 @@
+{
+ "industria": {
+  "plan": "15.5 Industria y energía",
+  "ar": "الصناعة والطاقة",
+  "words": [
+   [
+    "in01",
+    "la fábrica",
+    "المصنع",
+    "La fábrica abre a las seis.",
+    "المصنع بيفتح الساعة ستة.",
+    "factory building industrial"
+   ],
+   [
+    "in02",
+    "la energía",
+    "الطاقة",
+    "La energía solar es más barata.",
+    "الطاقة الشمسية أرخص.",
+    "solar panels field"
+   ],
+   [
+    "in03",
+    "la construcción",
+    "البناء",
+    "Trabaja en la construcción.",
+    "بيشتغل في البناء.",
+    "construction site crane"
+   ],
+   [
+    "in04",
+    "la electricidad",
+    "الكهربا",
+    "Se fue la electricidad.",
+    "الكهربا قطعت.",
+    "power lines pylons"
+   ],
+   [
+    "in05",
+    "el gas",
+    "الغاز",
+    "El gas está caro este año.",
+    "الغاز غالي السنة دي.",
+    "gas cylinder bottles"
+   ],
+   [
+    "in06",
+    "el petróleo",
+    "البترول",
+    "El petróleo subió mucho.",
+    "البترول غلي قوي.",
+    "oil pump jack"
+   ],
+   [
+    "in07",
+    "la máquina",
+    "الماكينة",
+    "La máquina no funciona.",
+    "الماكينة مش شغالة.",
+    "industrial machine factory"
+   ],
+   [
+    "in08",
+    "el taller",
+    "الورشة",
+    "Llevé el coche al taller.",
+    "وديت العربية الورشة.",
+    "car repair workshop"
+   ],
+   [
+    "in09",
+    "el obrero",
+    "العامل",
+    "Los obreros paran a las dos.",
+    "العمال بيقفوا الساعة اتنين.",
+    "factory worker helmet"
+   ],
+   [
+    "in10",
+    "la central eléctrica",
+    "محطة الكهربا",
+    "La central eléctrica está lejos.",
+    "محطة الكهربا بعيدة.",
+    "power plant cooling towers"
+   ],
+   [
+    "in11",
+    "el molino",
+    "الطاحونة",
+    "El molino viejo ya no gira.",
+    "الطاحونة القديمة مبقتش تلف.",
+    "windmill blades"
+   ],
+   [
+    "in12",
+    "la contaminación",
+    "التلوث",
+    "La contaminación del aire preocupa.",
+    "تلوث الهوا بيقلق.",
+    "smokestack smoke pollution"
+   ]
+  ]
+ },
+ "sociedad": {
+  "plan": "17.1 Sociedad",
+  "ar": "المجتمع",
+  "words": [
+   [
+    "sc01",
+    "la sociedad",
+    "المجتمع",
+    "La sociedad está cambiando.",
+    "المجتمع بيتغير.",
+    "crowd people city square"
+   ],
+   [
+    "sc02",
+    "la comunidad",
+    "المجتمع المحلي",
+    "Es una comunidad pequeña.",
+    "ده مجتمع صغير.",
+    "neighbours community gathering"
+   ],
+   [
+    "sc03",
+    "el barrio",
+    "الحتة",
+    "Mi barrio es tranquilo.",
+    "حتي هادية.",
+    "neighbourhood street houses"
+   ],
+   [
+    "sc04",
+    "el ciudadano",
+    "المواطن",
+    "Cada ciudadano tiene derechos.",
+    "كل مواطن له حقوق.",
+    "people voting queue"
+   ],
+   [
+    "sc05",
+    "la costumbre",
+    "العادة",
+    "Es costumbre cenar tarde.",
+    "العادة نتعشى متأخر.",
+    "family dinner table evening"
+   ],
+   [
+    "sc06",
+    "la tradición",
+    "التقليد",
+    "Es una tradición muy antigua.",
+    "ده تقليد قديم قوي.",
+    "traditional festival procession"
+   ],
+   [
+    "sc07",
+    "la población",
+    "السكان",
+    "La población crece cada año.",
+    "السكان بيزيدوا كل سنة.",
+    "busy street many people"
+   ],
+   [
+    "sc08",
+    "la generación",
+    "الجيل",
+    "Mi generación creció sin móvil.",
+    "جيلي كبر من غير موبايل.",
+    "grandparents children together"
+   ],
+   [
+    "sc09",
+    "la igualdad",
+    "المساواة",
+    "Trabajan por la igualdad.",
+    "بيشتغلوا على المساواة.",
+    "equal hands balance scales"
+   ],
+   [
+    "sc10",
+    "la solidaridad",
+    "التضامن",
+    "La solidaridad ayuda mucho.",
+    "التضامن بيساعد كتير.",
+    "people helping hands together"
+   ],
+   [
+    "sc11",
+    "el respeto",
+    "الاحترام",
+    "El respeto empieza en casa.",
+    "الاحترام بيبدأ في البيت.",
+    "handshake greeting respect"
+   ],
+   [
+    "sc12",
+    "la convivencia",
+    "التعايش",
+    "La convivencia en el edificio es buena.",
+    "التعايش في العمارة حلو.",
+    "neighbours talking building"
+   ]
+  ]
+ },
+ "politica": {
+  "plan": "17.2 Política y gobierno",
+  "ar": "السياسة والحكومة",
+  "words": [
+   [
+    "po01",
+    "el gobierno",
+    "الحكومة",
+    "El gobierno anunció medidas.",
+    "الحكومة أعلنت إجراءات.",
+    "government building parliament"
+   ],
+   [
+    "po02",
+    "el presidente",
+    "الرئيس",
+    "El presidente habló ayer.",
+    "الرئيس اتكلم امبارح.",
+    "president podium speech"
+   ],
+   [
+    "po03",
+    "las elecciones",
+    "الانتخابات",
+    "Las elecciones son en mayo.",
+    "الانتخابات في مايو.",
+    "voting ballot box"
+   ],
+   [
+    "po04",
+    "la ley",
+    "القانون",
+    "La ley es igual para todos.",
+    "القانون واحد للكل.",
+    "law book gavel"
+   ],
+   [
+    "po05",
+    "el voto",
+    "الصوت الانتخابي",
+    "Mi voto es secreto.",
+    "صوتي سري.",
+    "voting paper hand"
+   ],
+   [
+    "po06",
+    "el partido",
+    "الحزب",
+    "Es un partido nuevo.",
+    "ده حزب جديد.",
+    "political rally flags"
+   ],
+   [
+    "po07",
+    "el ministro",
+    "الوزير",
+    "El ministro visitó la escuela.",
+    "الوزير زار المدرسة.",
+    "official meeting suit"
+   ],
+   [
+    "po08",
+    "el alcalde",
+    "المحافظ",
+    "El alcalde vive en la ciudad.",
+    "المحافظ ساكن في المدينة.",
+    "mayor ribbon ceremony"
+   ],
+   [
+    "po09",
+    "la campaña",
+    "الحملة",
+    "La campaña dura un mes.",
+    "الحملة بتكمل شهر.",
+    "campaign posters wall"
+   ],
+   [
+    "po10",
+    "la democracia",
+    "الديمقراطية",
+    "La democracia necesita debate.",
+    "الديمقراطية محتاجة نقاش.",
+    "parliament chamber seats"
+   ],
+   [
+    "po11",
+    "el parlamento",
+    "البرلمان",
+    "El parlamento votó la ley.",
+    "البرلمان صوّت على القانون.",
+    "parliament building exterior"
+   ],
+   [
+    "po12",
+    "la política",
+    "السياسة",
+    "No hablo de política en la mesa.",
+    "مش بتكلم في السياسة على السفرة.",
+    "newspaper politics headlines"
+   ]
+  ]
+ },
+ "ejercito": {
+  "plan": "17.4 Ejército",
+  "ar": "الجيش",
+  "words": [
+   [
+    "ej01",
+    "el ejército",
+    "الجيش",
+    "El ejército ayuda en la inundación.",
+    "الجيش بيساعد في الغرقان.",
+    "soldiers parade formation"
+   ],
+   [
+    "ej02",
+    "el soldado",
+    "العسكري",
+    "El soldado vuelve en junio.",
+    "العسكري بيرجع في يونيو.",
+    "soldier uniform portrait"
+   ],
+   [
+    "ej03",
+    "la guerra",
+    "الحرب",
+    "La guerra duró cuatro años.",
+    "الحرب كملت أربع سنين.",
+    "war ruins destroyed street"
+   ],
+   [
+    "ej04",
+    "la paz",
+    "السلام",
+    "Firmaron la paz en marzo.",
+    "وقّعوا السلام في مارس.",
+    "peace dove hands"
+   ],
+   [
+    "ej05",
+    "el uniforme",
+    "الزي العسكري",
+    "Lleva el uniforme limpio.",
+    "لازم الزي العسكري نضيف.",
+    "military uniform jacket"
+   ],
+   [
+    "ej06",
+    "el cuartel",
+    "الثكنة",
+    "El cuartel está en las afueras.",
+    "الثكنة برة البلد.",
+    "barracks gate soldiers"
+   ],
+   [
+    "ej07",
+    "el arma",
+    "السلاح",
+    "El arma está descargada.",
+    "السلاح مش محشو.",
+    "rifle on table"
+   ],
+   [
+    "ej08",
+    "el servicio militar",
+    "الخدمة العسكرية",
+    "Hizo el servicio militar a los veinte.",
+    "عمل الخدمة العسكرية في العشرين.",
+    "recruits training field"
+   ],
+   [
+    "ej09",
+    "el conflicto",
+    "الصراع",
+    "El conflicto sigue sin solución.",
+    "الصراع لسه من غير حل.",
+    "protest conflict street"
+   ],
+   [
+    "ej10",
+    "la defensa",
+    "الدفاع",
+    "La defensa del país es su trabajo.",
+    "الدفاع عن البلد شغله.",
+    "radar defence system"
+   ],
+   [
+    "ej11",
+    "la base militar",
+    "القاعدة العسكرية",
+    "La base militar está cerrada.",
+    "القاعدة العسكرية مقفولة.",
+    "military base aerial"
+   ],
+   [
+    "ej12",
+    "el enemigo",
+    "العدو",
+    "No quieren un enemigo nuevo.",
+    "مش عايزين عدو جديد.",
+    "chess opponents board"
+   ]
+  ]
+ },
+ "arte": {
+  "plan": "18.1 Disciplinas y cualidades artísticas",
+  "ar": "الفنون",
+  "words": [
+   [
+    "ar01",
+    "el arte",
+    "الفن",
+    "El arte cambia la mirada.",
+    "الفن بيغير النظرة.",
+    "art gallery paintings wall"
+   ],
+   [
+    "ar02",
+    "el artista",
+    "الفنان",
+    "El artista pinta en la calle.",
+    "الفنان بيرسم في الشارع.",
+    "artist painting canvas"
+   ],
+   [
+    "ar03",
+    "la fotografía",
+    "التصوير",
+    "Estudio fotografía los sábados.",
+    "بدرس تصوير يوم السبت.",
+    "camera photographer hands"
+   ],
+   [
+    "ar04",
+    "la literatura",
+    "الأدب",
+    "La literatura árabe es enorme.",
+    "الأدب العربي كبير.",
+    "old books library shelf"
+   ],
+   [
+    "ar05",
+    "el monumento",
+    "الأثر",
+    "El monumento es del siglo doce.",
+    "الأثر من القرن اتناشر.",
+    "ancient monument stone"
+   ],
+   [
+    "ar06",
+    "la estatua",
+    "التمثال",
+    "Hay una estatua en la plaza.",
+    "في تمثال في الميدان.",
+    "bronze statue square"
+   ],
+   [
+    "ar07",
+    "el cuadro",
+    "اللوحة",
+    "El cuadro está en el museo.",
+    "اللوحة في المتحف.",
+    "framed painting museum"
+   ],
+   [
+    "ar08",
+    "el museo",
+    "المتحف",
+    "El museo cierra los lunes.",
+    "المتحف بيقفل الاتنين.",
+    "museum hall visitors"
+   ],
+   [
+    "ar09",
+    "la obra",
+    "العمل الفني",
+    "Es su mejor obra.",
+    "ده أحسن عمل ليه.",
+    "sculpture artwork gallery"
+   ],
+   [
+    "ar10",
+    "el estilo",
+    "الأسلوب",
+    "Tiene un estilo muy personal.",
+    "عنده أسلوب شخصي قوي.",
+    "brush strokes texture"
+   ],
+   [
+    "ar11",
+    "la belleza",
+    "الجمال",
+    "La belleza está en el detalle.",
+    "الجمال في التفاصيل.",
+    "sunset landscape beauty"
+   ],
+   [
+    "ar12",
+    "la creatividad",
+    "الإبداع",
+    "La creatividad necesita tiempo.",
+    "الإبداع محتاج وقت.",
+    "colour pencils sketch"
+   ]
+  ]
+ },
+ "literatura": {
+  "plan": "18.4 Literatura",
+  "ar": "الأدب والكتابة",
+  "words": [
+   [
+    "li01",
+    "la novela",
+    "الرواية",
+    "Estoy leyendo una novela larga.",
+    "بقرا رواية طويلة.",
+    "novel book reading"
+   ],
+   [
+    "li02",
+    "el cuento",
+    "القصة القصيرة",
+    "Me leyó un cuento corto.",
+    "قرالي قصة قصيرة.",
+    "storybook child reading"
+   ],
+   [
+    "li03",
+    "la poesía",
+    "الشعر",
+    "La poesía se lee despacio.",
+    "الشعر بيتقرا بالراحة.",
+    "poetry book open page"
+   ],
+   [
+    "li04",
+    "el escritor",
+    "الكاتب",
+    "El escritor vive en Tánger.",
+    "الكاتب ساكن في طنجة.",
+    "writer at desk typewriter"
+   ],
+   [
+    "li05",
+    "el personaje",
+    "الشخصية",
+    "El personaje principal es una niña.",
+    "الشخصية الرئيسية بنت صغيرة.",
+    "theatre mask character"
+   ],
+   [
+    "li06",
+    "la historia",
+    "الحكاية",
+    "La historia empieza en El Cairo.",
+    "الحكاية بتبدأ في القاهرة.",
+    "open book storytelling"
+   ],
+   [
+    "li07",
+    "el poema",
+    "القصيدة",
+    "Escribió un poema en árabe.",
+    "كتب قصيدة بالعربي.",
+    "handwritten poem page"
+   ],
+   [
+    "li08",
+    "la editorial",
+    "دار النشر",
+    "La editorial publica libros nuevos.",
+    "دار النشر بتنشر كتب جديدة.",
+    "publishing house books print"
+   ],
+   [
+    "li09",
+    "el premio",
+    "الجائزة",
+    "Ganó un premio de novela.",
+    "كسب جائزة رواية.",
+    "award trophy book"
+   ],
+   [
+    "li10",
+    "el lector",
+    "القارئ",
+    "El lector decide si funciona.",
+    "القارئ بيقرر لو نجحت.",
+    "person reading book chair"
+   ],
+   [
+    "li11",
+    "la biblioteca",
+    "المكتبة",
+    "Estudio en la biblioteca.",
+    "بذاكر في المكتبة.",
+    "library shelves reading room"
+   ],
+   [
+    "li12",
+    "el libro",
+    "الكتاب",
+    "Este libro es tuyo.",
+    "الكتاب ده بتاعك.",
+    "stack of books table"
+   ]
+  ]
+ }
+}
