@@ -627,5 +627,269 @@
  },
  "cr10": {
   "rejected": "the download was rate-limited, no usable file"
+ },
+ "in01": {
+  "title": "A new generation of industrial leaders",
+  "licence": "BY 2.0",
+  "artist": "DFID - UK Department for International Development",
+  "page": "https://www.flickr.com/photos/14214150@N02/8756741875",
+  "q": "factory building industrial",
+  "rejected": "a surveyor, not a factory"
+ },
+ "in02": {
+  "title": "View to the solar panel field - panoramio",
+  "licence": "BY-SA 3.0",
+  "artist": "BirdsEyeLV",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=55119403",
+  "q": "solar panels field"
+ },
+ "in03": {
+  "title": "Construction site, cranes",
+  "licence": "BY 2.0",
+  "artist": "lucyrfisher",
+  "page": "https://www.flickr.com/photos/37553027@N02/6130971504",
+  "q": "construction site crane"
+ },
+ "in04": {
+  "title": "Power lines pylons and winter trees, again",
+  "licence": "BY 2.0",
+  "artist": "Matthew Paul Argall",
+  "page": "https://www.flickr.com/photos/79157069@N03/43553889194",
+  "q": "power lines pylons"
+ },
+ "in05": {
+  "title": "2008-07-24 Bundle of compressed gas bottles",
+  "licence": "BY-SA 4.0",
+  "artist": "Ildar Sagdejev (Specious)",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=4741953",
+  "q": "gas cylinder bottles"
+ },
+ "in06": {
+  "title": "Oil Pump Jack",
+  "licence": "BY 2.0",
+  "artist": "Paul Lowry",
+  "page": "https://www.flickr.com/photos/10039026@N03/2770193028",
+  "q": "oil pump jack"
+ },
+ "in07": {
+  "title": "MACHINES!",
+  "licence": "BY 2.0",
+  "artist": "eggrole",
+  "page": "https://www.flickr.com/photos/35387910@N04/5084396399",
+  "q": "industrial machine factory"
+ },
+ "in08": {
+  "title": "J.W.Irvine's Car Repair Workshop, Houll, Whalsay - geograph.org.uk - 1",
+  "licence": "BY-SA 2.0",
+  "artist": "John Dally",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=9230834",
+  "q": "car repair workshop",
+  "rejected": "a lake pier"
+ },
+ "in09": {
+  "title": "A new generation of industrial leaders",
+  "licence": "BY 2.0",
+  "artist": "DFID - UK Department for International Development",
+  "page": "https://www.flickr.com/photos/14214150@N02/8756741875",
+  "q": "factory worker helmet"
+ },
+ "in10": {
+  "title": "Fermi 2 Nuclear Power Plant Cooling Towers",
+  "licence": "BY-SA 2.0",
+  "artist": "AmyZZZ1",
+  "page": "https://www.flickr.com/photos/42232541@N04/4165048616",
+  "q": "power plant cooling towers"
+ },
+ "in11": {
+  "title": "Husband & a Windmill Blade",
+  "licence": "BY 2.0",
+  "artist": "LadyDragonflyCC - >;<",
+  "page": "https://www.flickr.com/photos/19646481@N06/4817884959",
+  "q": "windmill blades",
+  "rejected": "a pier structure"
+ },
+ "in12": {
+  "title": "Smoke pollution near Ballard Bridge, 1957",
+  "licence": "BY 2.0",
+  "artist": "Seattle Municipal Archives",
+  "page": "https://www.flickr.com/photos/24256351@N04/4835354278",
+  "q": "smokestack smoke pollution",
+  "rejected": "black and white power lines"
+ },
+ "ar01": {
+  "title": "edvard munch - the scream 1893",
+  "licence": "BY 2.0",
+  "artist": "oddsock",
+  "page": "https://www.flickr.com/photos/28648431@N00/100761143",
+  "q": "art gallery paintings wall"
+ },
+ "ar02": {
+  "title": "Artwork (Running Horse)",
+  "licence": "BY-SA 2.0",
+  "artist": "Mark AC Photos",
+  "page": "https://www.flickr.com/photos/48509939@N07/5211675821",
+  "q": "artist painting canvas",
+  "rejected": "a painting of a horse, no artist"
+ },
+ "ar03": {
+  "title": "oops!",
+  "licence": "BY 2.0",
+  "artist": "jenny downing",
+  "page": "https://www.flickr.com/photos/7941044@N06/2627669442",
+  "q": "camera photographer hands",
+  "rejected": "flowers, no camera"
+ },
+ "ar04": {
+  "title": "Old books in Sarah's house",
+  "licence": "BY 2.0",
+  "artist": "lungstruck",
+  "page": "https://www.flickr.com/photos/52195472@N00/3224745399",
+  "q": "old books library shelf"
+ },
+ "ar05": {
+  "title": "Mexico",
+  "licence": "BY 2.0",
+  "artist": "sebpaquet",
+  "page": "https://www.flickr.com/photos/35468135217@N01/211736",
+  "q": "ancient monument stone"
+ },
+ "ar06": {
+  "title": "Bronze Statue Square, Former Residence of Peng Dehuai, 7 April 2020",
+  "licence": "BY 3.0",
+  "artist": "Huangdan2060",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=92549818",
+  "q": "bronze statue square",
+  "rejected": "a road"
+ },
+ "ar07": {
+  "title": "Picture Frames at Photo LA",
+  "licence": "BY 2.0",
+  "artist": "ricardodiaz11",
+  "page": "https://www.flickr.com/photos/41652235@N00/3208220314",
+  "q": "framed painting museum"
+ },
+ "ar08": {
+  "title": "Endicott New York ~ Endicott Visitor Center & Historical Museum",
+  "licence": "BY-SA 2.0",
+  "artist": "Onasill - Bill Badzo - OFF- VACATION",
+  "page": "https://www.flickr.com/photos/7156765@N05/51133512582",
+  "q": "museum hall visitors"
+ },
+ "ar09": {
+  "title": "Emergence of an Artist (12/12)",
+  "licence": "BY 2.0",
+  "artist": "Tony Fischer Photography",
+  "page": "https://www.flickr.com/photos/22714323@N06/4040395631",
+  "q": "sculpture artwork gallery"
+ },
+ "ar10": {
+  "title": "Brush Stroke Texture",
+  "licence": "BY 2.0",
+  "artist": "cogdogblog",
+  "page": "https://www.flickr.com/photos/37996646802@N01/25832944094",
+  "q": "brush strokes texture",
+  "rejected": "an abstract texture"
+ },
+ "ar11": {
+  "title": "Redhill Watercolour - Nov 2014 - The Angel of the South-East",
+  "licence": "BY 2.0",
+  "artist": "Gareth1953 All Right Now",
+  "page": "https://www.flickr.com/photos/40837632@N05/15892774652",
+  "q": "sunset landscape beauty"
+ },
+ "ar12": {
+  "title": "Coloured Pencils Sketch Art",
+  "licence": "CC0 1.0",
+  "artist": "",
+  "page": "https://www.rawpixel.com/image/5966985/coloured-pencils-sketch-art",
+  "q": "colour pencils sketch"
+ },
+ "li01": {
+  "title": "#thehumantorch #humantorch #captainamerica #captain #america #marvel #",
+  "licence": "BY 2.0",
+  "artist": "ikeepemclean",
+  "page": "https://www.flickr.com/photos/65445585@N05/8697182433",
+  "q": "novel book reading",
+  "rejected": "a comic cover"
+ },
+ "li02": {
+  "title": "Children reading c.1960 'Celebrating World Book Day'",
+  "licence": "BY 2.0",
+  "artist": "Archives New Zealand",
+  "page": "https://www.flickr.com/photos/35759981@N08/15963758684",
+  "q": "storybook child reading",
+  "rejected": "black and white"
+ },
+ "li03": {
+  "title": "Open book",
+  "licence": "BY 2.0",
+  "artist": "Honou",
+  "page": "https://www.flickr.com/photos/9186550@N08/2936937247",
+  "q": "poetry book open page"
+ },
+ "li04": {
+  "title": "My Alternative Non Technology Desk Space",
+  "licence": "CC0 1.0",
+  "artist": "suzyhazelwood",
+  "page": "https://www.flickr.com/photos/139228535@N05/36508564800",
+  "q": "writer at desk typewriter"
+ },
+ "li05": {
+  "title": "Koodiyattam....Here's Hanuman frm Balivadham..",
+  "licence": "BY 2.0",
+  "artist": "ArunaR",
+  "page": "https://www.flickr.com/photos/12054917@N05/2899951609",
+  "q": "theatre mask character"
+ },
+ "li06": {
+  "title": "Magic Lantern Show in Large Theater",
+  "licence": "BY 2.0",
+  "artist": "Magic Lantern Shows",
+  "page": "https://www.flickr.com/photos/79874673@N00/150101761",
+  "q": "open book storytelling",
+  "rejected": "a slide projection"
+ },
+ "li07": {
+  "title": "the herring and the crocodile",
+  "licence": "BY 2.0",
+  "artist": "erix!",
+  "page": "https://www.flickr.com/photos/68387408@N00/8139126142",
+  "q": "handwritten poem page"
+ },
+ "li08": {
+  "title": "Printing my articles",
+  "licence": "BY 2.0",
+  "artist": "the Italian voice",
+  "page": "https://www.flickr.com/photos/77476789@N00/2192939015",
+  "q": "publishing house books print"
+ },
+ "li09": {
+  "title": "Kei Miller for the Jhalak Prize Award 2022",
+  "licence": "BY 3.0",
+  "artist": "The British Library",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=123205129",
+  "q": "award trophy book",
+  "rejected": "an author portrait"
+ },
+ "li10": {
+  "title": "Still My Life Is the Same, and Other People's Have Changed",
+  "licence": "BY 2.0",
+  "artist": "Alex Bellink",
+  "page": "https://www.flickr.com/photos/15309512@N04/4658754131",
+  "q": "person reading book chair"
+ },
+ "li11": {
+  "title": "library",
+  "licence": "BY 2.0",
+  "artist": "Dean Hochman",
+  "page": "https://www.flickr.com/photos/17997843@N02/14696578270",
+  "q": "library shelves reading room"
+ },
+ "li12": {
+  "title": "Stack of thin flexicover books on reflective table",
+  "licence": "BY 2.0",
+  "artist": "Horia Varlan",
+  "page": "https://www.flickr.com/photos/10361931@N06/4264039570",
+  "q": "stack of books table"
  }
 }
