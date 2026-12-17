@@ -385,8 +385,11 @@ _silent = []
 for _cat, _cue_ids in (('caracter', ()), ('relaciones', ('re01', 're05'))):
     _c = next((x for x in cats if x.get('id') == _cat), {})
     _w = {x['id']: x for x in _c.get('words', [])}
-    if (len(_w) != 15):
-        problems.append('%s: expected fifteen cards, found %d' % (_cat, len(_w)))
+    # caracter grew to twenty with the five A1 character adjectives from the
+    # Cervantes row 2.1; relaciones is unchanged at fifteen.
+    _want = 20 if _cat == 'caracter' else 15
+    if (len(_w) != _want):
+        problems.append('%s: expected %d cards, found %d' % (_cat, _want, len(_w)))
     for _wid, _x in _w.items():
         if _wid not in _new_cards:
             if not Path('audio/%s.mp3' % _wid).is_file():
@@ -405,7 +408,7 @@ if problems:
     for p in problems:
         print('LEVEL PROBLEM:', p)
     sys.exit(1)
-print('levels OK (caracter and relaciones: fifteen cards each, the twelve new ones with photo, clips and cues)')
+print('levels OK (caracter twenty cards, relaciones fifteen, the twelve new ones with photo, clips and cues)')
 print('NOTE: silent cards left in these two categories: %d%s' % (len(_silent), (': ' + ' '.join(sorted(_silent))) if _silent else ''))
 
 # The A2 job-interview conversation: six steps, three options each with exactly
