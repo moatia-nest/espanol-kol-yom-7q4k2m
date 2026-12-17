@@ -9,3 +9,5 @@ python3 dupcheck.py | tail -1
 python3 dev/levels.py
 node dev/mount-check.js
 echo CHECK_OK
+
+python3 dev/lesson-check.py || exit 1
