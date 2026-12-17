@@ -477,21 +477,24 @@
   "licence": "BY-SA 2.0",
   "artist": "ullrich.c",
   "page": "https://www.flickr.com/photos/7926008@N08/3689013208",
-  "q": "post office building"
+  "q": "post office building",
+  "rejected": "a distant skyline"
  },
  "cr02": {
   "title": "Friends will be friends...",
   "licence": "BY-SA 2.0",
   "artist": "Canariensis2",
   "page": "https://www.flickr.com/photos/48921699@N04/4973515295",
-  "q": "postman delivering letters"
+  "q": "postman delivering letters",
+  "rejected": "an abandoned building"
  },
  "cr03": {
   "title": "New packaging display at the United States Postal Service",
   "licence": "BY 2.0",
   "artist": "Aranami",
   "page": "https://www.flickr.com/photos/51526368@N03/5116363810",
-  "q": "cardboard parcel box"
+  "q": "cardboard parcel box",
+  "rejected": "a USPS mailbox, not a parcel"
  },
  "cr04": {
   "title": "A Sealed Box",
@@ -526,42 +529,48 @@
   "licence": "CC0 1.0",
   "artist": "Pingnova",
   "page": "https://commons.wikimedia.org/w/index.php?curid=154858188",
-  "q": "price list board numbers"
+  "q": "price list board numbers",
+  "rejected": "sausages"
  },
  "cr11": {
   "title": "2013_10_23_Economy_Barclays_Remittance_Money_Transfer_001",
   "licence": "CC0 1.0",
   "artist": "AMISOM Public Information",
   "page": "https://www.flickr.com/photos/61765479@N08/10471081853",
-  "q": "money transfer form bank"
+  "q": "money transfer form bank",
+  "rejected": "a statue"
  },
  "cr12": {
   "title": "Me and The Diddyman... bet there'll be queues of people waiting to tak",
   "licence": "BY 2.0",
   "artist": "Fresh On The Net",
   "page": "https://www.flickr.com/photos/54133975@N08/39891089535",
-  "q": "queue of people waiting"
+  "q": "queue of people waiting",
+  "rejected": "a shop interior"
  },
  "so01": {
   "title": "We're thinking of you",
   "licence": "BY-SA 2.0",
   "artist": "Unhindered by Talent",
   "page": "https://www.flickr.com/photos/26406919@N00/291488094",
-  "q": "helping hands support"
+  "q": "helping hands support",
+  "rejected": "black and white"
  },
  "so02": {
   "title": "JOCKS TO THE RESCUE AS RAIN BATTERS HELMAND",
   "licence": "BY 2.0",
   "artist": "ResoluteSupportMedia",
   "page": "https://www.flickr.com/photos/29456680@N06/5488107413",
-  "q": "carer helping elderly woman at home"
+  "q": "carer helping elderly woman at home",
+  "rejected": "workers in a ditch"
  },
  "so03": {
   "title": "MX08 GHO",
   "licence": "BY 2.0",
   "artist": "markkirk85",
   "page": "https://www.flickr.com/photos/26024754@N07/5139883457",
-  "q": "emergency phone call ambulance"
+  "q": "emergency phone call ambulance",
+  "rejected": "firefighters in suits, no phone"
  },
  "so05": {
   "title": "20111031-FNS-LSC-0118",
@@ -575,7 +584,8 @@
   "licence": "BY 2.0",
   "artist": "WongKC2012",
   "page": "https://www.flickr.com/photos/77290926@N07/6982827642",
-  "q": "community meeting people"
+  "q": "community meeting people",
+  "rejected": "a woman on the pavement"
  },
  "so07": {
   "title": "Turkey Giveaway 2011",
@@ -589,14 +599,16 @@
   "licence": "BY 2.0",
   "artist": "GollyGforce - Living My Worst Nightmare",
   "page": "https://www.flickr.com/photos/20581458@N00/5827220004",
-  "q": "grant money documents"
+  "q": "grant money documents",
+  "rejected": "glasses on a note"
  },
  "so10": {
   "title": "Pen, Diary and Glasses",
   "licence": "BY 2.0",
   "artist": "Generationbass.com",
   "page": "https://www.flickr.com/photos/46959536@N04/4827013488",
-  "q": "appointment calendar desk"
+  "q": "appointment calendar desk",
+  "rejected": "a notebook, no appointment"
  },
  "so11": {
   "title": "Jaguar Style Stakes | Dubai World Cup 2013",
@@ -610,6 +622,10 @@
   "licence": "BY-SA 2.0",
   "artist": "wbaiv",
   "page": "https://www.flickr.com/photos/9998127@N06/3374931902",
-  "q": "care worker helping person"
+  "q": "care worker helping person",
+  "rejected": "a storage room"
+ },
+ "cr10": {
+  "rejected": "the download was rate-limited, no usable file"
  }
 }
