@@ -38,12 +38,12 @@
   "rejected": "a fireplace, nothing to do with dying"
  },
  "au12": {
-  "word": "el ejercicio",
-  "title": "File:Man Pointing at Open Book Page (17106225319).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Man_Pointing_at_Open_Book_Page_%2817106225319%29.jpg/960px-Man_Pointing_at_Open_Book_Page_%2817106225319%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:Man_Pointing_at_Open_Book_Page_(17106225319).jpg",
-  "licence": "No restrictions",
-  "artist": "SMU Central University Libraries"
+  "title": "Portrait of a boy by Herbert Watkins (1865-1872)",
+  "licence": "BY 2.0",
+  "artist": "pellethepoet",
+  "page": "https://www.flickr.com/photos/47201412@N02/27118544871",
+  "q": "exercise book open page",
+  "rejected": "an 1865 portrait of a boy"
  },
  "lb02": {
   "word": "estar jubilado",
@@ -51,15 +51,15 @@
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Gfp-wisconsin-council-grounds-state-park-man-next-to-the-bench-by-the-lake.jpg/960px-Gfp-wisconsin-council-grounds-state-park-man-next-to-the-bench-by-the-lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "page": "https://commons.wikimedia.org/wiki/File:Gfp-wisconsin-council-grounds-state-park-man-next-to-the-bench-by-the-lake.jpg",
   "licence": "Public Domain",
-  "artist": "Yinan Chen"
+  "artist": "Yinan Chen",
+  "rejected": "abstract"
  },
  "lb06": {
-  "word": "el horario",
-  "title": "File:Marshall Point Lighthouse in the Evening (3873151109).jpg",
-  "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Marshall_Point_Lighthouse_in_the_Evening_%283873151109%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "page": "https://commons.wikimedia.org/wiki/File:Marshall_Point_Lighthouse_in_the_Evening_(3873151109).jpg",
-  "licence": "CC BY 2.0",
-  "artist": "Tony Fischer"
+  "title": "The world in our office - 2012-03-28",
+  "licence": "BY-SA 2.0",
+  "artist": "4nitsirk",
+  "page": "https://www.flickr.com/photos/26223114@N02/7023309809",
+  "q": "office wall clock schedule"
  },
  "ck01": {
   "title": "PHOTO DU JOUR DU 9 FEVRIER 2020",
@@ -186,5 +186,123 @@
   "artist": "miahalf0",
   "page": "https://www.flickr.com/photos/35540375@N08/3734548744",
   "q": "pocket square handkerchief fabric"
+ },
+ "au01": {
+  "title": "students-in-class-with-teacher-reading",
+  "licence": "BY 2.0",
+  "artist": "www.ilmicrofono.it",
+  "page": "https://www.flickr.com/photos/115089924@N02/12212474014",
+  "q": "student raising hand classroom",
+  "rejected": "a class, nobody asking"
+ },
+ "au02": {
+  "title": "Ask Your Teacher...",
+  "licence": "BY 2.0",
+  "artist": "Flint Broadside",
+  "page": "https://www.flickr.com/photos/41542663@N05/8055523206",
+  "q": "student answering teacher classroom",
+  "rejected": "a blackboard close-up"
+ },
+ "au04": {
+  "title": "Persisting",
+  "licence": "BY 2.0",
+  "artist": "lindaaslund",
+  "page": "https://www.flickr.com/photos/22054095@N06/3056844464",
+  "q": "hand drawing pencil paper"
+ },
+ "au06": {
+  "title": "Teacher working with kids",
+  "licence": "BY-SA 2.0",
+  "artist": "breity",
+  "page": "https://www.flickr.com/photos/76875951@N00/4101971040",
+  "q": "teacher classroom students",
+  "rejected": "computers, not repeating"
+ },
+ "au07": {
+  "title": "Kaitlyn Bell",
+  "licence": "BY 2.0",
+  "artist": "roanokecollege",
+  "page": "https://www.flickr.com/photos/26254305@N08/10823131505",
+  "q": "reading aloud book classroom"
+ },
+ "au08": {
+  "title": "writing",
+  "licence": "BY-SA 2.0",
+  "artist": "Vassilis Online",
+  "page": "https://www.flickr.com/photos/42741557@N05/6532005047",
+  "q": "writing notebook pencil hand"
+ },
+ "au09": {
+  "title": "Don't Write in Books",
+  "licence": "BY-SA 2.0",
+  "artist": "Enokson",
+  "page": "https://www.flickr.com/photos/47823583@N03/6231548681",
+  "q": "highlighter underlining text",
+  "rejected": "a poster with burned-in English text"
+ },
+ "au10": {
+  "title": "Close question mark drawn chalk",
+  "licence": "CC0 1.0",
+  "artist": "",
+  "page": "https://www.rawpixel.com/image/5917647/image-public-domain-free-question-mark",
+  "q": "question mark chalkboard"
+ },
+ "lb03": {
+  "title": "Suitcase",
+  "licence": "BY 2.0",
+  "artist": "jetalone",
+  "page": "https://www.flickr.com/photos/92203585@N00/81949636",
+  "q": "beach holiday suitcase"
+ },
+ "lb04": {
+  "title": "Legal Contract & Signature - Cool Tones",
+  "licence": "BY 2.0",
+  "artist": "Visual Content",
+  "page": "https://www.flickr.com/photos/143601516@N03/27571322193",
+  "q": "signing contract pen document"
+ },
+ "lb05": {
+  "title": "Euro banknotes, money & banking",
+  "licence": "CC0 1.0",
+  "artist": "",
+  "page": "https://www.rawpixel.com/image/6034810/photo-image-paper-public-domain-money",
+  "q": "euro banknotes money"
+ },
+ "lb09": {
+  "title": "Brooklyn Home Office, Minimized, At Night",
+  "licence": "BY-SA 2.0",
+  "artist": "mkosut",
+  "page": "https://www.flickr.com/photos/67547162@N00/3631119830",
+  "q": "office desk night laptop late"
+ },
+ "lb10": {
+  "title": "City Care workers outside Norwich City Hall campaigning to save their ",
+  "licence": "BY 2.0",
+  "artist": "Roger Blackwell",
+  "page": "https://www.flickr.com/photos/10630857@N04/3423940043",
+  "q": "workers meeting hall",
+  "rejected": "a street protest, not a union meeting"
+ },
+ "lb12": {
+  "title": "'Life is too short not to enjoy great coffee'",
+  "licence": "BY-SA 2.0",
+  "artist": "ginnerobot",
+  "page": "https://www.flickr.com/photos/78011127@N00/3180817329",
+  "q": "coffee break cup desk"
+ },
+ "au03": {
+  "rejected": "no result"
+ },
+ "lb01": {
+  "rejected": "abstract"
+ },
+ "lb07": {
+  "rejected": "no honest photo"
+ },
+ "lb08": {
+  "rejected": "no honest photo"
+ },
+ "lb11": {
+  "rejected": "no honest photo"
  }
 }
