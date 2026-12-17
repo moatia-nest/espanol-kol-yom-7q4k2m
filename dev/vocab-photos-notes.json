@@ -55,11 +55,12 @@
   "rejected": "abstract"
  },
  "lb06": {
-  "title": "The world in our office - 2012-03-28",
-  "licence": "BY-SA 2.0",
-  "artist": "4nitsirk",
-  "page": "https://www.flickr.com/photos/26223114@N02/7023309809",
-  "q": "office wall clock schedule"
+  "title": "Hexadecimal clock",
+  "licence": "BY 2.0",
+  "artist": "adactio",
+  "page": "https://www.flickr.com/photos/74105777@N00/30957385",
+  "q": "wall clock office time",
+  "note": "replaced for readable foreign text"
  },
  "ck01": {
   "title": "PHOTO DU JOUR DU 9 FEVRIER 2020",
@@ -284,11 +285,12 @@
   "rejected": "a street protest, not a union meeting"
  },
  "lb12": {
-  "title": "'Life is too short not to enjoy great coffee'",
-  "licence": "BY-SA 2.0",
-  "artist": "ginnerobot",
-  "page": "https://www.flickr.com/photos/78011127@N00/3180817329",
-  "q": "coffee break cup desk"
+  "title": "Coffee break",
+  "licence": "BY 2.0",
+  "artist": "Ben124.",
+  "page": "https://www.flickr.com/photos/9298216@N08/8256640709",
+  "q": "coffee cup table break",
+  "note": "replaced for readable foreign text"
  },
  "au03": {
   "rejected": "no result"
@@ -508,14 +510,16 @@
   "licence": "BY-SA 2.0",
   "artist": "4nitsirk",
   "page": "https://www.flickr.com/photos/26223114@N02/4683463566",
-  "q": "post office counter clerk"
+  "q": "post office counter clerk",
+  "rejected": "the only counters found carried USPS English tape; plain rather than a third language on the card"
  },
  "cr06": {
-  "title": "IRS 1040 Tax Form Being Filled Out",
-  "licence": "BY-SA 2.0",
-  "artist": "kenteegardin",
-  "page": "https://www.flickr.com/photos/26373139@N08/5512347305",
-  "q": "filling in a form pen"
+  "title": "Type your Tip Here",
+  "licence": "BY 2.0",
+  "artist": "justin",
+  "page": "https://www.flickr.com/photos/35034345586@N01/210048094",
+  "q": "hand filling form with pen blank",
+  "note": "a form cannot be shown without text; kept"
  },
  "cr07": {
   "title": "Waga, Lubelskie Fabryki Wag",
@@ -988,14 +992,16 @@
   "licence": "BY 2.0",
   "artist": "jurvetson",
   "page": "https://www.flickr.com/photos/44124348109@N01/4642666257",
-  "q": "president podium speech"
+  "q": "president podium speech",
+  "rejected": "the only alternatives were an American president with flags and an unveiling ceremony with name plates"
  },
  "po03": {
-  "title": "Mariahilfestrasse Vote Ballot Box - 1",
+  "title": "Afghan election officials sit next to ballot boxes",
   "licence": "BY-SA 2.0",
-  "artist": "andynash",
-  "page": "https://www.flickr.com/photos/94611718@N00/12793846735",
-  "q": "voting ballot box"
+  "artist": "NATO Training Mission-Afghanistan",
+  "page": "https://www.flickr.com/photos/44825691@N08/5006996065",
+  "q": "ballot box voting booth",
+  "note": "replaced for readable foreign text"
  },
  "po04": {
   "title": "Worshipful Master's Gavel",
@@ -1005,11 +1011,11 @@
   "q": "law book gavel"
  },
  "po05": {
-  "title": "voting instructions",
+  "title": "man voting on elections in europe in front of flag",
   "licence": "BY 2.0",
-  "artist": "Muffet",
-  "page": "https://www.flickr.com/photos/53133240@N00/291772635",
-  "q": "voting paper hand"
+  "artist": "Vormingplus Regio Brugge",
+  "page": "https://www.flickr.com/photos/137031314@N03/40596758420",
+  "q": "ballot box hand voting paper"
  },
  "po06": {
   "title": "Political rally, flag waving, Primero Mexico, Night Street Scene in fr",
@@ -1157,5 +1163,12 @@
  },
  "sc09": {
   "rejected": "no result"
+ },
+ "po02b": {
+  "title": "30th anniversary of IMO HQ opening",
+  "licence": "BY 2.0",
+  "artist": "imo.un",
+  "page": "https://www.flickr.com/photos/62937028@N02/8739948881",
+  "q": "podium speaker congress hall"
  }
 }
