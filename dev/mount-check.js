@@ -27,6 +27,10 @@ const dom = new JSDOM(html, {
 
 const wantListen = process.argv.includes('--expect-listen');
 const wantSayIt = process.argv.includes('--expect-sayit');
+if (wantListen && wantSayIt) {
+  console.log('MOUNT PROBLEM: pass one --expect-* flag per run; the checks share one screen and step on each other');
+  process.exit(1);
+}
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 
 (async () => {
