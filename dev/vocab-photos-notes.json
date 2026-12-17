@@ -891,5 +891,271 @@
   "artist": "Horia Varlan",
   "page": "https://www.flickr.com/photos/10361931@N06/4264039570",
   "q": "stack of books table"
+ },
+ "sc01": {
+  "title": "Travelling without moving",
+  "licence": "BY 2.0",
+  "artist": "16:9clue",
+  "page": "https://www.flickr.com/photos/53255320@N07/5380079819",
+  "q": "crowd people city square",
+  "rejected": "a blurry night crowd"
+ },
+ "sc02": {
+  "title": "14 - Khoza'a",
+  "licence": "BY-SA 2.0",
+  "artist": "rafahkid",
+  "page": "https://www.flickr.com/photos/30147108@N06/3200503549",
+  "q": "neighbours community gathering",
+  "rejected": "a ceiling"
+ },
+ "sc03": {
+  "title": "Concrete House in Vancouver",
+  "licence": "BY 2.0",
+  "artist": "pnwra",
+  "page": "https://www.flickr.com/photos/17573364@N00/766516755",
+  "q": "neighbourhood street houses"
+ },
+ "sc04": {
+  "title": "Waiting to vote",
+  "licence": "BY-SA 2.0",
+  "artist": "bossco",
+  "page": "https://www.flickr.com/photos/43521640@N00/3003454802",
+  "q": "people voting queue"
+ },
+ "sc05": {
+  "title": "Millennial minimalist table setting for Thanskgiving with floral cente",
+  "licence": "BY 2.0",
+  "artist": "ProFlowers.com",
+  "page": "https://www.flickr.com/photos/127365614@N08/15822945715",
+  "q": "family dinner table evening",
+  "rejected": "a laid table"
+ },
+ "sc06": {
+  "title": "Tomar, Festa dos Tabuleiros",
+  "licence": "BY 2.0",
+  "artist": "Arian Zwegers",
+  "page": "https://www.flickr.com/photos/67769030@N07/6172844786",
+  "q": "traditional festival procession"
+ },
+ "sc07": {
+  "title": "Business",
+  "licence": "BY 2.0",
+  "artist": "CoolKaius",
+  "page": "https://www.flickr.com/photos/46915177@N06/5858468350",
+  "q": "busy street many people",
+  "rejected": "black and white"
+ },
+ "sc08": {
+  "title": "Grandparents",
+  "licence": "BY 2.0",
+  "artist": "emilio labrador",
+  "page": "https://www.flickr.com/photos/35914311@N03/3663258044",
+  "q": "grandparents children together"
+ },
+ "sc10": {
+  "title": "Collaboration",
+  "licence": "BY-SA 2.0",
+  "artist": "bengrey",
+  "page": "https://www.flickr.com/photos/28196992@N07/4832655997",
+  "q": "people helping hands together",
+  "rejected": "hands on a keyboard"
+ },
+ "sc11": {
+  "title": "Different kinds of greetings across cultures",
+  "licence": "BY-SA 4.0",
+  "artist": "Bioanthropologist1",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=178862453",
+  "q": "handshake greeting respect",
+  "rejected": "a collage of meetings"
+ },
+ "sc12": {
+  "title": "Back Alley - Malvern Road",
+  "licence": "BY-SA 2.0",
+  "artist": "Alan Stanton",
+  "page": "https://www.flickr.com/photos/53921762@N00/4181229047",
+  "q": "neighbours talking building",
+  "rejected": "a plant pot"
+ },
+ "po01": {
+  "title": "Vaduz - Government building, Parliament And Castle",
+  "licence": "BY-SA 4.0",
+  "artist": "Sumit Surai",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=129019798",
+  "q": "government building parliament"
+ },
+ "po02": {
+  "title": "Obama Clean",
+  "licence": "BY 2.0",
+  "artist": "jurvetson",
+  "page": "https://www.flickr.com/photos/44124348109@N01/4642666257",
+  "q": "president podium speech"
+ },
+ "po03": {
+  "title": "Mariahilfestrasse Vote Ballot Box - 1",
+  "licence": "BY-SA 2.0",
+  "artist": "andynash",
+  "page": "https://www.flickr.com/photos/94611718@N00/12793846735",
+  "q": "voting ballot box"
+ },
+ "po04": {
+  "title": "Worshipful Master's Gavel",
+  "licence": "BY 2.0",
+  "artist": "mrbill",
+  "page": "https://www.flickr.com/photos/41894183508@N01/3355278756",
+  "q": "law book gavel"
+ },
+ "po05": {
+  "title": "voting instructions",
+  "licence": "BY 2.0",
+  "artist": "Muffet",
+  "page": "https://www.flickr.com/photos/53133240@N00/291772635",
+  "q": "voting paper hand"
+ },
+ "po06": {
+  "title": "Political rally, flag waving, Primero Mexico, Night Street Scene in fr",
+  "licence": "BY 2.0",
+  "artist": "Wonderlane",
+  "page": "https://www.flickr.com/photos/71401718@N00/8363134925",
+  "q": "political rally flags"
+ },
+ "po07": {
+  "title": "Volunteer is more than a word with 6-52",
+  "licence": "BY 2.0",
+  "artist": "USAG-Humphreys",
+  "page": "https://www.flickr.com/photos/31687107@N07/5371612151",
+  "q": "official meeting suit",
+  "rejected": "children with Santa"
+ },
+ "po08": {
+  "title": "Oasys of Water",
+  "licence": "BY 2.0",
+  "artist": "jurvetson",
+  "page": "https://www.flickr.com/photos/44124348109@N01/5268208242",
+  "q": "mayor ribbon ceremony"
+ },
+ "po09": {
+  "title": "Ket One",
+  "licence": "BY 2.0",
+  "artist": "Poster Boy NYC",
+  "page": "https://www.flickr.com/photos/26296445@N05/12055494123",
+  "q": "campaign posters wall",
+  "rejected": "a shop sign"
+ },
+ "po10": {
+  "title": "Hungary-0061 - Hungarian Parliament Building",
+  "licence": "BY-SA 2.0",
+  "artist": "archer10 (Dennis)",
+  "page": "https://www.flickr.com/photos/22490717@N02/7270463792",
+  "q": "parliament chamber seats",
+  "rejected": "a parliament building, kept for el parlamento"
+ },
+ "po11": {
+  "title": "Palace of the Parliament, Casa Poporului",
+  "licence": "BY 2.0",
+  "artist": "George M. Groutas",
+  "page": "https://www.flickr.com/photos/22083482@N03/3804071520",
+  "q": "parliament building exterior"
+ },
+ "po12": {
+  "title": "COPS LEFT WHITEHALL RIOT VAN FULL OF SWEETS, 'Evening Stanrdrd' parody",
+  "licence": "BY-SA 2.0",
+  "artist": "gruntzooki",
+  "page": "https://www.flickr.com/photos/37996580417@N01/5243669572",
+  "q": "newspaper politics headlines",
+  "rejected": "a newspaper front page"
+ },
+ "ej01": {
+  "title": "Natural Fire 10 opens 091016",
+  "licence": "BY 2.0",
+  "artist": "US Army Africa",
+  "page": "https://www.flickr.com/photos/36281822@N08/4034922278",
+  "q": "soldiers parade formation"
+ },
+ "ej02": {
+  "title": "Gen. Carter Ham nominated to command U.S. Africa Command",
+  "licence": "BY 2.0",
+  "artist": "US Army Africa",
+  "page": "https://www.flickr.com/photos/36281822@N08/5201142926",
+  "q": "soldier uniform portrait"
+ },
+ "ej03": {
+  "title": "La Cité Interdite",
+  "licence": "BY 2.0",
+  "artist": "Abode of Chaos",
+  "page": "https://www.flickr.com/photos/40936370@N00/3787595775",
+  "q": "war ruins destroyed street",
+  "rejected": "an unclear aerial view"
+ },
+ "ej04": {
+  "title": "Banksy: Armoured Peace Dove",
+  "licence": "BY 2.0",
+  "artist": "eddiedangerous",
+  "page": "https://www.flickr.com/photos/13899429@N08/2131727813",
+  "q": "peace dove hands"
+ },
+ "ej05": {
+  "title": "Label inside Italian military uniform jacket",
+  "licence": "BY-SA 2.0",
+  "artist": "GuySie",
+  "page": "https://www.flickr.com/photos/76491533@N00/7651490864",
+  "q": "military uniform jacket",
+  "rejected": "a jacket label"
+ },
+ "ej06": {
+  "title": "Welcoming Castellan!",
+  "licence": "BY 2.0",
+  "artist": "Hamed Saber",
+  "page": "https://www.flickr.com/photos/44124425616@N01/2328104669",
+  "q": "barracks gate soldiers",
+  "rejected": "a stone archway"
+ },
+ "ej07": {
+  "title": "Djiboutian Army Quick Reaction Regiment trains at Ali Oune, Djibouti, ",
+  "licence": "BY 2.0",
+  "artist": "US Army Africa",
+  "page": "https://www.flickr.com/photos/36281822@N08/5506418692",
+  "q": "rifle on table",
+  "rejected": "soldiers training, no weapon in view"
+ },
+ "ej08": {
+  "title": "Top enlisted U.S. Army Africa Soldiers lecture in Ethiopia 090724",
+  "licence": "BY 2.0",
+  "artist": "US Army Africa",
+  "page": "https://www.flickr.com/photos/36281822@N08/3751206541",
+  "q": "recruits training field"
+ },
+ "ej09": {
+  "title": "Gas mask",
+  "licence": "BY 2.0",
+  "artist": "mac_ivan",
+  "page": "https://www.flickr.com/photos/25100842@N08/15510162549",
+  "q": "protest conflict street",
+  "rejected": "a gas mask"
+ },
+ "ej10": {
+  "title": "HMS Iron Duke Fitted with Artisan Radar",
+  "licence": "BY-SA 2.0",
+  "artist": "Defence Images",
+  "page": "https://www.flickr.com/photos/48399297@N04/9238935713",
+  "q": "radar defence system"
+ },
+ "ej11": {
+  "title": "RAF A400M Atlas Aircraft 'City of Bristol'",
+  "licence": "BY-SA 2.0",
+  "artist": "Defence Images",
+  "page": "https://www.flickr.com/photos/48399297@N04/16539731209",
+  "q": "military base aerial",
+  "rejected": "an aircraft"
+ },
+ "ej12": {
+  "title": "Chinese Chess: Canons & Horses",
+  "licence": "BY 2.0",
+  "artist": "Johnragai-Moment Catcher",
+  "page": "https://www.flickr.com/photos/40642065@N06/8191909719",
+  "q": "chess opponents board",
+  "rejected": "black and white"
+ },
+ "sc09": {
+  "rejected": "no result"
  }
 }
