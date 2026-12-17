@@ -498,3 +498,7 @@ html.home-on .sp-tab[aria-current=true]:after{content:"";position:absolute;inset
 .sp-opt-img .sp-family-relation{font-size:11px;margin:3px 0 0;padding:4px 3px}
 
 .sp-family-relation-line{position:absolute;left:0;right:0;bottom:0;margin:0;padding:2px 6px;font-size:9px;line-height:14px;font-weight:700;border-radius:0 0 12px 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:rgba(74,7,34,.9);text-align:center}
+
+.sp-word-cell-nopic .sp-word-tile{padding:12px 30px 12px 12px;min-height:64px;justify-content:center}
+.sp-word-cell-nopic .sp-word-tile-es{font-size:13px}
+.sp-word-cell-nopic .sp-word-tile-ar{font-size:12px}
