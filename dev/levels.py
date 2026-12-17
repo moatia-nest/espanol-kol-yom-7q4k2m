@@ -293,6 +293,10 @@ print('levels OK (fifteen A2 tramites cards, photos, cues and audio)')
 # Phrase groups with Kore audio: every group named in audio_groups must have a
 # clip for every one of its phrases, wired into the audio map, and no group may
 # sit half-wired (some phrases with clips, some without).
+# invita used to share presentar's clip ids, so its ten lines were playing the
+# wrong audio. It now has its own ids and no clips until they are recorded; the
+# cards show without a play button until then.
+pending_audio = {'inv%02d' % _n for _n in range(1, 11)}
 audio_groups = {'direcciones', 'telefono', 'desc', 'gustos', 'permiso', 'clima', 'diaria', 'acuerdo', 'relato', 'invita', 'opinion', 'consejo', 'conocimiento', 'memoria', 'obligacion', 'emociones', 'confirmar', 'planes', 'presentar', 'denegar', 'recado'}
 _su_at = src.index('var su=') + len('var su=')
 _su, _ = json.JSONDecoder().raw_decode(src[_su_at:])
@@ -305,6 +309,8 @@ for _g in _su['groups']:
         if len(_ids) == 0:
             problems.append('%s: phrase group is empty' % _g['id'])
         for _i in _ids:
+            if _i in pending_audio:
+                continue
             if not Path('clips/%s.mp3' % _i).is_file() or ('"%s":"./clips/%s.mp3"' % (_i, _i)) not in src:
                 problems.append('%s: clip missing or unwired for %s' % (_g['id'], _i))
     elif 0 < len(_wired) < len(_ids):
