@@ -543,3 +543,39 @@ if problems:
         print('LEVEL PROBLEM:', p)
     sys.exit(1)
 print('levels OK (say-it: twelve conversations walkable with Arabic intent and model clips)')
+
+# The eleven grammar lessons added for the PCIC gaps (g38-g48): each needs an
+# Arabic intro, at least one table, six examples, notes and three quizzes with
+# exactly three options and a valid answer index.
+_g_at = src.find('var ou={"sections":')
+if _g_at < 0:
+    problems.append('grammar: no lessons found')
+else:
+    _g, _ = json.JSONDecoder().raw_decode(src[_g_at + len('var ou='):])
+    _byid = {x['id']: x for x in _g['sections']}
+    for _n in range(38, 49):
+        _lid = 'g%d' % _n
+        _l = _byid.get(_lid)
+        if not _l:
+            problems.append('%s: missing lesson' % _lid); continue
+        if _l.get('level') != 'A2':
+            problems.append('%s: not on A2' % _lid)
+        if not _l.get('intro') or not _l.get('tables'):
+            problems.append('%s: needs an intro and at least one table' % _lid)
+        if len(_l.get('examples') or []) < 6:
+            problems.append('%s: needs six examples' % _lid)
+        if len(_l.get('notes') or []) < 3:
+            problems.append('%s: needs at least three notes' % _lid)
+        _q = _l.get('quiz') or []
+        if len(_q) != 3:
+            problems.append('%s: needs three quiz items' % _lid)
+        for _i, _item in enumerate(_q, 1):
+            if len(_item.get('options') or []) != 3 or len(_item.get('optionsAr') or []) != 3:
+                problems.append('%s quiz %d: needs three options in both languages' % (_lid, _i))
+            if not isinstance(_item.get('answer'), int) or not 0 <= _item['answer'] < 3:
+                problems.append('%s quiz %d: answer index out of range' % (_lid, _i))
+if problems:
+    for p in problems:
+        print('LEVEL PROBLEM:', p)
+    sys.exit(1)
+print('levels OK (grammar: g38-g48 intro, tables, examples, notes and quizzes)')
