@@ -1,0 +1,410 @@
+{
+ "ciclo": {
+  "plan": "1.4 Ciclo de la vida",
+  "ar": "دورة الحياة",
+  "words": [
+   [
+    "ck01",
+    "nacer",
+    "يتولد",
+    "Nací en El Cairo.",
+    "اتولدت في القاهرة.",
+    "baby newborn hospital"
+   ],
+   [
+    "ck02",
+    "crecer",
+    "يكبر",
+    "Crecí en un pueblo pequeño.",
+    "كبرت في بلد صغيرة.",
+    "child growing height wall marks"
+   ],
+   [
+    "ck03",
+    "casarse",
+    "يتجوز",
+    "Se casaron el año pasado.",
+    "اتجوزوا السنة اللي فاتت.",
+    "wedding couple rings"
+   ],
+   [
+    "ck04",
+    "tener un hijo",
+    "يخلف",
+    "Tuvieron un hijo en mayo.",
+    "خلفوا ولد في مايو.",
+    "parents holding newborn"
+   ],
+   [
+    "ck05",
+    "el bebé",
+    "البيبي",
+    "El bebé duerme mucho.",
+    "البيبي بينام كتير.",
+    "sleeping baby crib"
+   ],
+   [
+    "ck06",
+    "la infancia",
+    "الطفولة",
+    "Tuve una infancia feliz.",
+    "كان عندي طفولة سعيدة.",
+    "children playing schoolyard"
+   ],
+   [
+    "ck07",
+    "la juventud",
+    "الشباب",
+    "En mi juventud viajé mucho.",
+    "في شبابي سافرت كتير.",
+    "young people laughing street"
+   ],
+   [
+    "ck08",
+    "la vejez",
+    "الكبر",
+    "La vejez trae calma.",
+    "الكبر بيجيب هدوء.",
+    "elderly hands walking stick"
+   ],
+   [
+    "ck09",
+    "morir",
+    "يموت",
+    "Su abuelo murió a los noventa.",
+    "جده مات في التسعين.",
+    "cemetery candles quiet"
+   ],
+   [
+    "ck10",
+    "el nacimiento",
+    "الولادة",
+    "El nacimiento fue en casa.",
+    "الولادة كانت في البيت.",
+    "mother holding newborn hands"
+   ],
+   [
+    "ck11",
+    "jubilarse",
+    "يتقاعد",
+    "Mi padre se jubiló este año.",
+    "أبويا اتقاعد السنة دي.",
+    "retirement celebration colleagues"
+   ],
+   [
+    "ck12",
+    "el matrimonio",
+    "الجواز",
+    "El matrimonio cambió su vida.",
+    "الجواز غيّر حياته.",
+    "married couple hands close"
+   ]
+  ]
+ },
+ "objetos": {
+  "plan": "3.3 Objetos personales",
+  "ar": "أغراض شخصية",
+  "words": [
+   [
+    "op01",
+    "el paraguas",
+    "الشمسية",
+    "Olvidé el paraguas en casa.",
+    "نسيت الشمسية في البيت.",
+    "open umbrella rain street"
+   ],
+   [
+    "op02",
+    "la agenda",
+    "الأجندة",
+    "Apunto todo en la agenda.",
+    "بكتب كل حاجة في الأجندة.",
+    "open planner pen desk"
+   ],
+   [
+    "op03",
+    "la tarjeta de visita",
+    "كارت العمل",
+    "Le di mi tarjeta de visita.",
+    "إديته كارت العمل بتاعي.",
+    "business card hand"
+   ],
+   [
+    "op04",
+    "el maletín",
+    "الشنطة الجلد",
+    "Lleva el maletín al trabajo.",
+    "بياخد الشنطة الجلد للشغل.",
+    "leather briefcase desk"
+   ],
+   [
+    "op05",
+    "la cartera",
+    "المحفظة",
+    "Me robaron la cartera.",
+    "سرقوا المحفظة بتاعتي.",
+    "leather wallet open"
+   ],
+   [
+    "op06",
+    "las llaves",
+    "المفاتيح",
+    "No encuentro las llaves.",
+    "مش لاقي المفاتيح.",
+    "keys on table ring"
+   ],
+   [
+    "op07",
+    "el bolso",
+    "شنطة اليد",
+    "Su bolso es marrón.",
+    "شنطة إيدها بني.",
+    "woman handbag shoulder"
+   ],
+   [
+    "op08",
+    "el reloj",
+    "الساعة",
+    "Mi reloj se paró.",
+    "ساعتي وقفت.",
+    "wristwatch close up"
+   ],
+   [
+    "op09",
+    "las gafas de sol",
+    "النضارة الشمس",
+    "Necesito gafas de sol.",
+    "محتاج نضارة شمس.",
+    "sunglasses on sand"
+   ],
+   [
+    "op10",
+    "el pañuelo",
+    "المنديل القماش",
+    "Usa un pañuelo de tela.",
+    "بيستعمل منديل قماش.",
+    "folded cotton handkerchief"
+   ],
+   [
+    "op11",
+    "el mechero",
+    "الولاعة",
+    "¿Tienes un mechero?",
+    "معاك ولاعة؟",
+    "lighter flame hand"
+   ],
+   [
+    "op12",
+    "la mochila",
+    "الشنطة الظهر",
+    "La mochila pesa mucho.",
+    "الشنطة الظهر تقيلة قوي.",
+    "backpack on chair"
+   ]
+  ]
+ },
+ "aula": {
+  "plan": "6.7 Lenguaje de aula",
+  "ar": "لغة الفصل",
+  "words": [
+   [
+    "au01",
+    "preguntar",
+    "يسأل",
+    "Pregunta si no entiendes.",
+    "اسأل لو مش فاهم.",
+    "student raising hand class"
+   ],
+   [
+    "au02",
+    "contestar",
+    "يرد",
+    "Contesta en español.",
+    "رد بالإسباني.",
+    "student answering teacher"
+   ],
+   [
+    "au03",
+    "completar",
+    "يكمل",
+    "Completa las frases.",
+    "كمّل الجمل.",
+    "filling blanks worksheet pen"
+   ],
+   [
+    "au04",
+    "dibujar",
+    "يرسم",
+    "Dibuja la palabra.",
+    "ارسم الكلمة.",
+    "drawing pencil paper hand"
+   ],
+   [
+    "au05",
+    "adivinar",
+    "يخمن",
+    "Adivina qué es.",
+    "خمّن ده إيه.",
+    "guessing game classroom"
+   ],
+   [
+    "au06",
+    "repetir",
+    "يعيد",
+    "Repite después de mí.",
+    "عيد ورايا.",
+    "teacher speaking students repeat"
+   ],
+   [
+    "au07",
+    "leer en voz alta",
+    "يقرا بصوت عالي",
+    "Lee el texto en voz alta.",
+    "اقرا النص بصوت عالي.",
+    "reading aloud book class"
+   ],
+   [
+    "au08",
+    "escribir",
+    "يكتب",
+    "Escribe la respuesta.",
+    "اكتب الإجابة.",
+    "writing notebook pencil"
+   ],
+   [
+    "au09",
+    "subrayar",
+    "يخطط تحت",
+    "Subraya las palabras nuevas.",
+    "خطّط تحت الكلمات الجديدة.",
+    "underlining text highlighter"
+   ],
+   [
+    "au10",
+    "la pregunta",
+    "السؤال",
+    "Tengo una pregunta.",
+    "عندي سؤال.",
+    "question mark chalkboard"
+   ],
+   [
+    "au11",
+    "la respuesta",
+    "الإجابة",
+    "La respuesta es correcta.",
+    "الإجابة صح.",
+    "correct answer check mark"
+   ],
+   [
+    "au12",
+    "el ejercicio",
+    "التمرين",
+    "Haced el ejercicio dos.",
+    "اعملوا التمرين التاني.",
+    "exercise book open page"
+   ]
+  ]
+ },
+ "laboral": {
+  "plan": "7.5 Derechos y obligaciones laborales",
+  "ar": "حقوق وواجبات الشغل",
+  "words": [
+   [
+    "lb01",
+    "ganar dinero",
+    "يكسب فلوس",
+    "Gana buen dinero.",
+    "بيكسب فلوس حلوة.",
+    "salary money banknotes hands"
+   ],
+   [
+    "lb02",
+    "estar jubilado",
+    "يبقى متقاعد",
+    "Mi vecino está jubilado.",
+    "جاري متقاعد.",
+    "retired man bench park"
+   ],
+   [
+    "lb03",
+    "las vacaciones",
+    "الأجازة",
+    "Tengo dos semanas de vacaciones.",
+    "عندي أسبوعين أجازة.",
+    "beach holiday suitcase"
+   ],
+   [
+    "lb04",
+    "el contrato",
+    "العقد",
+    "Firmé el contrato ayer.",
+    "وقّعت العقد امبارح.",
+    "signing contract pen"
+   ],
+   [
+    "lb05",
+    "el sueldo",
+    "المرتب",
+    "El sueldo llega el día cinco.",
+    "المرتب بييجي يوم خمسة.",
+    "paycheck envelope money"
+   ],
+   [
+    "lb06",
+    "el horario",
+    "المواعيد",
+    "Mi horario cambia cada semana.",
+    "مواعيدي بتتغير كل أسبوع.",
+    "clock office wall schedule"
+   ],
+   [
+    "lb07",
+    "el permiso",
+    "الإذن",
+    "Pedí un permiso de dos días.",
+    "طلبت إذن يومين.",
+    "asking permission form office"
+   ],
+   [
+    "lb08",
+    "la baja",
+    "الأجازة المرضية",
+    "Está de baja por la gripe.",
+    "هو في أجازة مرضي بالأنفلونزا.",
+    "sick leave doctor note"
+   ],
+   [
+    "lb09",
+    "las horas extra",
+    "الساعات الإضافية",
+    "Hago horas extra los viernes.",
+    "بعمل ساعات إضافية يوم الجمعة.",
+    "late office night work desk"
+   ],
+   [
+    "lb10",
+    "el sindicato",
+    "النقابة",
+    "El sindicato pidió una reunión.",
+    "النقابة طلبت اجتماع.",
+    "union meeting workers hall"
+   ],
+   [
+    "lb11",
+    "el seguro",
+    "التأمين",
+    "El seguro cubre la espalda.",
+    "التأمين بيغطي الضهر.",
+    "insurance policy document"
+   ],
+   [
+    "lb12",
+    "el descanso",
+    "الراحة",
+    "Necesito un descanso corto.",
+    "محتاج راحة قصيرة.",
+    "coffee break rest chair"
+   ]
+  ]
+ }
+}
