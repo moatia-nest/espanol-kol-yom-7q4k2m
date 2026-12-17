@@ -296,7 +296,7 @@ print('levels OK (fifteen A2 tramites cards, photos, cues and audio)')
 # invita used to share presentar's clip ids, so its ten lines were playing the
 # wrong audio. It now has its own ids and no clips until they are recorded; the
 # cards show without a play button until then.
-pending_audio = {'inv%02d' % _n for _n in range(1, 11)}
+pending_audio = set()
 audio_groups = {'direcciones', 'telefono', 'desc', 'gustos', 'permiso', 'clima', 'diaria', 'acuerdo', 'relato', 'invita', 'opinion', 'consejo', 'conocimiento', 'memoria', 'obligacion', 'emociones', 'confirmar', 'planes', 'presentar', 'denegar', 'recado'}
 _su_at = src.index('var su=') + len('var su=')
 _su, _ = json.JSONDecoder().raw_decode(src[_su_at:])
@@ -600,3 +600,33 @@ if _bad_pics:
         print('LEVEL PROBLEM: %s has neither a photo nor the noPic flag' % _b)
     sys.exit(1)
 print('levels OK (every vocabulary card has a photo or the plain flag)')
+
+# The audio map is one namespace shared by word cards, sentence clips and phrase
+# lines. A key that two cards share silently drops one of them, and a key wired to
+# another card's file plays the wrong line. Both happened: invita and presentar
+# shared pr01-pr10, and consejo/opinion shared co01-co10 and op01-op10 with
+# correspondencia and objetos. Check the whole map, every build.
+_audit_off = src.index('var eu=') + len('var eu=')
+_audit_map, _ = json.JSONDecoder().raw_decode(src[_audit_off:])
+for _k, _v in _audit_map.items():
+    _want = '/%s.mp3' % _k
+    if not _v.endswith(_want):
+        problems.append('audio map: key %s points at %s, which is not its own clip' % (_k, _v))
+_word_ids = [w['id'] for c in cats for w in c.get('words', [])]
+_phrase_ids = [p['id'] for g in _su['groups'] for p in g['phrases']]
+_dup_words = {i for i in _word_ids if _word_ids.count(i) > 1}
+if _dup_words:
+    problems.append('duplicate word ids: %s' % ' '.join(sorted(_dup_words)))
+_dup_phrases = {i for i in _phrase_ids if _phrase_ids.count(i) > 1}
+if _dup_phrases:
+    problems.append('duplicate phrase ids: %s' % ' '.join(sorted(_dup_phrases)))
+_shared = set(_word_ids) & set(_phrase_ids)
+if _shared:
+    problems.append('ids used by both a word and a phrase: %s' % ' '.join(sorted(_shared)))
+for _wid in _word_ids:
+    if _wid in _audit_map and not _audit_map[_wid].endswith('/audio/%s.mp3' % _wid):
+        problems.append('%s: word card points at %s' % (_wid, _audit_map[_wid]))
+for _pid in _phrase_ids:
+    if _pid in _audit_map and not _audit_map[_pid].endswith('/clips/%s.mp3' % _pid):
+        problems.append('%s: phrase card points at %s' % (_pid, _audit_map[_pid]))
+print('levels OK (audio map: one key per card, each pointing at its own clip)')
