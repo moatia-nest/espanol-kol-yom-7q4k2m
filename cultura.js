@@ -56,6 +56,7 @@
         img.decoding = 'async';
         img.alt = '';
         img.src = 'img/cultura/' + e.i;
+        img.style.objectPosition = 'center ' + (e.p == null ? 15 : e.p) + '%';
         card.appendChild(img);
       }
       card.appendChild(el('p', 'cu-body', e.b || ''));

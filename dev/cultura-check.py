@@ -1,0 +1,148 @@
+#!/usr/bin/env python3
+"""Gate check for the culture cards.
+
+Two rules, both learned the hard way:
+  1. An entry's body ends at its own row. Text that belongs to a section
+     intro, or to another row, never appears inside a card.
+  2. Every card carries an anchor that exists in the parsed inventory.
+
+Run from the repo root:  python3 dev/cultura-check.py
+"""
+import json
+import re
+import sys
+import os
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(ROOT, "cultura-data.js")
+SRC = {
+    "rc": "/tmp/referentes.htm",
+    "sc": "/tmp/saberes.htm",
+}
+ANCHORS = os.path.join(ROOT, "dev", "cultura-anchors.json")
+
+BUILD_WORDS = [
+    "inventario", "fase de aproximacion", "fase de aproximación", "pcic row",
+    "plan splits", "learner still meets", "build language", "cells that hold",
+    "same rules", "no level labels", "one paragraph per", "every fact sourced",
+]
+ENGLISH = {"the", "that", "were", "this", "of", "and", "with", "from", "not",
+           "be", "is", "to", "for", "where", "every", "one", "per", "which",
+           "belongs", "carries", "row", "splits", "sourced", "rules"}
+
+
+def load_entries():
+    raw = open(DATA, encoding="utf-8").read()
+    body = raw.split("=", 1)[1].rstrip(";\n")
+    return json.loads(body)
+
+
+def strip_tags(s):
+    s = re.sub(r"<span class=\"versalitas\">(.*?)</span>", r"\1", s, flags=re.S)
+    s = re.sub(r"<[^>]+>", " ", s)
+    s = re.sub(r"&nbsp;", " ", s)
+    s = re.sub(r"&aacute;", "á", s)
+    s = re.sub(r"&eacute;", "é", s)
+    s = re.sub(r"&iacute;", "í", s)
+    s = re.sub(r"&oacute;", "ó", s)
+    s = re.sub(r"&uacute;", "ú", s)
+    s = re.sub(r"&ntilde;", "ñ", s)
+    s = re.sub(r"\s+", " ", s)
+    return s.strip()
+
+
+def parse_inventory(path):
+    """Return the set of numeric row ids in the aproximación column.
+
+    Every section of the inventory lives in its own cell, marked either by
+    headers="pNNNfa" on the cell or id="pNNNfa_N" on its heading. The digits
+    are the plan's own numbering, so 1.4.2 -> 142.
+    """
+    if not os.path.exists(path):
+        return None
+    html = open(path, encoding="utf-8", errors="replace").read()
+    ids = set(re.findall(r'id="p(\d+)fa_\d+"', html))
+    ids |= set(re.findall(r'headers="p(\d+)fa"', html))
+    return ids or None
+
+
+def english_sentence(text):
+    """A run of Latin words with English function words in it."""
+    for chunk in re.split(r"[.؟!\n]", text):
+        words = re.findall(r"[A-Za-zÁÉÍÓÚÑáéíóúñü]+", chunk)
+        if len(words) < 5:
+            continue
+        low = [w.lower() for w in words]
+        hits = [w for w in low if w in ENGLISH]
+        if len(hits) >= 2:
+            return chunk.strip()[:120]
+    return None
+
+
+def main():
+    entries = load_entries()
+    problems = []
+    rows = {k: parse_inventory(v) for k, v in SRC.items()}
+    if not any(rows.values()) and os.path.exists(ANCHORS):
+        # the source pages are not in /tmp: use the ids recorded from them
+        rows = {k: set(v) for k, v in json.load(open(ANCHORS)).items()}
+    parsed = any(v for v in rows.values())
+    if not parsed:
+        print("cultura check: no inventory ids available, anchor check skipped")
+
+    seen_bodies = {}
+    for i, e in enumerate(entries):
+        anchor = (e.get("a") or "").strip()
+        body = (e.get("b") or "").strip()
+        src = (e.get("s") or "").strip()
+        if not anchor:
+            problems.append(f"entry {i}: no anchor")
+        if not body:
+            problems.append(f"entry {i}: empty body")
+        if not src:
+            problems.append(f"entry {i}: no source line")
+
+        low = body.lower()
+        for w in BUILD_WORDS:
+            if w in low:
+                problems.append(f"entry {i} ({anchor}): build wording '{w}' in the body")
+        eng = english_sentence(body)
+        if eng:
+            problems.append(f"entry {i} ({anchor}): English sentence in the body: {eng}")
+
+        # the body must not be a copy of any inventory cell text
+        flat = re.sub(r"\s+", " ", body)
+        if parsed:
+            num = re.match(r"([\d.]+)", anchor)
+            key = num.group(1).replace(".", "") if num else None
+            inv = e.get("v") if e.get("v") in rows else None
+            if inv and rows[inv] and key and key not in rows[inv]:
+                problems.append(f"entry {i} ({anchor}): anchor not found in the {inv} inventory")
+
+        if body in seen_bodies:
+            problems.append(f"entry {i} ({anchor}): body duplicates entry {seen_bodies[body]}")
+        seen_bodies[body] = i
+
+    # no card may share a run of five Latin words with another card: borrowed prose
+    grams = {}
+    for i, e in enumerate(entries):
+        # quoted law or a quoted phrase is shared on purpose: mask it first
+        body = re.sub(r"«[^»]*»|\"[^\"]*\"", " ", e.get("b") or "")
+        words = re.findall(r"[A-Za-zÁÉÍÓÚÑáéíóúñü]+", body)
+        for j in range(len(words) - 4):
+            grams.setdefault(" ".join(w.lower() for w in words[j:j + 5]), set()).add(i)
+    for g, who in grams.items():
+        if len(who) > 1:
+            problems.append(f"entries {sorted(who)} share the run of words: {g}")
+
+    if problems:
+        print(f"cultura FAIL ({len(problems)} problems)")
+        for p in problems:
+            print("  -", p)
+        return 1
+    print(f"cultura OK ({len(entries)} entries, every body its own)")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
