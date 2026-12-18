@@ -74,7 +74,7 @@
     b.type = 'button';
     var art = el('span', 'cu-door-art');
     art.setAttribute('aria-hidden', 'true');
-    art.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M4 21V10l8-6 8 6v11M9 21v-6h6v6"/></svg>';
+    art.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z"/></svg>';
     var body = el('span', 'cu-door-body');
     body.appendChild(el('span', 'cu-door-t', 'ثقافة'));
     body.appendChild(el('span', 'cu-door-s', 'نفس مداخل الخطة: الحياة والناس والعادات'));
