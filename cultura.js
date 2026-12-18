@@ -3,11 +3,11 @@
    entry-point card that the level screen renders (#cu-door). */
 (function () {
   var DATA = window.CU || [];
-  var GROUPS = {
-    '1': '١ · الحياة اليومية والبلد',
-    '2': '٢ · الناس والعلاقات',
-    '3': '٣ · الهوية والعادات'
+  var INV = {
+    rc: 'المرجعيات الثقافية',
+    sc: 'المعارف والسلوكيات'
   };
+  var SUB = { '1': '١', '2': '٢', '3': '٣' };
 
   function el(tag, cls, text) {
     var n = document.createElement(tag);
@@ -18,7 +18,7 @@
 
   function groupOf(anchor) {
     var first = String(anchor || '').trim().charAt(0);
-    return GROUPS[first] ? first : '1';
+    return SUB[first] ? first : '1';
   }
 
   function renderScreen(host) {
@@ -33,15 +33,22 @@
       DATA.length + ' مدخل، كل واحد مربوط برقمه في الخطة.'));
     host.appendChild(head);
 
-    var last = '';
+    var lastInv = '';
+    var lastG = '';
     DATA.forEach(function (e) {
+      var inv = e.v === 'sc' ? 'sc' : 'rc';
       var g = groupOf(e.a);
-      if (g !== last) {
-        last = g;
-        host.appendChild(el('div', 'cu-group', GROUPS[g]));
+      if (inv !== lastInv) {
+        lastInv = inv;
+        lastG = '';
+        host.appendChild(el('h3', 'cu-inv', INV[inv]));
+      }
+      if (g !== lastG) {
+        lastG = g;
+        host.appendChild(el('div', 'cu-group', SUB[g]));
       }
       var card = el('article', 'cu-card');
-      card.appendChild(el('div', 'cu-chip', e.a || ''));
+      card.appendChild(el('div', 'cu-chip', (inv === 'rc' ? 'RC · ' : 'SC · ') + (e.a || '')));
       if (e.i) {
         var img = document.createElement('img');
         img.className = 'cu-img';
