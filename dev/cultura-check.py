@@ -1,10 +1,18 @@
 #!/usr/bin/env python3
 """Gate check for the culture cards.
 
-Two rules, both learned the hard way:
-  1. An entry's body ends at its own row. Text that belongs to a section
-     intro, or to another row, never appears inside a card.
-  2. Every card carries an anchor that exists in the parsed inventory.
+What this checks, and nothing else:
+  1. No build wording and no English prose inside a card.
+  2. No two cards carry the same body, and no two share a run of five words
+     outside quotes (a shared quoted law is deliberate).
+  3. Every card names an anchor that exists in that inventory.
+
+What this must NEVER check: whether a body "looks like" its heading. Plan rows
+such as 1.4.1 "Demarcación territorial y administrativa" hold a list of dishes
+and festivals, so a heading-matching rule fires on correct content and would
+delete a verified entry. The row decides the topic; only the source decides
+whether a body belongs there. A failure from this script means look at it, not
+rewrite it.
 
 Run from the repo root:  python3 dev/cultura-check.py
 """
