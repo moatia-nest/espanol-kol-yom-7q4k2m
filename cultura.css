@@ -1,0 +1,48 @@
+/* Cultura — screen inside the app, plus the level-screen door card. */
+
+/* door card on the level screen */
+.cu-door { margin: 10px 0 4px; }
+.cu-door-b {
+  display: flex; align-items: center; gap: 10px; width: 100%;
+  padding: 12px 14px; border: 1.5px solid #7a0d2d; border-radius: 14px;
+  background: #fff; box-shadow: 0 2px 0 rgba(122,13,45,.16);
+  text-align: right; cursor: pointer; font: inherit;
+}
+.cu-door-art { color: #7a0d2d; display: inline-flex; }
+.cu-door-body { display: flex; flex-direction: column; gap: 2px; flex: 1; }
+.cu-door-t { font-size: 15px; font-weight: 700; color: #7a0d2d; }
+.cu-door-s { font-size: 12px; color: #8a8378; }
+.cu-door-a { color: #7a0d2d; font-size: 20px; line-height: 1; }
+
+/* culture screen */
+.cu-screen { padding-bottom: 40px; }
+.cu-head { margin: 2px 2px 6px; }
+.cu-h2 { margin: 0 0 4px; font-size: 20px; color: #2b2b2b; }
+.cu-sub { margin: 0; font-size: 12.5px; line-height: 1.7; color: #8a8378; }
+.cu-group {
+  margin: 18px 2px 8px; font-size: 13px; font-weight: 700; color: #8a1c2b;
+}
+.cu-card {
+  background: #fff; border: 1px solid #eee4d3; border-radius: 14px;
+  padding: 12px 14px 14px; margin-bottom: 12px;
+  box-shadow: 0 1px 3px rgba(0,0,0,.04);
+}
+.cu-chip {
+  display: inline-block; font-size: 11px; color: #8a8378; background: #f6efe2;
+  border-radius: 999px; padding: 3px 9px; margin-bottom: 8px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  direction: ltr; unicode-bidi: embed;
+}
+.cu-img {
+  display: block; width: 100%; height: auto; border-radius: 10px;
+  margin: 4px 0 10px; background: #f0e9dc;
+}
+.cu-body { margin: 0 0 8px; font-size: 15px; line-height: 1.85; color: #232323; }
+.cu-src {
+  margin: 0; font-size: 11px; line-height: 1.6; color: #9a9287;
+  direction: ltr; text-align: left;
+  border-top: 1px dashed #eee4d3; padding-top: 7px;
+}
+.cu-foot {
+  margin: 18px 2px 0; font-size: 11px; line-height: 1.6; color: #9a9287;
+}

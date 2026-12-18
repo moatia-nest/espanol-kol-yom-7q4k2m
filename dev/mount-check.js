@@ -46,7 +46,7 @@ const wait = (ms) => new Promise((r) => setTimeout(r, ms));
   const problems = [];
   if (errors.length) problems.push(...errors.slice(0, 4));
   const tabs = doc.querySelectorAll('.sp-tab');
-  if (tabs.length !== 5) problems.push(`tabs: expected 5, found ${tabs.length}`);
+  if (tabs.length !== 6) problems.push(`tabs: expected 6, found ${tabs.length}`);
   const chips = [...doc.querySelectorAll('button')].filter((b) => /^(A1|A2|B1|B2|C1|C2)/.test(b.textContent.trim()));
   if (chips.length < 6) problems.push(`level chips: expected 6, found ${chips.length}`);
   const cards = doc.querySelectorAll('.hp-card');

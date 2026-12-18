@@ -1,0 +1,111 @@
+/* Cultura — PCIC cultural inventories, fase de aproximación.
+   Mounts into the app's own culture screen (#cu-screen) and fills the
+   entry-point card that the level screen renders (#cu-door). */
+(function () {
+  var DATA = window.CU || [];
+  var GROUPS = {
+    '1': '١ · الحياة اليومية والبلد',
+    '2': '٢ · الناس والعلاقات',
+    '3': '٣ · الهوية والعادات'
+  };
+
+  function el(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text != null) n.textContent = text;
+    return n;
+  }
+
+  function groupOf(anchor) {
+    var first = String(anchor || '').trim().charAt(0);
+    return GROUPS[first] ? first : '1';
+  }
+
+  function renderScreen(host) {
+    if (host.getAttribute('data-cu')) return;
+    host.setAttribute('data-cu', '1');
+    host.innerHTML = '';
+
+    var head = el('div', 'cu-head');
+    head.appendChild(el('h2', 'cu-h2', 'ثقافة'));
+    head.appendChild(el('p', 'cu-sub',
+      'الحياة والناس والعادات في إسبانيا، مرتّبة على مداخل خطة ثيربانتس. ' +
+      DATA.length + ' مدخل، كل واحد مربوط برقمه في الخطة.'));
+    host.appendChild(head);
+
+    var last = '';
+    DATA.forEach(function (e) {
+      var g = groupOf(e.a);
+      if (g !== last) {
+        last = g;
+        host.appendChild(el('div', 'cu-group', GROUPS[g]));
+      }
+      var card = el('article', 'cu-card');
+      card.appendChild(el('div', 'cu-chip', e.a || ''));
+      if (e.i) {
+        var img = document.createElement('img');
+        img.className = 'cu-img';
+        img.loading = 'lazy';
+        img.decoding = 'async';
+        img.alt = '';
+        img.src = 'img/cultura/' + e.i;
+        card.appendChild(img);
+      }
+      card.appendChild(el('p', 'cu-body', e.b || ''));
+      if (e.s) card.appendChild(el('p', 'cu-src', e.s));
+      host.appendChild(card);
+    });
+
+    host.appendChild(el('p', 'cu-foot',
+      'المصدر: Instituto Cervantes, Plan curricular, inventarios de Referentes culturales y Saberes y comportamientos socioculturales.'));
+  }
+
+  function openCultureTab() {
+    var tabs = document.querySelectorAll('.sp-tabbar .sp-tab');
+    if (tabs.length >= 6) tabs[5].click();
+  }
+
+  function renderDoor(host) {
+    if (host.getAttribute('data-cu')) return;
+    host.setAttribute('data-cu', '1');
+    host.innerHTML = '';
+
+    var b = el('button', 'cu-door-b');
+    b.type = 'button';
+    var art = el('span', 'cu-door-art');
+    art.setAttribute('aria-hidden', 'true');
+    art.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M4 21V10l8-6 8 6v11M9 21v-6h6v6"/></svg>';
+    var body = el('span', 'cu-door-body');
+    body.appendChild(el('span', 'cu-door-t', 'ثقافة'));
+    body.appendChild(el('span', 'cu-door-s', 'نفس مداخل الخطة: الحياة والناس والعادات'));
+    var arrow = el('span', 'cu-door-a', '‹');
+    b.appendChild(art);
+    b.appendChild(body);
+    b.appendChild(arrow);
+    b.addEventListener('click', openCultureTab);
+    host.appendChild(b);
+  }
+
+  var pending = false;
+  function tick() {
+    if (pending) return;
+    pending = true;
+    requestAnimationFrame(function () {
+      pending = false;
+      var s = document.getElementById('cu-screen');
+      if (s) renderScreen(s);
+      var d = document.getElementById('cu-door');
+      if (d) renderDoor(d);
+    });
+  }
+
+  function boot() {
+    tick();
+    new MutationObserver(tick).observe(document.body, { childList: true, subtree: true });
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+  else boot();
+
+  window.Cultura = { count: DATA.length };
+})();
