@@ -8,6 +8,7 @@ npx eslint --config dev/eslint-no-undef.mjs app.js 2>&1 | grep -v -E "setImmedia
 python3 dupcheck.py | tail -1
 python3 dev/cultura-check.py || exit 1
 python3 dev/levels.py
+node dev/verbs-check.js || exit 1
 node dev/mount-check.js
 echo CHECK_OK
 
