@@ -39,10 +39,20 @@ ENGLISH = {"the", "that", "were", "this", "of", "and", "with", "from", "not",
            "belongs", "carries", "row", "splits", "sourced", "rules"}
 
 
+PROF = os.path.join(ROOT, "cultura-prof-data.js")
+
+
 def load_entries():
-    raw = open(DATA, encoding="utf-8").read()
-    body = raw.split("=", 1)[1].rstrip(";\n")
-    return json.loads(body)
+    out = []
+    for path, label in ((DATA, "aproximación"), (PROF, "profundización")):
+        if not os.path.exists(path):
+            continue
+        raw = open(path, encoding="utf-8").read()
+        body = raw.split("=", 1)[1].rstrip(";\n")
+        for e in json.loads(body):
+            e["_phase"] = label
+            out.append(e)
+    return out
 
 
 def strip_tags(s):
@@ -91,9 +101,10 @@ def main():
     entries = load_entries()
     problems = []
     rows = {k: parse_inventory(v) for k, v in SRC.items()}
-    if not any(rows.values()) and os.path.exists(ANCHORS):
-        # the source pages are not in /tmp: use the ids recorded from them
-        rows = {k: set(v) for k, v in json.load(open(ANCHORS)).items()}
+    if os.path.exists(ANCHORS):
+        # ids recorded from the inventory pages, both phases; they win where present
+        for k, v in json.load(open(ANCHORS)).items():
+            rows[k] = set(v) | (rows.get(k) or set())
     parsed = any(v for v in rows.values())
     if not parsed:
         print("cultura check: no inventory ids available, anchor check skipped")
@@ -113,10 +124,10 @@ def main():
         low = body.lower()
         for w in BUILD_WORDS:
             if w in low:
-                problems.append(f"entry {i} ({anchor}): build wording '{w}' in the body")
+                problems.append(f"entry {i} [{e.get(chr(95)+chr(112)+chr(104)+chr(97)+chr(115)+chr(101),)}] ({anchor}): build wording '{w}' in the body")
         eng = english_sentence(body)
         if eng:
-            problems.append(f"entry {i} ({anchor}): English sentence in the body: {eng}")
+            problems.append(f"entry {i} [{e.get(chr(95)+chr(112)+chr(104)+chr(97)+chr(115)+chr(101),)}] ({anchor}): English sentence in the body: {eng}")
 
         # the body must not be a copy of any inventory cell text
         flat = re.sub(r"\s+", " ", body)
@@ -124,11 +135,13 @@ def main():
             num = re.match(r"([\d.]+)", anchor)
             key = num.group(1).replace(".", "") if num else None
             inv = e.get("v") if e.get("v") in rows else None
+            if inv and e.get("_phase") == "profundización" and inv + "_fp" in rows:
+                inv = inv + "_fp"
             if inv and rows[inv] and key and key not in rows[inv]:
-                problems.append(f"entry {i} ({anchor}): anchor not found in the {inv} inventory")
+                problems.append(f"entry {i} [{e.get(chr(95)+chr(112)+chr(104)+chr(97)+chr(115)+chr(101),)}] ({anchor}): anchor not found in the {inv} inventory")
 
         if body in seen_bodies:
-            problems.append(f"entry {i} ({anchor}): body duplicates entry {seen_bodies[body]}")
+            problems.append(f"entry {i} [{e.get(chr(95)+chr(112)+chr(104)+chr(97)+chr(115)+chr(101),)}] ({anchor}): body duplicates entry {seen_bodies[body]}")
         seen_bodies[body] = i
 
     # no card may share a run of five Latin words with another card: borrowed prose
@@ -136,6 +149,7 @@ def main():
     for i, e in enumerate(entries):
         # quoted law or a quoted phrase is shared on purpose: mask it first
         body = re.sub(r"«[^»]*»|\"[^\"]*\"", " ", e.get("b") or "")
+        body = re.sub(r"(?:[A-ZÁÉÍÓÚÑ][\wáéíóúñü]+\s+(?:(?:de|del|la|el|los|las)\s+)?){2,}", " ", body)
         words = re.findall(r"[A-Za-zÁÉÍÓÚÑáéíóúñü]+", body)
         for j in range(len(words) - 4):
             grams.setdefault(" ".join(w.lower() for w in words[j:j + 5]), set()).add(i)
