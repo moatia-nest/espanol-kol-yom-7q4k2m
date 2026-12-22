@@ -1,0 +1,1319 @@
+{
+ "rc_fa": [
+  {
+   "cell": "11",
+   "kind": "h4",
+   "title": "1.1.1. Climas"
+  },
+  {
+   "cell": "11",
+   "kind": "h4",
+   "title": "1.1.2. Particularidades geográficas"
+  },
+  {
+   "cell": "12",
+   "kind": "section",
+   "title": "Pueblos de los países hispanos Minorías étnicas gitanos, cunas, quichés, lacandones, chibchas, misquitos, mapuches, guar"
+  },
+  {
+   "cell": "13",
+   "kind": "h4",
+   "title": "1.3.1. Poderes del Estado e instituciones"
+  },
+  {
+   "cell": "14",
+   "kind": "h4",
+   "title": "1.4.1. Demarcación territorial y administrativa"
+  },
+  {
+   "cell": "14",
+   "kind": "h4",
+   "title": "1.4.2. Capitales, ciudades y pueblos"
+  },
+  {
+   "cell": "15",
+   "kind": "section",
+   "title": "Sistemas de pesos y medidas en los países hispanos metro, kilo, vara, cuadra, libra, quintal, arroba. Monedas de los paí"
+  },
+  {
+   "cell": "16",
+   "kind": "section",
+   "title": "Sistemas sanitarios Seguridad Social (España), Sanidad Pública (Argentina, Venezuela). [ v. Saberes y comportamientos so"
+  },
+  {
+   "cell": "17",
+   "kind": "section",
+   "title": "Instituciones educativas institutos de enseñanza secundaria, centros de formación para adultos, universidades. [ v. Sabe"
+  },
+  {
+   "cell": "18",
+   "kind": "h4",
+   "title": "1.8.1. Prensa escrita"
+  },
+  {
+   "cell": "18",
+   "kind": "h4",
+   "title": "1.8.2. Televisión y radio"
+  },
+  {
+   "cell": "19",
+   "kind": "h4",
+   "title": "1.9.1. Transportes de largo recorrido: aviones, trenes y barcos"
+  },
+  {
+   "cell": "19",
+   "kind": "h4",
+   "title": "1.9.2. Transporte urbano e interurbano"
+  },
+  {
+   "cell": "19",
+   "kind": "h4",
+   "title": "1.9.3. Transporte por carretera"
+  },
+  {
+   "cell": "110",
+   "kind": "section",
+   "title": "Religiones mayoritarias [ v. Saberes y comportamientos socioculturales 3.3. ]"
+  },
+  {
+   "cell": "111",
+   "kind": "section",
+   "title": "Lenguas oficiales y cooficiales Organismos públicos e instituciones para el cuidado y fomento de la lengua Real Academia"
+  },
+  {
+   "cell": "21",
+   "kind": "section",
+   "title": "Hitos fundamentales de la Historia de los países hispanos Principales referentes de las etapas históricas de los países "
+  },
+  {
+   "cell": "22",
+   "kind": "section",
+   "title": "Grandes acontecimientos sociales y de la vida social en los países hispanos apertura del Canal de Panamá, descubrimiento"
+  },
+  {
+   "cell": "31",
+   "kind": "section",
+   "title": "Grandes autores y obras literarias de proyección internacional Importancia de Cervantes y el Quijote en la historia de l"
+  },
+  {
+   "cell": "32",
+   "kind": "h4",
+   "title": "3.2.1. Música clásica"
+  },
+  {
+   "cell": "32",
+   "kind": "h4",
+   "title": "3.2.2. Música popular y tradicional"
+  },
+  {
+   "cell": "33",
+   "kind": "h4",
+   "title": "3.3.1. Cine"
+  },
+  {
+   "cell": "33",
+   "kind": "h4",
+   "title": "3.3.2. Teatro"
+  },
+  {
+   "cell": "33",
+   "kind": "h4",
+   "title": "3.3.3. Danza"
+  },
+  {
+   "cell": "34",
+   "kind": "section",
+   "title": "Obras arquitectónicas y arquitectos de los países hispanos con proyección internacional"
+  },
+  {
+   "cell": "35",
+   "kind": "h4",
+   "title": "3.5.1. Pintura"
+  },
+  {
+   "cell": "35",
+   "kind": "h4",
+   "title": "3.5.2. Escultura"
+  },
+  {
+   "cell": "35",
+   "kind": "h4",
+   "title": "3.5.3. Fotografía"
+  }
+ ],
+ "rc_fp": [
+  {
+   "cell": "11",
+   "kind": "h4",
+   "title": "1.1.1. Climas"
+  },
+  {
+   "cell": "11",
+   "kind": "h4",
+   "title": "1.1.2. Particularidades geográficas"
+  },
+  {
+   "cell": "11",
+   "kind": "h4",
+   "title": "1.1.3. Fauna y flora"
+  },
+  {
+   "cell": "12",
+   "kind": "section",
+   "title": "Atuendos típicos de etnias indígenas"
+  },
+  {
+   "cell": "13",
+   "kind": "h4",
+   "title": "1.3.1. Poderes del Estado e instituciones"
+  },
+  {
+   "cell": "13",
+   "kind": "h4",
+   "title": "1.3.2. Derechos, libertades y garantías"
+  },
+  {
+   "cell": "14",
+   "kind": "h4",
+   "title": "1.4.1. Demarcación territorial y administrativa"
+  },
+  {
+   "cell": "14",
+   "kind": "h4",
+   "title": "1.4.2. Capitales, ciudades y pueblos"
+  },
+  {
+   "cell": "15",
+   "kind": "section",
+   "title": "Principales recursos económicos de los países hispanos exportación de café (Colombia, Ecuador, Perú.), exportación de ca"
+  },
+  {
+   "cell": "16",
+   "kind": "section",
+   "title": "Médicos de los países hispanos con proyección internacional Premios Nobel de Fisiología y Medicina en los países hispano"
+  },
+  {
+   "cell": "17",
+   "kind": "section",
+   "title": "Pruebas de acceso a la Universidad en España e Hispanoamérica prueba de selectividad (España), examen del ICFES (Colombi"
+  },
+  {
+   "cell": "18",
+   "kind": "h4",
+   "title": "1.8.1. Prensa escrita"
+  },
+  {
+   "cell": "18",
+   "kind": "h4",
+   "title": "1.8.2. Televisión y radio"
+  },
+  {
+   "cell": "19",
+   "kind": "h4",
+   "title": "1.9.1. Transportes de largo recorrido: aviones, trenes y barcos"
+  },
+  {
+   "cell": "19",
+   "kind": "h4",
+   "title": "1.9.2. Transporte urbano e interurbano"
+  },
+  {
+   "cell": "19",
+   "kind": "h4",
+   "title": "1.9.3. Transporte por carretera"
+  },
+  {
+   "cell": "110",
+   "kind": "section",
+   "title": "Valor que se da a la fe: implicaciones sociales en los países hispanos Creencias asociadas al dogma y al credo de las pr"
+  },
+  {
+   "cell": "111",
+   "kind": "section",
+   "title": "Ámbitos de uso de las lenguas oficiales y cooficiales Congresos de la Lengua Española Lenguas mayoritarias y minoritaria"
+  },
+  {
+   "cell": "21",
+   "kind": "section",
+   "title": "Hitos de la Historia de los países hispanos en los siglos xx y xxi La dictadura de Primo de Rivera, la Segunda República"
+  },
+  {
+   "cell": "22",
+   "kind": "section",
+   "title": "Grandes personalidades de la cultura, la ciencia y el deporte de los países hispanos Acontecimientos deportivos Olimpiad"
+  },
+  {
+   "cell": "31",
+   "kind": "section",
+   "title": "Grandes autores españoles e hispanoamericanos El reflejo de los grandes hitos históricos en la literatura la llegada de "
+  },
+  {
+   "cell": "32",
+   "kind": "h4",
+   "title": "3.2.1. Música clásica"
+  },
+  {
+   "cell": "32",
+   "kind": "h4",
+   "title": "3.2.2. Música popular y tradicional"
+  },
+  {
+   "cell": "33",
+   "kind": "h4",
+   "title": "3.3.1. Cine"
+  },
+  {
+   "cell": "33",
+   "kind": "h4",
+   "title": "3.3.2. Teatro"
+  },
+  {
+   "cell": "33",
+   "kind": "h4",
+   "title": "3.3.3. Danza"
+  },
+  {
+   "cell": "34",
+   "kind": "section",
+   "title": "Arquitectura civil española e hispanoamericana Arquitectura religiosa española e hispanoamericana Importancia y lugar qu"
+  },
+  {
+   "cell": "35",
+   "kind": "h4",
+   "title": "3.5.1. Pintura"
+  },
+  {
+   "cell": "35",
+   "kind": "h4",
+   "title": "3.5.2. Escultura"
+  },
+  {
+   "cell": "35",
+   "kind": "h4",
+   "title": "3.5.3. Fotografía"
+  },
+  {
+   "cell": "35",
+   "kind": "h4",
+   "title": "3.5.4. Cerámica y orfebrería"
+  }
+ ],
+ "rc_fc": [
+  {
+   "cell": "11",
+   "kind": "h4",
+   "title": "1.1.1. Climas"
+  },
+  {
+   "cell": "11",
+   "kind": "h4",
+   "title": "1.1.2. Particularidades geográficas"
+  },
+  {
+   "cell": "11",
+   "kind": "h4",
+   "title": "1.1.3. Fauna y flora"
+  },
+  {
+   "cell": "12",
+   "kind": "section",
+   "title": "Civilizaciones precolombinas olmecas, mayas, toltecas, incas, aztecas... Corrientes migratorias en los siglos xx y xxi e"
+  },
+  {
+   "cell": "13",
+   "kind": "h4",
+   "title": "1.3.1. Poderes del Estado e instituciones"
+  },
+  {
+   "cell": "13",
+   "kind": "h4",
+   "title": "1.3.2. Derechos, libertades y garantías"
+  },
+  {
+   "cell": "13",
+   "kind": "h4",
+   "title": "1.3.3. Partidos políticos y elecciones"
+  },
+  {
+   "cell": "14",
+   "kind": "h4",
+   "title": "1.4.1. Demarcación territorial y administrativa"
+  },
+  {
+   "cell": "14",
+   "kind": "h4",
+   "title": "1.4.2. Capitales, ciudades y pueblos"
+  },
+  {
+   "cell": "15",
+   "kind": "section",
+   "title": "Leyes mercantiles y acuerdos de comercio libre Mercosur, TLC (Tratado de Libre Comercio con América del Norte), B3 (Trat"
+  },
+  {
+   "cell": "16",
+   "kind": "section",
+   "title": "Sanidad pública y privada en España e Hispanoamérica [ v. Saberes y comportamientos socioculturales 1.12.2. ] Principale"
+  },
+  {
+   "cell": "17",
+   "kind": "section",
+   "title": "Educación a distancia Universidad Nacional de Educación a Distancia ( UNED , España), Universidad de Educación a Distanc"
+  },
+  {
+   "cell": "18",
+   "kind": "h4",
+   "title": "1.8.1. Prensa escrita"
+  },
+  {
+   "cell": "18",
+   "kind": "h4",
+   "title": "1.8.2. Televisión y radio"
+  },
+  {
+   "cell": "19",
+   "kind": "h4",
+   "title": "1.9.1. Transportes de largo recorrido: aviones, trenes y barcos"
+  },
+  {
+   "cell": "19",
+   "kind": "h4",
+   "title": "1.9.2. Transporte urbano e interurbano"
+  },
+  {
+   "cell": "19",
+   "kind": "h4",
+   "title": "1.9.3. Transporte por carretera"
+  },
+  {
+   "cell": "110",
+   "kind": "section",
+   "title": "Manifestaciones religiosas y seudorreligiosas sincretismo, telepredicadores, santería. Religiones y deidades precolombin"
+  },
+  {
+   "cell": "111",
+   "kind": "section",
+   "title": "Actuaciones de gobiernos e instituciones oficiales en materia de política lingüística Política educativa en comunidades "
+  },
+  {
+   "cell": "21",
+   "kind": "section",
+   "title": "Hitos de la Historia de los países hispanos hasta el siglo xx Fundación de los primeros asentamientos humanos en la pení"
+  },
+  {
+   "cell": "22",
+   "kind": "section",
+   "title": "El exilio de la intelectualidad Festivales de teatro [ v. Referentes culturales 3.3.2. ] Festivales de música Festival I"
+  },
+  {
+   "cell": "31",
+   "kind": "section",
+   "title": "Cronología de la historia de la literatura española (orígenes, grandes movimientos y tendencias): del Poema del Mío Cid "
+  },
+  {
+   "cell": "32",
+   "kind": "h4",
+   "title": "3.2.1. Música clásica"
+  },
+  {
+   "cell": "32",
+   "kind": "h4",
+   "title": "3.2.2. Música popular y tradicional"
+  },
+  {
+   "cell": "33",
+   "kind": "h4",
+   "title": "3.3.1. Cine"
+  },
+  {
+   "cell": "33",
+   "kind": "h4",
+   "title": "3.3.2. Teatro"
+  },
+  {
+   "cell": "33",
+   "kind": "h4",
+   "title": "3.3.3. Danza"
+  },
+  {
+   "cell": "34",
+   "kind": "section",
+   "title": "Arquitectura andalusí en España Valor que se da a la arquitectura andalusí en la Historia de España Arquitectura precolo"
+  },
+  {
+   "cell": "35",
+   "kind": "h4",
+   "title": "3.5.1. Pintura"
+  },
+  {
+   "cell": "35",
+   "kind": "h4",
+   "title": "3.5.2. Escultura"
+  },
+  {
+   "cell": "35",
+   "kind": "h4",
+   "title": "3.5.3. Fotografía"
+  },
+  {
+   "cell": "35",
+   "kind": "h4",
+   "title": "3.5.4. Cerámica y orfebrería"
+  }
+ ],
+ "sc_fa": [
+  {
+   "cell": "11",
+   "kind": "h4",
+   "title": "1.1.1. Nombres y apellidos"
+  },
+  {
+   "cell": "11",
+   "kind": "h4",
+   "title": "1.1.2. Documentos de identificación"
+  },
+  {
+   "cell": "12",
+   "kind": "section",
+   "title": "Concepto y tipos de unidad familiar familias de dos / tres generaciones, familias monoparentales, parejas de hecho, matr"
+  },
+  {
+   "cell": "13",
+   "kind": "section",
+   "title": "Festividades de ámbito nacional Día de la Constitución, Fiesta Nacional de España, Día de la Inmaculada Concepción. Peri"
+  },
+  {
+   "cell": "14",
+   "kind": "h4",
+   "title": "1.4.1. Cocina y alimentos"
+  },
+  {
+   "cell": "14",
+   "kind": "h4",
+   "title": "1.4.2. Convenciones sociales y comportamientos en la mesa"
+  },
+  {
+   "cell": "14",
+   "kind": "h4",
+   "title": "1.4.3. Establecimientos"
+  },
+  {
+   "cell": "15",
+   "kind": "h4",
+   "title": "1.5.1. Centros de enseñanza"
+  },
+  {
+   "cell": "15",
+   "kind": "h4",
+   "title": "1.5.2. Bibliotecas, museos y centros culturales"
+  },
+  {
+   "cell": "16",
+   "kind": "section",
+   "title": "Horarios de trabajo, descansos y vacaciones Zonas de las poblaciones en las que se agrupan las oficinas primeras plantas"
+  },
+  {
+   "cell": "17",
+   "kind": "h4",
+   "title": "1.7.1. Hábitos y aficiones"
+  },
+  {
+   "cell": "17",
+   "kind": "h4",
+   "title": "1.7.2. Espectáculos"
+  },
+  {
+   "cell": "17",
+   "kind": "h4",
+   "title": "1.7.3. Actividades al aire libre"
+  },
+  {
+   "cell": "17",
+   "kind": "h4",
+   "title": "1.7.4. Deportes"
+  },
+  {
+   "cell": "18",
+   "kind": "h4",
+   "title": "1.8.1. Prensa escrita"
+  },
+  {
+   "cell": "18",
+   "kind": "h4",
+   "title": "1.8.2. Televisión y radio"
+  },
+  {
+   "cell": "18",
+   "kind": "h4",
+   "title": "1.8.3. Internet"
+  },
+  {
+   "cell": "19",
+   "kind": "h4",
+   "title": "1.9.1. Características y tipos"
+  },
+  {
+   "cell": "19",
+   "kind": "h4",
+   "title": "1.9.2. Acceso a la vivienda y mercado inmobiliario"
+  },
+  {
+   "cell": "110",
+   "kind": "h4",
+   "title": "1.10.1. Instalaciones deportivas"
+  },
+  {
+   "cell": "110",
+   "kind": "h4",
+   "title": "1.10.2. Parques y zonas verdes"
+  },
+  {
+   "cell": "110",
+   "kind": "h4",
+   "title": "1.10.3. Mobiliario urbano"
+  },
+  {
+   "cell": "110",
+   "kind": "h4",
+   "title": "1.10.4. Mantenimiento y limpieza de espacios públicos"
+  },
+  {
+   "cell": "111",
+   "kind": "h4",
+   "title": "1.11.1. Tiendas y establecimientos"
+  },
+  {
+   "cell": "111",
+   "kind": "h4",
+   "title": "1.11.2. Precios y modalidades de pago"
+  },
+  {
+   "cell": "111",
+   "kind": "h4",
+   "title": "1.11.3. Hábitos de consumo"
+  },
+  {
+   "cell": "112",
+   "kind": "h4",
+   "title": "1.12.1. Salud pública"
+  },
+  {
+   "cell": "112",
+   "kind": "h4",
+   "title": "1.12.2. Centros de asistencia sanitaria"
+  },
+  {
+   "cell": "113",
+   "kind": "h4",
+   "title": "1.13.1. Viajes"
+  },
+  {
+   "cell": "113",
+   "kind": "h4",
+   "title": "1.13.2. Hoteles y alojamientos"
+  },
+  {
+   "cell": "113",
+   "kind": "h4",
+   "title": "1.13.3. Aeropuertos, puertos, ferrocariles y carreteras"
+  },
+  {
+   "cell": "113",
+   "kind": "h4",
+   "title": "1.13.4. Transporte urbano"
+  },
+  {
+   "cell": "114",
+   "kind": "h4",
+   "title": "1.14.1. [...]"
+  },
+  {
+   "cell": "114",
+   "kind": "h4",
+   "title": "1.14.2. Parques naturales y rutas"
+  },
+  {
+   "cell": "115",
+   "kind": "h4",
+   "title": "1.15.1. Atención a personas mayores"
+  },
+  {
+   "cell": "115",
+   "kind": "h4",
+   "title": "1.15.2. Atención a inmigrantes"
+  },
+  {
+   "cell": "115",
+   "kind": "h4",
+   "title": "1.15.3. Atención a personas sin recursos económicos"
+  },
+  {
+   "cell": "116",
+   "kind": "section",
+   "title": "Cuerpos de seguridad Guardia Civil, policía autonómica, policía municipal..."
+  },
+  {
+   "cell": "21",
+   "kind": "h4",
+   "title": "2.1.1. Relaciones sentimentales, familiares y de amistad"
+  },
+  {
+   "cell": "21",
+   "kind": "h4",
+   "title": "2.1.2. Relaciones entre clases sociales, generaciones y sexos"
+  },
+  {
+   "cell": "21",
+   "kind": "h4",
+   "title": "2.1.3. Relaciones entre vecinos"
+  },
+  {
+   "cell": "21",
+   "kind": "h4",
+   "title": "2.1.4. Relaciones con la autoridad y la Administración"
+  },
+  {
+   "cell": "21",
+   "kind": "h4",
+   "title": "2.1.5. Relaciones con los desconocidos"
+  },
+  {
+   "cell": "22",
+   "kind": "h4",
+   "title": "2.2.1. Relaciones con compañeros de trabajo"
+  },
+  {
+   "cell": "23",
+   "kind": "section",
+   "title": "Conceptos de alumno y de profesor asumidos por la sociedad Convenciones sociales y normas de cortesía en las relaciones "
+  },
+  {
+   "cell": "31",
+   "kind": "h4",
+   "title": "3.1.1. Configuración de la identidad colectiva"
+  },
+  {
+   "cell": "31",
+   "kind": "h4",
+   "title": "3.1.2. Participación ciudadana y pluralismo"
+  },
+  {
+   "cell": "31",
+   "kind": "h4",
+   "title": "3.1.3. Minorías étnicas"
+  },
+  {
+   "cell": "32",
+   "kind": "section",
+   "title": "Épocas y días del año en los que suelen aflorar las manifestaciones populares y tradicionales Semana Santa, Carnaval, Na"
+  },
+  {
+   "cell": "33",
+   "kind": "section",
+   "title": "Principales religiones y creencias religiosas Centros de reunión de fieles y de peregrinación iglesias, mezquitas, sinag"
+  },
+  {
+   "cell": "34",
+   "kind": "section",
+   "title": "Tipos de productos culturales extranjeros a los que se tiene acceso, según el tamaño de la ciudad y la zona geográfica l"
+  },
+  {
+   "cell": "35",
+   "kind": "h4",
+   "title": "3.5.1. Fiestas populares"
+  },
+  {
+   "cell": "35",
+   "kind": "h4",
+   "title": "3.5.2. Celebraciones y actos conmemorativos"
+  },
+  {
+   "cell": "35",
+   "kind": "h4",
+   "title": "3.5.3. Ceremonias y ritos funerarios"
+  }
+ ],
+ "sc_fp": [
+  {
+   "cell": "11",
+   "kind": "h4",
+   "title": "1.1.1. Nombres y apellidos"
+  },
+  {
+   "cell": "11",
+   "kind": "h4",
+   "title": "1.1.2. Documentos de identificación"
+  },
+  {
+   "cell": "12",
+   "kind": "section",
+   "title": "Tipos de unidad familiar predominantes [ v. Nociones específicas 4.1.: A1-A2 ; B1-B2 ; C1-C2 ] Evolución del concepto tr"
+  },
+  {
+   "cell": "13",
+   "kind": "section",
+   "title": "Festividades religiosas y civiles Fiestas asociadas a las estaciones primavera: las Fallas., verano: la Noche de San Jua"
+  },
+  {
+   "cell": "14",
+   "kind": "h4",
+   "title": "1.4.1. Cocina y alimentos"
+  },
+  {
+   "cell": "14",
+   "kind": "h4",
+   "title": "1.4.2. Convenciones sociales y comportamientos en la mesa"
+  },
+  {
+   "cell": "14",
+   "kind": "h4",
+   "title": "1.4.3. Establecimientos"
+  },
+  {
+   "cell": "15",
+   "kind": "h4",
+   "title": "1.5.1. Centros de enseñanza"
+  },
+  {
+   "cell": "15",
+   "kind": "h4",
+   "title": "1.5.2. Bibliotecas, museos y centros culturales"
+  },
+  {
+   "cell": "16",
+   "kind": "section",
+   "title": "Zonas de las poblaciones en las que se concentran los complejos industriales [ v. Referentes culturales 1.5. ] Modalidad"
+  },
+  {
+   "cell": "17",
+   "kind": "h4",
+   "title": "1.7.1. Hábitos y aficiones"
+  },
+  {
+   "cell": "17",
+   "kind": "h4",
+   "title": "1.7.2. Espectáculos"
+  },
+  {
+   "cell": "17",
+   "kind": "h4",
+   "title": "1.7.3. Actividades al aire libre"
+  },
+  {
+   "cell": "17",
+   "kind": "h4",
+   "title": "1.7.4. Deportes"
+  },
+  {
+   "cell": "18",
+   "kind": "h4",
+   "title": "1.8.1. Prensa escrita"
+  },
+  {
+   "cell": "18",
+   "kind": "h4",
+   "title": "1.8.2. Televisión y radio"
+  },
+  {
+   "cell": "18",
+   "kind": "h4",
+   "title": "1.8.3. Internet"
+  },
+  {
+   "cell": "19",
+   "kind": "h4",
+   "title": "1.9.1. Características y tipos"
+  },
+  {
+   "cell": "19",
+   "kind": "h4",
+   "title": "1.9.2. Acceso a la vivienda y mercado inmobiliario"
+  },
+  {
+   "cell": "110",
+   "kind": "h4",
+   "title": "1.10.1. Instalaciones deportivas"
+  },
+  {
+   "cell": "110",
+   "kind": "h4",
+   "title": "1.10.2. Parques y zonas verdes"
+  },
+  {
+   "cell": "110",
+   "kind": "h4",
+   "title": "1.10.3. Mobiliario urbano"
+  },
+  {
+   "cell": "110",
+   "kind": "h4",
+   "title": "1.10.4. Mantenimiento y limpieza de espacios públicos"
+  },
+  {
+   "cell": "110",
+   "kind": "h4",
+   "title": "1.10.5. Protección civil"
+  },
+  {
+   "cell": "111",
+   "kind": "h4",
+   "title": "1.11.1. Tiendas y establecimientos"
+  },
+  {
+   "cell": "111",
+   "kind": "h4",
+   "title": "1.11.2. Precios y modalidades de pago"
+  },
+  {
+   "cell": "111",
+   "kind": "h4",
+   "title": "1.11.3. Hábitos de consumo"
+  },
+  {
+   "cell": "112",
+   "kind": "h4",
+   "title": "1.12.1. Salud pública"
+  },
+  {
+   "cell": "112",
+   "kind": "h4",
+   "title": "1.12.2. Centros de asistencia sanitaria"
+  },
+  {
+   "cell": "113",
+   "kind": "h4",
+   "title": "1.13.1. Viajes"
+  },
+  {
+   "cell": "113",
+   "kind": "h4",
+   "title": "1.13.2. Hoteles y alojamientos"
+  },
+  {
+   "cell": "113",
+   "kind": "h4",
+   "title": "1.13.3. Aeropuertos, puertos, ferrocariles y carreteras"
+  },
+  {
+   "cell": "113",
+   "kind": "h4",
+   "title": "1.13.4. Transporte urbano"
+  },
+  {
+   "cell": "114",
+   "kind": "h4",
+   "title": "1.14.1. Relación con la naturaleza y protección del medio ambiente"
+  },
+  {
+   "cell": "114",
+   "kind": "h4",
+   "title": "1.14.2. Parques naturales y rutas"
+  },
+  {
+   "cell": "114",
+   "kind": "h4",
+   "title": "1.14.3. Desastres naturales"
+  },
+  {
+   "cell": "115",
+   "kind": "h4",
+   "title": "1.15.1. Atención a personas mayores"
+  },
+  {
+   "cell": "115",
+   "kind": "h4",
+   "title": "1.15.2. Atención a inmigrantes"
+  },
+  {
+   "cell": "115",
+   "kind": "h4",
+   "title": "1.15.3. Atención a personas sin recursos económicos"
+  },
+  {
+   "cell": "115",
+   "kind": "h4",
+   "title": "1.15.4. Atención a personas maltratadas"
+  },
+  {
+   "cell": "115",
+   "kind": "h4",
+   "title": "1.15.5. ONG"
+  },
+  {
+   "cell": "116",
+   "kind": "section",
+   "title": "Manifestaciones del crimen organizado blanqueo de dinero, tráfico de drogas, inmigración ilegal..."
+  },
+  {
+   "cell": "21",
+   "kind": "h4",
+   "title": "2.1.1. Relaciones sentimentales, familiares y de amistad"
+  },
+  {
+   "cell": "21",
+   "kind": "h4",
+   "title": "2.1.2. Relaciones entre clases sociales, generaciones y sexos"
+  },
+  {
+   "cell": "21",
+   "kind": "h4",
+   "title": "2.1.3. Relaciones entre vecinos"
+  },
+  {
+   "cell": "21",
+   "kind": "h4",
+   "title": "2.1.4. Relaciones con la autoridad y la Administración"
+  },
+  {
+   "cell": "21",
+   "kind": "h4",
+   "title": "2.1.5. Relaciones con los desconocidos"
+  },
+  {
+   "cell": "22",
+   "kind": "h4",
+   "title": "2.2.1. Relaciones con compañeros de trabajo"
+  },
+  {
+   "cell": "22",
+   "kind": "h4",
+   "title": "2.2.2. Relaciones con clientes"
+  },
+  {
+   "cell": "23",
+   "kind": "section",
+   "title": "Formas de identificarse y llamarse entre los alumnos por el nombre de pila, por el apellido, por el mote... Actividades "
+  },
+  {
+   "cell": "31",
+   "kind": "h4",
+   "title": "3.1.1. Configuración de la identidad colectiva"
+  },
+  {
+   "cell": "31",
+   "kind": "h4",
+   "title": "3.1.2. Participación ciudadana y pluralismo"
+  },
+  {
+   "cell": "31",
+   "kind": "h4",
+   "title": "3.1.3. Minorías étnicas"
+  },
+  {
+   "cell": "32",
+   "kind": "section",
+   "title": "Tradiciones en el ámbito de la gastronomía platos típicos, repostería, vinos... Convenciones sociales relacionadas con l"
+  },
+  {
+   "cell": "33",
+   "kind": "section",
+   "title": "Relación entre los ritos religiosos y las tradiciones populares romerías, procesiones de Semana Santa, festividades de l"
+  },
+  {
+   "cell": "34",
+   "kind": "section",
+   "title": "Tipos de establecimientos extranjeros asentados en España bancos, grandes superficies comerciales, industria, transporte"
+  },
+  {
+   "cell": "35",
+   "kind": "h4",
+   "title": "3.5.1. Fiestas populares"
+  },
+  {
+   "cell": "35",
+   "kind": "h4",
+   "title": "3.5.2. Celebraciones y actos conmemorativos"
+  },
+  {
+   "cell": "35",
+   "kind": "h4",
+   "title": "3.5.3. Ceremonias y ritos funerarios"
+  }
+ ],
+ "sc_fc": [
+  {
+   "cell": "11",
+   "kind": "h4",
+   "title": "1.1.1. Nombres y apellidos"
+  },
+  {
+   "cell": "11",
+   "kind": "h4",
+   "title": "1.1.2. Documentos de identificación"
+  },
+  {
+   "cell": "12",
+   "kind": "section",
+   "title": "La consideración de la unidad familiar en las instituciones gubernamentales, sociales. ayudas estatales, exenciones y de"
+  },
+  {
+   "cell": "13",
+   "kind": "section",
+   "title": "Festividades autonómicas Competencias de las Autonomías para establecer su calendario de fiestas"
+  },
+  {
+   "cell": "14",
+   "kind": "h4",
+   "title": "1.4.1. Cocina y alimentos"
+  },
+  {
+   "cell": "14",
+   "kind": "h4",
+   "title": "1.4.2. Convenciones sociales y comportamientos en la mesa"
+  },
+  {
+   "cell": "14",
+   "kind": "h4",
+   "title": "1.4.3. Establecimientos"
+  },
+  {
+   "cell": "15",
+   "kind": "h4",
+   "title": "1.5.1. Centros de enseñanza"
+  },
+  {
+   "cell": "15",
+   "kind": "h4",
+   "title": "1.5.2. Bibliotecas, museos y centros culturales"
+  },
+  {
+   "cell": "16",
+   "kind": "section",
+   "title": "Tipos de impuestos Impuesto sobre el Valor Añadido ( IVA ), Impuesto sobre la Renta de las Personas Físicas ( IRPF ), de"
+  },
+  {
+   "cell": "17",
+   "kind": "h4",
+   "title": "1.7.1. Hábitos y aficiones"
+  },
+  {
+   "cell": "17",
+   "kind": "h4",
+   "title": "1.7.2. Espectáculos"
+  },
+  {
+   "cell": "17",
+   "kind": "h4",
+   "title": "1.7.3. Actividades al aire libre"
+  },
+  {
+   "cell": "17",
+   "kind": "h4",
+   "title": "1.7.4. Deportes"
+  },
+  {
+   "cell": "18",
+   "kind": "h4",
+   "title": "1.8.1. Prensa escrita"
+  },
+  {
+   "cell": "18",
+   "kind": "h4",
+   "title": "1.8.2. Televisión y radio"
+  },
+  {
+   "cell": "18",
+   "kind": "h4",
+   "title": "1.8.3. Internet"
+  },
+  {
+   "cell": "19",
+   "kind": "h4",
+   "title": "1.9.1. Características y tipos"
+  },
+  {
+   "cell": "19",
+   "kind": "h4",
+   "title": "1.9.2. Acceso a la vivienda y mercado inmobiliario"
+  },
+  {
+   "cell": "110",
+   "kind": "h4",
+   "title": "1.10.1. Instalaciones deportivas"
+  },
+  {
+   "cell": "110",
+   "kind": "h4",
+   "title": "1.10.2. Parques y zonas verdes"
+  },
+  {
+   "cell": "110",
+   "kind": "h4",
+   "title": "1.10.3. Mobiliario urbano"
+  },
+  {
+   "cell": "110",
+   "kind": "h4",
+   "title": "1.10.4. Mantenimiento y limpieza de espacios públicos"
+  },
+  {
+   "cell": "110",
+   "kind": "h4",
+   "title": "1.10.5. Protección civil"
+  },
+  {
+   "cell": "111",
+   "kind": "h4",
+   "title": "1.11.1. Tiendas y establecimientos"
+  },
+  {
+   "cell": "111",
+   "kind": "h4",
+   "title": "1.11.2. Precios y modalidades de pago"
+  },
+  {
+   "cell": "111",
+   "kind": "h4",
+   "title": "1.11.3. Hábitos de consumo"
+  },
+  {
+   "cell": "112",
+   "kind": "h4",
+   "title": "1.12.1. Salud pública"
+  },
+  {
+   "cell": "112",
+   "kind": "h4",
+   "title": "1.12.2. Centros de asistencia sanitaria"
+  },
+  {
+   "cell": "113",
+   "kind": "h4",
+   "title": "1.13.1. Viajes"
+  },
+  {
+   "cell": "113",
+   "kind": "h4",
+   "title": "1.13.2. Hoteles y alojamientos"
+  },
+  {
+   "cell": "113",
+   "kind": "h4",
+   "title": "1.13.3. Aeropuertos, puertos, ferrocariles y carreteras"
+  },
+  {
+   "cell": "113",
+   "kind": "h4",
+   "title": "1.13.4. Transporte urbano"
+  },
+  {
+   "cell": "114",
+   "kind": "h4",
+   "title": "1.14.1. Relación con la naturaleza y protección del medio ambiente"
+  },
+  {
+   "cell": "114",
+   "kind": "h4",
+   "title": "1.14.3. Desastres naturales"
+  },
+  {
+   "cell": "115",
+   "kind": "h4",
+   "title": "1.15.1. Atención a personas mayores"
+  },
+  {
+   "cell": "115",
+   "kind": "h4",
+   "title": "1.15.2. Atención a inmigrantes"
+  },
+  {
+   "cell": "115",
+   "kind": "h4",
+   "title": "1.15.3. Atención a personas sin recursos económicos"
+  },
+  {
+   "cell": "115",
+   "kind": "h4",
+   "title": "1.15.4. Atención a personas maltratadas"
+  },
+  {
+   "cell": "115",
+   "kind": "h4",
+   "title": "1.15.5. ONG"
+  },
+  {
+   "cell": "116",
+   "kind": "section",
+   "title": "Terrorismo. Política antiterrorista Xenofobia y racismo El problema de la violencia en el ambiente escolar El problema d"
+  },
+  {
+   "cell": "21",
+   "kind": "h4",
+   "title": "2.1.1. Relaciones sentimentales, familiares y de amistad"
+  },
+  {
+   "cell": "21",
+   "kind": "h4",
+   "title": "2.1.2. Relaciones entre clases sociales, generaciones y sexos"
+  },
+  {
+   "cell": "21",
+   "kind": "h4",
+   "title": "2.1.3. Relaciones entre vecinos"
+  },
+  {
+   "cell": "21",
+   "kind": "h4",
+   "title": "2.1.4. Relaciones con la autoridad y la Administración"
+  },
+  {
+   "cell": "22",
+   "kind": "h4",
+   "title": "2.2.1. Relaciones con compañeros de trabajo"
+  },
+  {
+   "cell": "22",
+   "kind": "h4",
+   "title": "2.2.2. Relaciones con clientes"
+  },
+  {
+   "cell": "23",
+   "kind": "section",
+   "title": "Integración de los alumnos extranjeros en los centros educativos [ v. Saberes y comportamientos socioculturales 1.5.1. ]"
+  },
+  {
+   "cell": "31",
+   "kind": "h4",
+   "title": "3.1.1. Configuración de la identidad colectiva"
+  },
+  {
+   "cell": "31",
+   "kind": "h4",
+   "title": "3.1.2. Participación ciudadana y pluralismo"
+  },
+  {
+   "cell": "31",
+   "kind": "h4",
+   "title": "3.1.3. Minorías étnicas"
+  },
+  {
+   "cell": "32",
+   "kind": "section",
+   "title": "Tradiciones en el ámbito de la artesanía orfebrería, cerámica, trabajos de marquetería, artesanía textil, repujado de cu"
+  },
+  {
+   "cell": "33",
+   "kind": "section",
+   "title": "Presencia religiosa en instituciones públicas hospitales, centros penitenciarios, tanatorios... Grado de tolerancia y re"
+  },
+  {
+   "cell": "34",
+   "kind": "section",
+   "title": "Factores que han influido en el auge de los productos extranjeros y étnicos en España aumento de la inmigración, inversi"
+  },
+  {
+   "cell": "35",
+   "kind": "h4",
+   "title": "3.5.1. Fiestas populares"
+  },
+  {
+   "cell": "35",
+   "kind": "h4",
+   "title": "3.5.2. Celebraciones y actos conmemorativos"
+  },
+  {
+   "cell": "35",
+   "kind": "h4",
+   "title": "3.5.3. Ceremonias y ritos funerarios"
+  }
+ ]
+}
