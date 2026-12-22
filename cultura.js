@@ -65,26 +65,30 @@
       host.appendChild(card);
     });
 
-    if (PROF.length) {
-      var ph = el('h3', 'cu-inv cu-inv-prof', 'المرجعيات الثقافية · profundización');
-      host.appendChild(ph);
+    function profBlock(inv, title, prefix) {
+      var set = PROF.filter(function (e) { return (e.v === 'sc' ? 'sc' : 'rc') === inv; });
+      if (!set.length) return;
+      host.appendChild(el('h3', 'cu-inv cu-inv-prof', title));
       host.appendChild(el('p', 'cu-phase-note',
-        'المرحلة التانية في الخطة، ' + PROF.length + ' مدخل. مش مستوى، ومالهاش علاقة بـ A1 أو A2.'));
+        'المرحلة التانية في الخطة، ' + set.length + ' مدخل. مش مستوى، ومالهاش علاقة بـ A1 أو A2.'));
 
       var lastP = '';
-      PROF.forEach(function (e) {
+      set.forEach(function (e) {
         var g = groupOf(e.a);
         if (g !== lastP) {
           lastP = g;
           host.appendChild(el('div', 'cu-group', SUB[g]));
         }
         var card = el('article', 'cu-card');
-        card.appendChild(el('div', 'cu-chip cu-chip-prof', 'RC · prof · ' + (e.a || '')));
+        card.appendChild(el('div', 'cu-chip cu-chip-prof', prefix + ' · prof · ' + (e.a || '')));
         card.appendChild(el('p', 'cu-body', e.b || ''));
         if (e.s) card.appendChild(el('p', 'cu-src', e.s));
         host.appendChild(card);
       });
     }
+
+    profBlock('rc', 'المرجعيات الثقافية · profundización', 'RC');
+    profBlock('sc', 'المعارف والسلوكيات · profundización', 'SC');
 
     host.appendChild(el('p', 'cu-foot',
       'المصدر: Instituto Cervantes, Plan curricular, inventarios de Referentes culturales y Saberes y comportamientos socioculturales.'));
