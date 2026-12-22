@@ -40,11 +40,12 @@ ENGLISH = {"the", "that", "were", "this", "of", "and", "with", "from", "not",
 
 
 PROF = os.path.join(ROOT, "cultura-prof-data.js")
+CONS = os.path.join(ROOT, "cultura-cons-data.js")
 
 
 def load_entries():
     out = []
-    for path, label in ((DATA, "aproximación"), (PROF, "profundización")):
+    for path, label in ((DATA, "aproximación"), (PROF, "profundización"), (CONS, "consolidación")):
         if not os.path.exists(path):
             continue
         raw = open(path, encoding="utf-8").read()
@@ -137,6 +138,8 @@ def main():
             inv = e.get("v") if e.get("v") in rows else None
             if inv and e.get("_phase") == "profundización" and inv + "_fp" in rows:
                 inv = inv + "_fp"
+            if inv and e.get("_phase") == "consolidación" and inv + "_fc" in rows:
+                inv = inv + "_fc"
             if inv and rows[inv] and key and key not in rows[inv]:
                 problems.append(f"entry {i} [{e.get(chr(95)+chr(112)+chr(104)+chr(97)+chr(115)+chr(101),)}] ({anchor}): anchor not found in the {inv} inventory")
 

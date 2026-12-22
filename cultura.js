@@ -4,6 +4,7 @@
 (function () {
   var DATA = window.CU || [];
   var PROF = window.CUP || [];
+  var CONS = window.CUC || [];
   var INV = {
     rc: 'المرجعيات الثقافية',
     sc: 'المعارف والسلوكيات'
@@ -31,7 +32,7 @@
     head.appendChild(el('h2', 'cu-h2', 'ثقافة'));
     head.appendChild(el('p', 'cu-sub',
       'الحياة والناس والعادات في إسبانيا، مرتّبة على مداخل خطة ثيربانتس. ' +
-      DATA.length + ' مدخل في مرحلة الاقتراب، و' + PROF.length + ' في مرحلة التعميق. كل مدخل مربوط برقمه في الخطة.'));
+      DATA.length + ' مدخل في مرحلة الاقتراب، و' + PROF.length + ' في مرحلة التعميق، و' + CONS.length + ' في مرحلة التثبيت. كل مدخل مربوط برقمه في الخطة.'));
     host.appendChild(head);
 
     var lastInv = '';
@@ -87,8 +88,34 @@
       });
     }
 
+
+    function consBlock(inv, title, prefix) {
+      var set = CONS.filter(function (e) { return (e.v === 'sc' ? 'sc' : 'rc') === inv; });
+      if (!set.length) return;
+      host.appendChild(el('h3', 'cu-inv cu-inv-cons', title));
+      host.appendChild(el('p', 'cu-phase-note',
+        'المرحلة التالتة في الخطة، ' + set.length + ' مدخل. مش مستوى، ومالهاش علاقة بـ A1 أو A2.'));
+
+      var lastC = '';
+      set.forEach(function (e) {
+        var g = groupOf(e.a);
+        if (g !== lastC) {
+          lastC = g;
+          host.appendChild(el('div', 'cu-group', SUB[g]));
+        }
+        var card = el('article', 'cu-card');
+        card.appendChild(el('div', 'cu-chip cu-chip-cons', prefix + ' · cons · ' + (e.a || '')));
+        card.appendChild(el('p', 'cu-body', e.b || ''));
+        if (e.s) card.appendChild(el('p', 'cu-src', e.s));
+        host.appendChild(card);
+      });
+    }
+
     profBlock('rc', 'المرجعيات الثقافية · profundización', 'RC');
     profBlock('sc', 'المعارف والسلوكيات · profundización', 'SC');
+
+    consBlock('rc', 'المرجعيات الثقافية · consolidación', 'RC');
+    consBlock('sc', 'المعارف والسلوكيات · consolidación', 'SC');
 
     host.appendChild(el('p', 'cu-foot',
       'المصدر: Instituto Cervantes, Plan curricular, inventarios de Referentes culturales y Saberes y comportamientos socioculturales.'));
