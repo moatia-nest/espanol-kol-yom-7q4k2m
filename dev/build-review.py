@@ -9,8 +9,10 @@ import json, os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 src = open(os.path.join(ROOT, "app.js"), encoding="utf-8", errors="replace").read()
 
-m = re.search(r'var eu=\{("(?:[a-z0-9_-]+)":"\./(?:audio|clips)/[^"]+",){5,}', src)
-audio = dict(re.findall(r'"([^"]+)":"(\./(?:audio|clips)/[^"]+)"', m.group(0)))
+# decode the map itself: a regex that needs a trailing comma silently drops the
+# last entry, and that is how c16 went missing the first time
+_off = src.index('var eu=') + len('var eu=')
+audio, _ = json.JSONDecoder().raw_decode(src[_off:])
 
 U = re.compile(r"\\u([0-9a-fA-F]{4})")
 X = re.compile(r"\\x([0-9a-fA-F]{2})")
