@@ -23,9 +23,14 @@
     try { localStorage.setItem(STORE, JSON.stringify(s)); } catch (e) {}
   }
   function today() { return new Date().toISOString().slice(0, 10); }
-  function bump() {
-    var s = store(); s.days = s.days || {};
+  function bump(id) {
+    var s = store(); s.days = s.days || {}; s.dayIds = s.dayIds || {};
     s.days[today()] = (s.days[today()] || 0) + 1;
+    if (id) {
+      var list = s.dayIds[today()] || [];
+      if (list.indexOf(id) < 0) list.push(id);
+      s.dayIds[today()] = list;
+    }
     saveStore(s); paintCount();
   }
   function savedIds() { var s = store(); return s.saved || (s.saved = []); }
@@ -153,7 +158,7 @@
           mine.disabled = false;
           cmp.disabled = false;
           rec.textContent = '🎙 سجّل تاني';
-          bump();
+          bump(state.group && state.group.items[state.idx] ? state.group.items[state.idx].id : null);
         };
         mr.start();
         rec.textContent = '⏹ خلص التسجيل';
