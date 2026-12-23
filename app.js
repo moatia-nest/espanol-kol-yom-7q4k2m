@@ -145,7 +145,7 @@ return E("div",{className:"hp",children:[
      E("button",{type:"button",className:"hp-card",onClick:function(){ol()},children:[
        E("span",{className:"hp-card-art",children:E(HpHead,{})}),
        E("span",{className:"hp-card-t",children:"استماع"}),
-       E("span",{className:"hp-card-pill",children:"١٠ أسئلة"})]}),E("button",{type:"button",className:"hp-card",onClick:function(){osay()},children:[E("span",{className:"hp-card-art",children:E(HpChat,{})}),E("span",{className:"hp-card-t",children:"اتكلم بنفسك"}),E("span",{className:"hp-card-pill",children:"١٢ محادثة"})]})]})]}),
+       E("span",{className:"hp-card-pill",children:"١٠ أسئلة"})]}),E("button",{type:"button",className:"hp-card",onClick:function(){osay()},children:[E("span",{className:"hp-card-art",children:E(HpFace,{})}),E("span",{className:"hp-card-t",children:"اتكلم بنفسك"}),E("span",{className:"hp-card-pill",children:"١٢ محادثة"})]})]})]}),
  ph?E("div",{className:"hp-phrase",children:[
    E("div",{className:"hp-phrase-art","aria-hidden":"true",children:E(HpStreet,{})}),
    E("div",{className:"hp-phrase-body",children:[
