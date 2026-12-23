@@ -193,16 +193,20 @@
       btn.textContent = 'مش لاقي كلمات من الكروت';
       return;
     }
+    var added = 0, already = 0;
     set(function (st) {
       var srs = Object.assign({}, st.srs || {});
       hits.forEach(function (w) {
-        if (!srs[w.id] || srs[w.id].due > Date.now()) srs[w.id] = { b: 0, due: Date.now() };
+        if (!srs[w.id]) { srs[w.id] = { b: 0, due: Date.now() }; added++; }
+        else if (srs[w.id].due > Date.now()) { srs[w.id] = { b: 0, due: Date.now() }; already++; }
+        else { already++; }
       });
       return Object.assign({}, st, { srs: srs });
     });
     var ids = savedIds();
     if (ids.indexOf(item.id) < 0) { ids.push(item.id); saveStore(Object.assign(store(), { saved: ids })); }
-    btn.textContent = 'اتحفظت: ' + hits.length + ' كلمة';
+    btn.textContent = added ? 'اتحفظت: ' + added + ' كلمة جديدة'
+      : (already ? 'الكلمات دي جاهزة للمراجعة' : 'اتحفظت');
     btn.classList.add('sh-on');
   }
 
