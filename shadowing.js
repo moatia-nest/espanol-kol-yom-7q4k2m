@@ -238,10 +238,12 @@
     });
     ar.addEventListener('click', function () { ar.classList.toggle('sh-hide'); });
 
-    var save = el('button', 'sh-save', '＋');
+    var wasSaved = savedIds().indexOf(item.id) >= 0;
+    var save = el('button', 'sh-save', wasSaved ? '✓' : '＋');
     save.type = 'button';
-    save.title = 'احفظ الجملة في الكروت';
-    save.setAttribute('aria-label', 'احفظ الجملة في الكروت');
+    if (wasSaved) { save.classList.add('sh-on'); }
+    save.title = wasSaved ? 'الجملة دي محفوظة في الكروت' : 'احفظ الجملة في الكروت';
+    save.setAttribute('aria-label', save.title);
     save.addEventListener('click', function (e) { e.stopPropagation(); saveToCards(item, save); });
 
     row.appendChild(es);
