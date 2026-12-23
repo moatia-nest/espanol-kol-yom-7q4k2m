@@ -439,6 +439,7 @@
       st.passed[w.id] = true;
       try { if (window.__spGrade) window.__spGrade(w, ok); } catch (x) {}
       if (!ok) play(audioOf(w));
+      save();
       paint();
     }
   }
@@ -591,6 +592,7 @@
     if (!item) return false;
     mount();
     st = restore(item);
+    st.phase = 'open';      // the card always comes first: it is where he decides to resume
     screen.classList.add('rv-open');
     paint();
     return true;
