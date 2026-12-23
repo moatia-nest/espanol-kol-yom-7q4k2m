@@ -265,7 +265,7 @@
     }
     var w = WORDS[id];
     var mode = modeFor(state.idx);
-    countEl.textContent = (state.idx + 1) + ' / ' + state.queue.length;
+    countEl.textContent = 'كارت ' + (state.idx + 1) + ' من ' + state.queue.length;
     bodyEl.appendChild(promptCard(w, mode));
     bodyEl.appendChild(answerBox(w, mode));
     if (mode === 'dictation' && state.played !== state.idx) {

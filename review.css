@@ -29,6 +29,7 @@
 .rv-card {
   border: 1px solid #eadfc9; border-radius: 16px; background: #fffdf7;
   padding: 18px 16px; margin-bottom: 14px;
+  min-height: 36vh; display: flex; flex-direction: column; justify-content: center;
 }
 .rv-big {
   font-size: 26px; margin: 0 0 10px; color: #4a0722; line-height: 1.5;
