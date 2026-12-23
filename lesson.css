@@ -1,0 +1,83 @@
+/* Lesson — the day's ten minutes as one flow. Cream chrome like review,
+   one card on screen at a time, a thin bar across the top. */
+.ls-screen .rv-body { padding: 14px 14px 40px; }
+.ls-bar { height: 3px; background: #efe4d2; }
+.ls-bar-fill { display: block; height: 100%; width: 0; background: #c9a86a; transition: width .2s; }
+
+.ls-hero { text-align: center; gap: 6px; }
+.ls-kicker {
+  align-self: center; font-size: 12px; color: #7a0d2e; background: #fbf1de;
+  border: 1px solid #e2d3b8; border-radius: 999px; padding: 4px 12px;
+}
+.ls-hero-title { display: flex; flex-direction: column; gap: 4px; margin: 8px 0 2px; }
+.ls-hero-ar { font-size: 30px; font-weight: 800; color: #4a0722; }
+.ls-hero-es { font-size: 17px; color: #8a6a2f; }
+.ls-meta { font-size: 13px; color: #7b6a58; margin: 2px 0 0; }
+.ls-resume {
+  font-size: 15px; color: #4a0722; background: #fbf1de; border: 1px solid #e2d3b8;
+  border-radius: 12px; padding: 10px; margin: 12px 0 0;
+}
+.ls-sub { font-size: 13.5px; color: #7b6a58; line-height: 1.8; margin: 12px 4px 0; }
+.ls-go {
+  margin: 16px auto 4px; min-width: 150px; background: #4a0722; color: #fdf6e8;
+  border-color: #4a0722; font-weight: 700; font-size: 15px; padding: 12px 22px;
+}
+.ls-go:active { background: #38051a; }
+
+.ls-card { gap: 8px; align-items: stretch; }
+.ls-hint { font-size: 13px; color: #7b6a58; margin: 0 0 4px; text-align: center; }
+.ls-ph {
+  width: 100%; max-height: 34vh; object-fit: cover; border-radius: 12px;
+  border: 1px solid #eadfc9; background: #fbf1de; display: block;
+}
+.ls-ph-plain {
+  display: flex; align-items: center; justify-content: center; min-height: 90px;
+  font-size: 20px; color: #8a6a2f; direction: ltr;
+}
+.ls-word-es { font-size: 30px; font-weight: 800; color: #4a0722; text-align: center; unicode-bidi: plaintext; }
+.ls-word-ar { font-size: 17px; color: #3b2a1e; text-align: center; }
+.ls-row { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; margin-top: 6px; }
+.ls-row .rv-btn { flex: 1 1 auto; }
+.ls-sent { margin: 6px 0 0; text-align: center; }
+.ls-sent-es { display: block; font-size: 15px; color: #3b2a1e; unicode-bidi: plaintext; }
+.ls-sent-ar { display: block; font-size: 13px; color: #7b6a58; margin-top: 3px; }
+
+.ls-big-play {
+  align-self: center; width: 84px; height: 84px; border-radius: 50%;
+  font-size: 30px; background: #fbf1de; border: 1px solid #e2d3b8; padding: 0;
+}
+.ls-opts { display: flex; flex-direction: column; gap: 8px; margin-top: 12px; }
+.ls-opt {
+  border: 1px solid #e2d3b8; border-radius: 12px; background: #fffdf7; color: #3b2a1e;
+  font: inherit; font-size: 18px; padding: 14px 12px; cursor: pointer;
+}
+.ls-opt-es { direction: ltr; unicode-bidi: plaintext; }
+.ls-opt-ok { border-color: #2f6b3f; background: #eef6ef; color: #2f6b3f; }
+.ls-opt-no { border-color: #9c2b3f; background: #fbeeee; color: #9c2b3f; opacity: .7; animation: ls-shake .25s; }
+@keyframes ls-shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  75% { transform: translateX(5px); }
+}
+
+.ls-prod-ar { font-size: 26px; font-weight: 700; margin: 4px 0 12px; }
+.ls-input { font-size: 20px; text-align: center; }
+.ls-said { font-size: 17px; margin: 10px 0 0; text-align: center; }
+.ls-correct { text-align: center; margin: 6px 0 0; }
+
+.ls-say-es { font-size: 22px; color: #4a0722; text-align: center; margin: 8px 0 0; unicode-bidi: plaintext; }
+.ls-say-ar { font-size: 14px; color: #7b6a58; text-align: center; margin: 4px 0 0; }
+.ls-rec-row { margin-top: 14px; }
+.ls-rec { background: #4a0722; color: #fdf6e8; border-color: #4a0722; font-weight: 700; }
+.ls-skip { color: #7b6a58; }
+.ls-note { font-size: 12.5px; color: #8a7a6d; }
+
+.ls-done { text-align: center; gap: 4px; }
+.ls-done-mark {
+  align-self: center; width: 54px; height: 54px; border-radius: 50%;
+  background: #eef6ef; color: #2f6b3f; border: 1px solid #cfe3d4;
+  display: flex; align-items: center; justify-content: center; font-size: 26px;
+}
+.ls-done-t { font-size: 20px; color: #4a0722; margin: 10px 0 2px; }
+.ls-done-s { font-size: 14px; color: #5f4f42; margin: 2px 0; }
+.ls-done-next { font-size: 13px; color: #8a6a2f; margin: 10px 0 0; }

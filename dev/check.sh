@@ -12,6 +12,6 @@ python3 dev/review-check.py || exit 1
 python3 dev/levels.py
 node dev/verbs-check.js || exit 1
 node dev/mount-check.js
-echo CHECK_OK
-
 python3 dev/lesson-check.py || exit 1
+python3 dev/lesson-screen-check.py || exit 1
+echo CHECK_OK
