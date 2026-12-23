@@ -97,7 +97,7 @@ return E("div",{className:"hp",children:[
  E("div",{className:"hp-head",children:[
    E("div",{className:"hp-head-art","aria-hidden":"true",children:E(HpStreet,{})}),
    E("div",{className:"hp-head-row",children:[
-     E("span",{className:"hp-streak",children:[E(HpFlame,{}),E("b",{dir:"ltr",children:z(e.streak||0)}),E("i",{children:dmW(e.streak)}),E("span",{className:"hp-dot",children:"\u00b7"}),E("b",{dir:"ltr",children:z(e.points||0)}),E("i",{children:"\u0646\u0642\u0637\u0629"})]}),
+     E("span",{className:"hp-streak",children:[E(HpFlame,{}),E("span",{className:"hp-pair",children:[E("b",{children:z(e.streak||0)}),E("i",{children:dmW(e.streak)})]}),E("span",{className:"hp-dot",children:"\u00b7"}),E("span",{className:"hp-pair",children:[E("b",{children:z(e.points||0)}),E("i",{children:"\u0646\u0642\u0637\u0629"})]})]}),
      E("div",{className:"hp-hi",children:[
        E("span",{className:"hp-hello",children:"\u0623\u0647\u0644\u0627\u064b \u0628\u064a\u0643"}),
        E("span",{className:"hp-sub",children:"\u062c\u0627\u0647\u0632 \u0646\u0643\u0645\u0644 \u0631\u062d\u0644\u062a\u0643 \u0641\u064a \u0627\u0644\u0625\u0633\u0628\u0627\u0646\u064a\u061f"}),

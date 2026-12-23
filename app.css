@@ -523,3 +523,10 @@ html.home-on .sp-tab[aria-current=true]:after{content:"";position:absolute;inset
 .hp-sub{font-size:11.5px;color:#7a5a66}
 .hp-know-s{color:#5f4f42}
 .lv-lock{opacity:.6}
+
+/* Cairo for the Arabic chrome, self-hosted; Latin letters keep the font the app
+   already had, because Cairo's Latin face is only mapped to the digits */
+body{font-family:'Cairo','Times New Roman',serif}
+.hp-streak .hp-pair{display:inline-flex;align-items:baseline;gap:3px}
+.hp-streak .hp-pair b{font-weight:800}
+.hp-streak .hp-pair i{font-style:normal;opacity:.9}
