@@ -1,4 +1,4 @@
-const CACHE = 'espanol-kol-yom-v12';
+const CACHE = 'espanol-kol-yom-v13';
 const SHELL = ['./', './index.html', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png'];
 
