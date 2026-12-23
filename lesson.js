@@ -227,7 +227,8 @@
     var resumeAt = savedFor(item);
     var go;
     if (resumeAt && (resumeAt.phase !== 'open')) {
-      card.appendChild(el('p', 'ls-resume', 'كمّل من كلمة ' + arNum(Math.min(n, passedN() + 1)) + ' من ' + arNum(n)));
+      card.appendChild(el('p', 'ls-resume', 'خلصت ' + arNum(passedN()) + ' من ' + arNum(n) + ' كلمة'
+      + (n - passedN() > 0 ? ' · فاضل ' + arNum(n - passedN()) : '')));
       go = el('button', 'rv-btn ls-go', 'كمّل');
     } else {
       card.appendChild(el('p', 'ls-sub', 'تتعرف على الكلمات، تسمعها، تكتبها، وتقول جملة بصوتك. لو خرجت في النص، بترجع من نفس المكان.'));
