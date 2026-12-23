@@ -32,7 +32,7 @@
     return e;
   }
   function appState() { return (window.__spGet && window.__spGet()) || {}; }
-  function setState(s) { if (window.__spSet) window.__spSet(s); }
+  function setState(s) { var f = window.__spSetSave || window.__spSet; if (f) f(s); }
   function toast(msg) {
     if (!toastEl) { toastEl = el('div', 'rv-toast'); document.body.appendChild(toastEl); }
     toastEl.textContent = msg;

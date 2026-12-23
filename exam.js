@@ -17,7 +17,7 @@
 
   function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
   function appState() { return (window.__spGet && window.__spGet()) || {}; }
-  function setState(s) { if (window.__spSet) window.__spSet(s); }
+  function setState(s) { var f = window.__spSetSave || window.__spSet; if (f) f(s); }
   function today() { return window.FSRS.today(); }
   function daysAgo(n) { return window.FSRS.addDays(today(), -n); }
   function readStore(k) { try { return JSON.parse(localStorage.getItem(k)) || {}; } catch (e) { return {}; } }

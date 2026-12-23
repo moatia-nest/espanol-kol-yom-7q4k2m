@@ -43,7 +43,7 @@
       .replace(/\s+/g, ' ').trim();
   }
   function state() { return (window.__spGet && window.__spGet()) || {}; }
-  function setState(s) { if (window.__spSet) window.__spSet(s); }
+  function setState(s) { var f = window.__spSetSave || window.__spSet; if (f) f(s); }
   function cjId(v, p) { return 'cj:' + v.inf + ':' + SUF[p]; }
 
   /* how much of this verb he has practised: its six person cards */
