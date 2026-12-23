@@ -189,7 +189,7 @@
     var done = passedN() + (st.said || st.skipped ? 1 : 0);
     var pct = Math.round(done / Math.max(1, total + 1) * 100);
     if (barFill) barFill.style.width = pct + '%';
-    if (countEl) countEl.textContent = arNum(passedN()) + ' من ' + arNum(total);
+    if (countEl) countEl.textContent = arNum(passedN()) + ' من ' + arNum(total) + ' كلمة';
     if (h2El) h2El.textContent = 'الدرس';
   }
 
@@ -217,8 +217,9 @@
     var t = el('div', 'ls-hero-title');
     t.appendChild(el('span', 'ls-hero-ar', catAr));
     if (catEs) {
-      var es = el('bdi', 'ls-hero-es', catEs);
-      es.setAttribute('dir', 'ltr');
+      var isAr = /[\u0600-\u06FF]/.test(catEs);
+      var es = el(isAr ? 'span' : 'bdi', 'ls-hero-es' + (isAr ? ' ls-hero-ar-sub' : ''), catEs);
+      es.setAttribute('dir', isAr ? 'rtl' : 'ltr');
       t.appendChild(es);
     }
     card.appendChild(t);
@@ -226,10 +227,10 @@
     var resumeAt = savedFor(item);
     var go;
     if (resumeAt && (resumeAt.phase !== 'open')) {
-      card.appendChild(el('p', 'ls-resume', 'كمّل من ' + arNum(passedN()) + ' من ' + arNum(n) + ' كلمة'));
+      card.appendChild(el('p', 'ls-resume', 'كمّل من كلمة ' + arNum(Math.min(n, passedN() + 1)) + ' من ' + arNum(n)));
       go = el('button', 'rv-btn ls-go', 'كمّل');
     } else {
-      card.appendChild(el('p', 'ls-sub', 'تمنعرف على الكلمات، تسمعها، تكتبها، وتقول جملة بصوتك. لو خرجت في النص، بترجع من نفس المكان.'));
+      card.appendChild(el('p', 'ls-sub', 'تتعرف على الكلمات، تسمعها، تكتبها، وتقول جملة بصوتك. لو خرجت في النص، بترجع من نفس المكان.'));
       go = el('button', 'rv-btn ls-go', 'يلا');
     }
     go.type = 'button';
@@ -398,12 +399,12 @@
       input.setAttribute('spellcheck', 'false');
       input.setAttribute('placeholder', 'بالإسباني…');
       input.addEventListener('input', function () { st.typed = input.value; });
-      input.addEventListener('keydown', function (e) { if (e.key === 'Enter') check(); });
+      input.addEventListener('keydown', function (e) { if (e.key === 'Enter') verify(); });
       card.appendChild(input);
-      var check = el('button', 'rv-btn ls-go', 'تحقّق');
-      check.type = 'button';
-      check.addEventListener('click', check);
-      card.appendChild(check);
+      var checkBtn = el('button', 'rv-btn ls-go', 'تحقّق');
+      checkBtn.type = 'button';
+      checkBtn.addEventListener('click', verify);
+      card.appendChild(checkBtn);
       setTimeout(function () { try { input.focus(); } catch (x) {} }, 60);
     } else {
       var ok = st.checked === true;
@@ -431,7 +432,7 @@
     }
     bodyEl.appendChild(card);
 
-    function check() {
+    function verify() {
       if (st.checked !== null) return;
       var ok = matches(st.typed, w.es);
       st.checked = ok;

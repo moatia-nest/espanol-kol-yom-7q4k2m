@@ -12,6 +12,7 @@
 .ls-hero-title { display: flex; flex-direction: column; gap: 4px; margin: 8px 0 2px; }
 .ls-hero-ar { font-size: 30px; font-weight: 800; color: #4a0722; }
 .ls-hero-es { font-size: 17px; color: #8a6a2f; }
+.ls-hero-ar-sub { font-size: 15px; color: #7b6a58; direction: rtl; }
 .ls-meta { font-size: 13px; color: #7b6a58; margin: 2px 0 0; }
 .ls-resume {
   font-size: 15px; color: #4a0722; background: #fbf1de; border: 1px solid #e2d3b8;
