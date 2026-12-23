@@ -23,7 +23,7 @@
 
   var state = { mode: 'mix', queue: [], idx: 0, reveal: false, checked: false,
                 ok: null, graded: 0, due: '', played: -1 };
-  var screen, bodyEl, countEl, toastEl, toastT = 0;
+  var screen, bodyEl, countEl, barEl, toastEl, toastT = 0;
 
   function el(tag, cls, text) {
     var e = document.createElement(tag);
@@ -123,6 +123,7 @@
   }
   function modeBar() {
     var bar = el('div', 'rv-modes');
+    barEl = bar;
     MODES.forEach(function (m) {
       var b = el('button', 'rv-mode' + (state.mode === m.id ? ' rv-on' : ''), m.label);
       b.type = 'button';
@@ -249,6 +250,12 @@
 
   function paint() {
     if (!screen) return;
+    if (barEl) {
+      [].forEach.call(barEl.children, function (b, i) {
+        if (MODES[i] && MODES[i].id === state.mode) b.classList.add('rv-on');
+        else b.classList.remove('rv-on');
+      });
+    }
     bodyEl.innerHTML = '';
     var id = state.queue[state.idx];
     if (!id) {
