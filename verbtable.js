@@ -63,6 +63,7 @@
   }
 
   var ui = { q: '', end: 'all', irr: false, started: false, open: null, drill: null };
+  var irrBtnRef = null;
 
   function buildRow(v, idx) {
     var row = el('div', 'vt-row');
@@ -205,11 +206,14 @@
       var hay = row.getAttribute('data-hay') || '';
       var v = row.__v;
       var ok = !q || hay.indexOf(q) >= 0;
-      if (ok && ui.end !== 'all') ok = ending(v.inf) === ui.end;
+      // the irregular toggle is its own filter, never an AND with an ending
       if (ok && ui.irr) ok = isIrregular(v);
+      else if (ok && ui.end !== 'all') ok = ending(v.inf) === ui.end;
       if (ok && ui.started) ok = practised(v) > 0;
       row.style.display = ok ? '' : 'none';
       if (ok) shown++;
+      var ring = row.querySelector('.vt-ring-fill');
+      if (ring) ring.style.width = Math.round(practised(v) / 6 * 100) + '%';
     });
     if (countEl) countEl.textContent = shown + ' من ' + DATA.length + ' فعل';
   }
@@ -240,6 +244,8 @@
       b.setAttribute('data-end', pair[0]);
       b.addEventListener('click', function () {
         ui.end = pair[0];
+        ui.irr = false;
+        irrBtnRef && irrBtnRef.classList.remove('vt-on');
         [].forEach.call(chips.children, function (c) {
           if (c.getAttribute('data-end')) c.classList.toggle('vt-on', c.getAttribute('data-end') === ui.end);
         });
@@ -251,10 +257,17 @@
 
     var toggles = el('div', 'vt-chips vt-toggles');
     var irrBtn = el('button', 'vt-chip vt-irr' + (ui.irr ? ' vt-on' : ''), '* الشواذ بس');
+    irrBtnRef = irrBtn;
     irrBtn.type = 'button';
     irrBtn.addEventListener('click', function () {
       ui.irr = !ui.irr;
       irrBtn.classList.toggle('vt-on', ui.irr);
+      if (ui.irr) {
+        ui.end = 'all';
+        [].forEach.call(chips.children, function (c) {
+          if (c.getAttribute('data-end')) c.classList.toggle('vt-on', c.getAttribute('data-end') === 'all');
+        });
+      }
       paintList();
     });
     var mineBtn = el('button', 'vt-chip' + (ui.started ? ' vt-on' : ''), 'اللي بدأته');
