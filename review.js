@@ -316,7 +316,21 @@
   }
 
   window.REV = { open: function () { backfill(); mount(); open(); }, close: close, state: state, queue: buildQueue, backfill: backfill };
-  function boot() { mount(); backfill(); }
+  function boot() {
+    mount();
+    // the app hydrates a moment after this script runs, so the state the
+    // backfill needs is not there yet on the first pass: keep trying briefly
+    var tries = 0;
+    var t = setInterval(function () {
+      tries += 1;
+      var s = window.__spGet ? window.__spGet() : null;
+      if (s && s.points !== undefined) {
+        backfill();
+        if (tries > 3) clearInterval(t);
+      }
+      if (tries > 12) clearInterval(t);
+    }, 700);
+  }
   if (document.readyState !== 'loading') boot();
   else document.addEventListener('DOMContentLoaded', boot);
 })();

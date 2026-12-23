@@ -48,7 +48,16 @@ const wait = (ms) => new Promise((r) => setTimeout(r, ms));
   const tabs = doc.querySelectorAll('.sp-tab');
   if (tabs.length !== 6) problems.push(`tabs: expected 6, found ${tabs.length}`);
   const chips = [...doc.querySelectorAll('button')].filter((b) => /^(A1|A2|B1|B2|C1|C2)/.test(b.textContent.trim()));
-  if (chips.length < 6) problems.push(`level chips: expected 6, found ${chips.length}`);
+  // open levels are chips; the locked ones are one compact row that opens
+  if (chips.length < 2) problems.push(`level chips: expected the open levels, found ${chips.length}`);
+  const more = doc.querySelector('.lv-more');
+  if (!more) problems.push('locked levels: no compact row to open them');
+  else {
+    more.click();
+    await wait(120);
+    const rows = doc.querySelectorAll('.lv-locked-row');
+    if (rows.length < 4) problems.push(`locked levels: expected 4 rows after opening, found ${rows.length}`);
+  }
   const cards = doc.querySelectorAll('.hp-card');
   if (cards.length < 2) problems.push(`home cards: expected at least 2, found ${cards.length}`);
   const bodyText = doc.body.textContent || '';
@@ -89,5 +98,5 @@ const wait = (ms) => new Promise((r) => setTimeout(r, ms));
     console.log('MOUNT PROBLEM: ' + problems.join(' | '));
     process.exit(1);
   }
-  console.log(`mount OK (tabs ${tabs.length}, level chips ${chips.length}, home cards ${cards.length}${wantListen ? ', listening screen draws' : ''}${wantSayIt ? ', say-it screen draws' : ''})`);
+  console.log(`mount OK (tabs ${tabs.length}, level chips ${chips.length} + locked row, home cards ${cards.length}${wantListen ? ', listening screen draws' : ''}${wantSayIt ? ', say-it screen draws' : ''})`);
 })();
