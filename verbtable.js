@@ -17,6 +17,7 @@
     ir: { yo: 'o', 'tú': 'es', 'él': 'e', nosotros: 'imos', vosotros: 'ís', ellos: 'en' }
   };
 
+  function arNum(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
   function el(tag, cls, text) {
     var n = document.createElement(tag);
     if (cls) n.className = cls;
@@ -71,7 +72,7 @@
     head.type = 'button';
     head.setAttribute('aria-expanded', 'false');
 
-    var num = el('span', 'vt-num', String(idx + 1));
+    var num = el('span', 'vt-num', arNum(idx + 1));
     var name = el('span', 'vt-name');
     name.appendChild(el('span', 'vt-inf', v.inf));
     name.appendChild(el('span', 'vt-ar', v.ar));
@@ -81,7 +82,7 @@
 
     var done = practised(v);
     var ring = el('span', 'vt-ring');
-    ring.setAttribute('title', done + ' من ٦ صيغ اتدربت');
+    ring.setAttribute('title', arNum(done) + ' من ٦ صيغ اتدربت');
     var fill = el('span', 'vt-ring-fill');
     fill.style.width = Math.round(done / 6 * 100) + '%';
     ring.appendChild(fill);
@@ -160,7 +161,7 @@
     if (!d) { drillHost.style.display = 'none'; return; }
     drillHost.style.display = '';
     if (d.i >= PERSONS.length) {
-      drillHost.appendChild(el('p', 'vt-drill-q', 'خلصت: ' + d.ok + ' من ' + PERSONS.length));
+      drillHost.appendChild(el('p', 'vt-drill-q', 'خلصت: ' + arNum(d.ok) + ' من ' + arNum(PERSONS.length)));
       var done = el('button', 'vt-card-btn', 'تمام');
       done.type = 'button';
       done.addEventListener('click', function () { ui.drill = null; paintDrill(); renderCard(); paintList(); });
@@ -215,7 +216,7 @@
       var ring = row.querySelector('.vt-ring-fill');
       if (ring) ring.style.width = Math.round(practised(v) / 6 * 100) + '%';
     });
-    if (countEl) countEl.textContent = shown + ' من ' + DATA.length + ' فعل';
+    if (countEl) countEl.textContent = arNum(shown) + ' من ' + arNum(DATA.length) + ' فعل';
   }
 
   function renderScreen(host) {
