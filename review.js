@@ -298,7 +298,25 @@
     document.body.appendChild(screen);
   }
 
-  window.REV = { open: function () { mount(); open(); }, close: close, state: state, queue: buildQueue };
-  if (document.readyState !== 'loading') mount();
-  else document.addEventListener('DOMContentLoaded', mount);
+  // words learned before the scheduler existed sit in mastered with no srs
+  // entry, which made "seen" read lower than "known". Give them a card, due
+  // today, mapped the same way as every other legacy card.
+  function backfill() {
+    var s = appState();
+    var mastered = s.mastered || [];
+    var srs = Object.assign({}, s.srs || {});
+    var T = window.FSRS.today(), added = 0;
+    mastered.forEach(function (id) {
+      if (id.indexOf('cj:') === 0 || srs[id] || !WORDS[id]) return;
+      srs[id] = { b: 2, due: T };
+      added += 1;
+    });
+    if (added) setState(Object.assign({}, s, { srs: srs }));
+    return added;
+  }
+
+  window.REV = { open: function () { backfill(); mount(); open(); }, close: close, state: state, queue: buildQueue, backfill: backfill };
+  function boot() { mount(); backfill(); }
+  if (document.readyState !== 'loading') boot();
+  else document.addEventListener('DOMContentLoaded', boot);
 })();

@@ -11,6 +11,29 @@
   };
   var SUB = { '1': '١', '2': '٢', '3': '٣' };
 
+
+  // Spanish words inside an Arabic paragraph need their own bidi island,
+  // or the opening ¿ ¡ jump to the wrong end of the line.
+  var LAT = /[A-Za-z\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u00FF\u00BF\u00A1\u00AB\u00BB][A-Za-z\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u00FF0-9\u00BF\u00A1\u00AB\u00BB.,;:!?'\u2019\- ]*[A-Za-z\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u00FF0-9\u00BF\u00A1\u00BB]|[A-Za-z\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u00FF]/g;
+  function esc(x) {
+    return String(x).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  }
+  function bidi(t) {
+    var out = '', last = 0, m;
+    LAT.lastIndex = 0;
+    while ((m = LAT.exec(t))) {
+      out += esc(t.slice(last, m.index));
+      out += '<bdi lang="es" dir="ltr">' + esc(m[0]) + '</bdi>';
+      last = m.index + m[0].length;
+    }
+    return out + esc(t.slice(last));
+  }
+  function bodyP(text, cls) {
+    var n = el('p', cls || 'cu-body');
+    n.innerHTML = bidi(text || '');
+    return n;
+  }
+
   function el(tag, cls, text) {
     var n = document.createElement(tag);
     if (cls) n.className = cls;
@@ -61,7 +84,7 @@
         img.style.objectPosition = 'center ' + (e.p == null ? 15 : e.p) + '%';
         card.appendChild(img);
       }
-      card.appendChild(el('p', 'cu-body', e.b || ''));
+      card.appendChild(bodyP(e.b));
       if (e.s) card.appendChild(el('p', 'cu-src', e.s));
       host.appendChild(card);
     });
@@ -82,7 +105,7 @@
         }
         var card = el('article', 'cu-card');
         card.appendChild(el('div', 'cu-chip cu-chip-prof', prefix + ' · prof · ' + (e.a || '')));
-        card.appendChild(el('p', 'cu-body', e.b || ''));
+        card.appendChild(bodyP(e.b));
         if (e.s) card.appendChild(el('p', 'cu-src', e.s));
         host.appendChild(card);
       });
@@ -105,7 +128,7 @@
         }
         var card = el('article', 'cu-card');
         card.appendChild(el('div', 'cu-chip cu-chip-cons', prefix + ' · cons · ' + (e.a || '')));
-        card.appendChild(el('p', 'cu-body', e.b || ''));
+        card.appendChild(bodyP(e.b));
         if (e.s) card.appendChild(el('p', 'cu-src', e.s));
         host.appendChild(card);
       });

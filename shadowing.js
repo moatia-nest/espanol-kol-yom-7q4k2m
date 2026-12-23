@@ -375,18 +375,8 @@
     document.documentElement.style.overflow = '';
   }
 
-  function door() {
-    if (document.getElementById('sh-door')) return;
-    var b = el('button', 'sh-door');
-    b.id = 'sh-door';
-    b.type = 'button';
-    b.setAttribute('aria-label', 'الشادوينج');
-    b.innerHTML = '<span class="sh-door-ico" aria-hidden="true">🎙</span><span class="sh-door-t">شادوينج</span>';
-    b.addEventListener('click', open);
-    document.body.appendChild(b);
-  }
-
-  function boot() { door(); paintCount(); }
+  // no floating button: shadowing opens from its card inside تدريب سريع
+  function boot() { paintCount(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();
   window.Shadowing = { open: open, groups: GROUPS.length, items: DATA.length };

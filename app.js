@@ -127,14 +127,15 @@ return E("div",{className:"hp",children:[
          E("circle",{cx:48,cy:48,r:40,fill:"none",stroke:"rgba(122,13,46,.18)",strokeWidth:9}),
          E("circle",{cx:48,cy:48,r:40,fill:"none",stroke:"#7a0d2e",strokeWidth:9,strokeLinecap:"round",strokeDasharray:RC,strokeDashoffset:RC*(1-gpct/100),transform:"rotate(-90 48 48)"})]}),
        E("span",{className:"hp-ring-txt",children:[
-         E("b",{children:[z(doneMin),"\u0645\u0646 ",z(goalMin)]}),
+         E("b",{children:[z(doneMin)," \u0645\u0646 ",z(goalMin)]}),
          E("i",{children:"\u062f\u0642\u064a\u0642\u0629"})]})]}),
      E("div",{className:"hp-cols",children:[col(HpChat,"\u0645\u062d\u0627\u062f\u062b\u0629",mConv),col(HpHead,"\u0627\u0633\u062a\u0645\u0627\u0639",mList),col(HpBook,"\u0645\u0641\u0631\u062f\u0627\u062a",mWord)]})]})]}),
  E("div",{className:"hp-quick",children:[
    E("div",{className:"hp-quick-top",children:[E(HpBolt,{}),E("span",{children:"\u062a\u062f\u0631\u064a\u0628 \u0633\u0631\u064a\u0639"})]}),
+   E("button",{type:"button",className:"hp-sh-card",onClick:function(){try{window.Shadowing&&window.Shadowing.open()}catch(x){}},children:[E("span",{className:"hp-sh-t",children:"شادوينج"}),E("span",{className:"hp-sh-s",children:"جملة جملة بصوت إسباني — اسمع وكرر وسجّل"}),E("span",{className:"hp-sh-n",children:"٥٠٩ جملة"})]}),
    E("div",{className:"hp-cards",children:[
      E("button",{type:"button",className:"hp-card",onClick:function(){s({kind:"convo",id:convo.id})},children:[
-       E("span",{className:"hp-card-art",children:E(HpCarlos,{})}),
+       E("span",{className:"hp-card-art",children:E(HpChat,{})}),
        E("span",{className:"hp-card-t",children:["\u0627\u062a\u0643\u0644\u0645 \u0645\u0639 ",E("bdi",{dir:"ltr",children:convo.person})]}),
        E("span",{className:"hp-card-pill",children:"\u0645\u062d\u0627\u062f\u062b\u0629 \u062c\u0627\u0647\u0632\u0629"})]}),
      E("button",{type:"button",className:"hp-card",onClick:function(){s({kind:"story",id:story.id})},children:[
@@ -142,7 +143,7 @@ return E("div",{className:"hp",children:[
        E("span",{className:"hp-card-t",children:"\u0627\u0633\u0645\u0639 \u0648\u0627\u062a\u0639\u0644\u0645"}),
        E("span",{className:"hp-card-pill",children:"\u0642\u0635\u0629 \u0642\u0635\u064a\u0631\u0629"})]}),
      E("button",{type:"button",className:"hp-card",onClick:function(){ol()},children:[
-       E("span",{className:"hp-card-art",children:E(HpListen,{})}),
+       E("span",{className:"hp-card-art",children:E(HpHead,{})}),
        E("span",{className:"hp-card-t",children:"استماع"}),
        E("span",{className:"hp-card-pill",children:"١٠ أسئلة"})]}),E("button",{type:"button",className:"hp-card",onClick:function(){osay()},children:[E("span",{className:"hp-card-art",children:E(HpChat,{})}),E("span",{className:"hp-card-t",children:"اتكلم بنفسك"}),E("span",{className:"hp-card-pill",children:"١٢ محادثة"})]})]})]}),
  ph?E("div",{className:"hp-phrase",children:[
