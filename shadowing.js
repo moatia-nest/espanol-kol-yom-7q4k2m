@@ -35,18 +35,32 @@
   (function () {
     var by = {};
     DATA.forEach(function (it) {
-      var key = it.kind === 'phrase' ? 'g|' + it.srcEs : 'c|' + it.src;
+      var key = it.kind === 'story' ? 's|' + it.story
+        : (it.kind === 'phrase' ? 'g|' + it.srcEs : 'c|' + it.src);
       if (!by[key]) {
         by[key] = {
           key: key,
           title: it.kind === 'phrase' ? it.srcEs : it.src,
           sub: it.kind === 'phrase' ? it.src : it.srcEs,
           level: it.level || 'A1',
+          isStory: it.kind === 'story',
+          order: it.storyOrder || 0,
           items: []
         };
         GROUPS.push(by[key]);
       }
       by[key].items.push(it);
+    });
+    // stories first, each in reading order; the rest keep their own order
+    GROUPS.sort(function (a, b) {
+      if (a.isStory !== b.isStory) return a.isStory ? -1 : 1;
+      if (a.isStory && b.isStory) return a.order - b.order;
+      return 0;
+    });
+    GROUPS.forEach(function (g) {
+      if (g.isStory) {
+        g.items.sort(function (x, y) { return (x.line || 0) - (y.line || 0); });
+      }
     });
   })();
 
@@ -258,17 +272,31 @@
     var g = state.group;
     if (!g) {
       body.appendChild(el('p', 'sh-note', 'اختار مجموعة: الجمل اللي في المحادثات والمواقف، كلها بصوت إسباني.' ));
-      var wrap = el('div', 'sh-groups');
-      GROUPS.forEach(function (gr) {
-        var b = el('button', 'sh-group');
+      var stories = GROUPS.filter(function (g) { return g.isStory; });
+      var rest = GROUPS.filter(function (g) { return !g.isStory; });
+      function row(gr) {
+        var b = el('button', 'sh-group' + (gr.isStory ? ' sh-group-story' : ''));
         b.type = 'button';
         b.appendChild(el('span', 'sh-g-t', gr.title));
         b.appendChild(el('span', 'sh-g-s', gr.sub));
-        b.appendChild(el('span', 'sh-g-n', gr.items.length + ' جملة · ' + gr.level));
+        b.appendChild(el('span', 'sh-g-n', gr.isStory
+          ? 'قصة · ' + gr.items.length + ' جمل بالترتيب'
+          : gr.items.length + ' جملة · ' + gr.level));
         b.addEventListener('click', function () { state.group = gr; state.idx = 0; paint(); });
-        wrap.appendChild(b);
-      });
-      body.appendChild(wrap);
+        return b;
+      }
+      if (stories.length) {
+        body.appendChild(el('p', 'sh-sec', 'قصص كاملة — من أول سطر لآخره'));
+        var w1 = el('div', 'sh-groups');
+        stories.forEach(function (gr) { w1.appendChild(row(gr)); });
+        body.appendChild(w1);
+      }
+      if (rest.length) {
+        body.appendChild(el('p', 'sh-sec', 'محادثات ومواقف'));
+        var w2 = el('div', 'sh-groups');
+        rest.forEach(function (gr) { w2.appendChild(row(gr)); });
+        body.appendChild(w2);
+      }
       return;
     }
 

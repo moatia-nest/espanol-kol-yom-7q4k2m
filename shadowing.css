@@ -88,3 +88,10 @@
   pointer-events: none;
 }
 .sh-toast.sh-toast-on { opacity: 1; transform: translateY(0); }
+
+.sh-sec {
+  font-size: 13px; color: #7b6a58; margin: 16px 2px 8px; font-weight: 600;
+}
+.sh-sec:first-of-type { margin-top: 0; }
+.sh-group-story { border-color: #c9a86a; background: #fffaf0; }
+.sh-group-story .sh-g-n { color: #8a6a2f; }

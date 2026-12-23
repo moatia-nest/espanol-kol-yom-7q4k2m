@@ -83,6 +83,23 @@ for k, (pos, num) in enumerate(starts):
             items.append({"id": rkey, "es": dec(ok.group(1)), "ar": dec(ok.group(2) or ""), "a": rpath,
                           "src": title, "srcEs": place, "level": level, "kind": "reply"})
 
+# ---- stories: one group per story, lines in reading order
+ji = src.find("ja=[")
+jend = src.find("];", ji)
+jblk = src[ji:jend + 2] if ji > 0 else ""
+for sm in re.finditer(r'\{"id":"(st\d+)","title":"((?:[^"\\]|\\.)*)","titleAr":"((?:[^"\\]|\\.)*)"', jblk):
+    sid, title, titleAr = sm.group(1), dec(sm.group(2)), dec(sm.group(3))
+    nxt = jblk.find('{"id":"st', sm.start() + 5)
+    seg = jblk[sm.start(): nxt if nxt > 0 else len(jblk)]
+    num = int(sid[2:])
+    for k, lm in enumerate(re.finditer(r'\{"es":"((?:[^"\\]|\\.)*)","ar":"((?:[^"\\]|\\.)*)"\}', seg), start=1):
+        path = "./audio/%s-l%d.mp3" % (sid, k)
+        if not exists(path):
+            continue
+        items.append({"id": "%s-l%d" % (sid, k), "es": dec(lm.group(1)), "ar": dec(lm.group(2)),
+                      "a": path, "src": title, "srcEs": titleAr, "level": "A1",
+                      "kind": "story", "story": sid, "storyOrder": num, "line": k})
+
 with open(os.path.join(ROOT, "shadow-data.js"), "w", encoding="utf-8") as f:
     f.write("window.SHDW=" + json.dumps(items, ensure_ascii=False) + ";\n")
 
