@@ -267,6 +267,7 @@
       ifr.setAttribute('allowfullscreen', '');
       clipPanel.appendChild(ifr);
     } else {
+      clipPanel.className = 'sh-clip sh-clip-none';
       clipPanel.appendChild(el('p', 'sh-note sh-clip-empty', 'مفيش مشهد للمجموعة دي — الشادوينج شغال على الصوت.'));
     }
     body.appendChild(clipPanel);
