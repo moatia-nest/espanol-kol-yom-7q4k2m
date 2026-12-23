@@ -273,8 +273,9 @@
     }
 
     // clip panel: an embed when the group has one, otherwise a plain note
-    clipPanel = el('div', 'sh-clip');
+    clipPanel = null;
     if (g.yt) {
+      clipPanel = el('div', 'sh-clip');
       var ifr = document.createElement('iframe');
       ifr.src = 'https://www.youtube-nocookie.com/embed/' + g.yt + '?rel=0';
       ifr.title = g.title;
@@ -283,10 +284,9 @@
       ifr.setAttribute('allowfullscreen', '');
       clipPanel.appendChild(ifr);
     } else {
-      clipPanel.className = 'sh-clip sh-clip-none';
-      clipPanel.appendChild(el('p', 'sh-note sh-clip-empty', 'مفيش مشهد للمجموعة دي — الشادوينج شغال على الصوت.'));
     }
-    body.appendChild(clipPanel);
+    // no clip id, no panel: an empty strip reads as broken, not as missing
+    if (clipPanel) body.appendChild(clipPanel);
 
     var cur = g.items[state.idx] || g.items[0];
     var now = el('div', 'sh-now');
