@@ -575,9 +575,11 @@
   function nextAfter() {
     var s = appState(), plan = s.plan;
     if (!plan || !plan.items) return '';
+    var here = st && st.item ? st.item.id : '';
     for (var i = 0; i < plan.items.length; i++) {
       var it = plan.items[i];
       if (it.extra) continue;
+      if (it.id === here) continue;   // the item he just finished reads as unfinished until the app re-renders
       if (doneItem(s, it)) continue;
       if (it.kind === 'words') return it.title || 'كلمات جديدة';
       if (it.kind === 'story') return it.title || 'قصة';
