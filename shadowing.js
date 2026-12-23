@@ -206,9 +206,22 @@
     set(Object.assign({}, st, { srs: srs }));
     var ids = savedIds();
     if (ids.indexOf(item.id) < 0) { ids.push(item.id); saveStore(Object.assign(store(), { saved: ids })); }
-    btn.textContent = added ? 'اتحفظت: ' + added + ' كلمة جديدة'
-      : (already ? 'الكلمات دي جاهزة للمراجعة' : 'اتحفظت');
+    btn.textContent = '✓';
     btn.classList.add('sh-on');
+    toast(added ? 'اتحفظت: ' + added + ' كلمة جديدة في الكروت'
+      : (already ? 'الكلمات دي في الكروت وجاهزة للمراجعة' : 'اتحفظت'));
+  }
+
+  var toastEl = null, toastT = 0;
+  function toast(msg) {
+    if (!toastEl) {
+      toastEl = el('div', 'sh-toast');
+      document.body.appendChild(toastEl);
+    }
+    toastEl.textContent = msg;
+    toastEl.classList.add('sh-toast-on');
+    clearTimeout(toastT);
+    toastT = setTimeout(function () { toastEl.classList.remove('sh-toast-on'); }, 2600);
   }
 
   function lineRow(item, i) {

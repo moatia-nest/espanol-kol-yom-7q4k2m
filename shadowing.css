@@ -79,3 +79,12 @@
   border-radius: 8px; width: 30px; height: 30px; font-size: 16px; cursor: pointer;
 }
 .sh-save.sh-on { background: #4a0722; color: #fdf6e8; }
+
+.sh-toast {
+  position: fixed; inset-inline: 24px; bottom: 96px; z-index: 120;
+  background: #4a0722; color: #fdf6e8; border-radius: 12px;
+  padding: 10px 14px; font-size: 13px; text-align: center;
+  opacity: 0; transform: translateY(8px); transition: opacity .18s, transform .18s;
+  pointer-events: none;
+}
+.sh-toast.sh-toast-on { opacity: 1; transform: translateY(0); }
