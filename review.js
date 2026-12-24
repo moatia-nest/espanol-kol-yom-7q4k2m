@@ -337,6 +337,12 @@
   }
 
   window.REV = { open: function () { backfill(); mount(); open(); }, close: close, state: state, queue: buildQueue, backfill: backfill, size: size, label: label };
+  /* the home card renders before this file loads, so it needs one re-render
+     now that the session size exists */
+  try {
+    var _s = window.__spGet && window.__spGet();
+    if (_s && window.__spSetSave) window.__spSetSave(Object.assign({}, _s));
+  } catch (x) {}
   function boot() {
     mount();
     // the app hydrates a moment after this script runs, so the state the
