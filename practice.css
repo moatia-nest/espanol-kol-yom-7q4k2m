@@ -1,0 +1,62 @@
+/* Practice screen — review and pronunciation as two real tabs.
+   Same cream chrome as review; the ring is the verbs screen's ring. */
+.pr-screen .rv-body { padding: 14px 14px 40px; }
+.pr-tabs {
+  display: flex; gap: 8px; padding: 10px 14px; border-bottom: 1px solid #eadfc9;
+  background: #fdf6e8;
+}
+.pr-tab {
+  flex: 1 1 0; border: 1px solid #e2d3b8; border-radius: 999px; background: #fffdf7;
+  color: #4a0722; font: inherit; font-size: 14px; font-weight: 700; padding: 9px 10px; cursor: pointer;
+}
+.pr-tab.pr-on { background: #7a0d2d; border-color: #7a0d2d; color: #fff; }
+
+.pr-block { margin: 0 0 18px; }
+.pr-top { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin: 2px 2px 10px; }
+.pr-top-t { font-size: 16px; font-weight: 800; color: #4a0722; }
+.pr-top-n { font-size: 12.5px; color: #8a6a2f; }
+
+.pr-card {
+  display: block; width: 100%; text-align: center; font: inherit; cursor: pointer;
+  background: #fffdf7; border: 1px solid #eadfc9; border-radius: 18px; padding: 22px 16px;
+  min-height: 34vh; display: flex; flex-direction: column; justify-content: center; gap: 8px;
+}
+.pr-card-es {
+  font-size: 30px; font-weight: 800; color: #7a0d2d; direction: ltr; unicode-bidi: plaintext;
+}
+.pr-card-ex { font-size: 15px; color: #5f4f42; direction: ltr; unicode-bidi: plaintext; }
+.pr-card-ar { font-size: 24px; font-weight: 700; color: #4a0722; }
+.pr-card-exar { font-size: 14px; color: #7b6a58; }
+.pr-card-hint { font-size: 12px; color: #a2927c; margin-top: 6px; }
+.pr-card-flip { background: #fbf1de; }
+
+.pr-play { display: block; margin: 10px auto 0; }
+.pr-go {
+  display: block; width: 100%; margin: 14px 0 6px; padding: 14px; font: inherit; font-size: 16px;
+  font-weight: 800; border: 0; border-radius: 999px; background: #7a0d2d; color: #fff; cursor: pointer;
+}
+.pr-note { font-size: 12px; color: #8a7a6d; text-align: center; margin: 8px 6px 0; line-height: 1.7; }
+.pr-empty { font-size: 14px; color: #5f4f42; text-align: center; padding: 26px 8px; }
+
+.pr-list-t { font-size: 14px; font-weight: 800; color: #4a0722; margin: 0 2px 8px; }
+.pr-row {
+  display: flex; align-items: center; gap: 10px;
+  background: #fffdf7; border: 1px solid #eadfc9; border-radius: 12px; padding: 10px 12px; margin-bottom: 8px;
+}
+.pr-row-text { display: flex; flex-direction: column; gap: 2px; flex: 1 1 auto; min-width: 0; }
+.pr-row-es { font-size: 16px; font-weight: 700; color: #4a0722; direction: ltr; unicode-bidi: plaintext; }
+.pr-row-ar { font-size: 13px; color: #7b6a58; }
+.pr-hear {
+  border: 1px solid #e2d3b8; background: #fbf1de; border-radius: 999px;
+  width: 34px; height: 34px; font-size: 15px; cursor: pointer; flex: 0 0 auto;
+}
+
+.pr-say {
+  background: #fffdf7; border: 1px solid #eadfc9; border-radius: 18px; padding: 18px 16px;
+}
+.pr-say-es { font-size: 22px; color: #4a0722; text-align: center; direction: ltr; unicode-bidi: plaintext; }
+.pr-say-ar { font-size: 14px; color: #7b6a58; text-align: center; margin-top: 6px; }
+.pr-row-btns { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; margin-top: 12px; }
+.pr-row-btns .rv-btn { flex: 1 1 auto; }
+.pr-rec { background: #7a0d2d; color: #fff; border-color: #7a0d2d; font-weight: 700; }
+.pr-more { display: block; margin: 12px auto 0; }

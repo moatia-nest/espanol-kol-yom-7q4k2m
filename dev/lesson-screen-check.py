@@ -22,6 +22,17 @@ for needle, where, why in [
 
 if 'lesson.css' not in html or 'lesson.js' not in html:
     fail.append('index.html must load lesson.css and lesson.js')
+if 'practice.css' not in html or 'practice.js' not in html:
+    fail.append('index.html must load practice.css and practice.js')
+if 'window.PR&&window.PR.open' not in app:
+    fail.append('the home review card must open the practice screen')
+pr = open('practice.js', encoding='utf-8').read()
+if 'window.PR' not in pr:
+    fail.append('practice.js must publish PR')
+if 'vt-ring' not in pr:
+    fail.append('the upcoming list must use the verbs ring')
+if 'Shadowing.open' not in pr:
+    fail.append('shadowing must keep its own door')
 if 'image-d0ccb4c8.jpg' in les:
     fail.append('lesson.js must not use the retired photo')
 
