@@ -15,6 +15,7 @@
              right: 0, wrong: [], done: false };
   var screen, bodyEl, countEl;
 
+  function arNum(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
   function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
   function appState() { return (window.__spGet && window.__spGet()) || {}; }
   function setState(s) { var f = window.__spSetSave || window.__spSet; if (f) f(s); }
@@ -113,7 +114,7 @@
 
     var it = st.items[st.idx];
     if (!it) { st.done = true; finish(); return; }
-    countEl.textContent = 'سؤال ' + (st.idx + 1) + ' من ' + st.items.length;
+    countEl.textContent = 'سؤال ' + arNum(st.idx + 1) + ' من ' + arNum(st.items.length);
 
     var card = el('div', 'rv-card');
     if (it.kind === 'card') {

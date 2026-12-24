@@ -25,6 +25,7 @@
                 ok: null, graded: 0, due: '', played: -1 };
   var screen, bodyEl, countEl, barEl, toastEl, toastT = 0;
 
+  function arNum(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
   function el(tag, cls, text) {
     var e = document.createElement(tag);
     if (cls) e.className = cls;
@@ -292,7 +293,7 @@
     }
     var w = WORDS[id];
     var mode = modeFor(state.idx);
-    countEl.textContent = 'كارت ' + (state.idx + 1) + ' من ' + state.queue.length;
+    countEl.textContent = 'كارت ' + arNum(state.idx + 1) + ' من ' + arNum(state.queue.length);
     bodyEl.appendChild(promptCard(w, mode));
     bodyEl.appendChild(answerBox(w, mode));
     if (mode === 'dictation' && state.played !== state.idx) {
