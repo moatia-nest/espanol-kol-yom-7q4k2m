@@ -74,8 +74,8 @@ heroEs=cat&&cat.es?cat.es:(story?story.title:(firstW?firstW.es:"\u0627\u0644\u06
 heroAr=cat&&cat.ar?cat.ar:(wItem?wItem.title:(story?story.titleAr:"")),
 est=d=>window.__spEst.item(d),
 sumMin=(arr,k)=>arr.filter(d=>k==="all"?!0:d.kind===k||(k==="words"&&d.kind==="review")).reduce((x,d)=>x+est(d),0),
-acts=(e.dayActs||[]).filter(a=>a.day===De()),unloggedDone=steps.filter(d=>Ca(e,d)&&!acts.some(a=>a.id===d.id)),actMin=k=>acts.filter(a=>k==="all"||a.kind===k||(k==="words"&&a.kind==="review")).reduce((x,a)=>x+a.min,0),totalMin=sumMin(steps,"all"), lessonMin=(function(){var _w=steps.find(function(x){return x.kind==="words"});return window.__spEst.item(_w)})(),doneMin=sumMin(unloggedDone,"all")+actMin("all"),
-goalMin=Math.max(totalMin,8),
+acts=(e.dayActs||[]).filter(a=>a.day===De()),unloggedDone=steps.filter(d=>Ca(e,d)&&!acts.some(a=>a.id===d.id)),actMin=k=>acts.filter(a=>k==="all"||a.kind===k||(k==="words"&&a.kind==="review")).reduce((x,a)=>x+a.min,0),totalMin=sumMin(steps,"all"), lessonMin=(function(){var _w=steps.find(function(x){return x.kind==="words"});return window.__spEst.item(_w)})(),goalCols=(function(){var D=[["review","\u0645\u0631\u0627\u062c\u0639\u0629"],["words","\u0627\u0644\u062f\u0631\u0633"],["story","\u0642\u0635\u0629"],["convo","\u0645\u062d\u0627\u062f\u062b\u0629"],["listen","\u0627\u0633\u062a\u0645\u0627\u0639"]],O=[];D.forEach(function(k){var m=0,y=!1;steps.forEach(function(d){if(d.kind===k[0]){m+=window.__spEst.item(d);y=!0}});y&&O.push([k[1],m])});return O})(),doneMin=sumMin(unloggedDone,"all")+actMin("all"),
+goalMin=(function(){var _g=0;goalCols.forEach(function(c){_g+=c[1]});return _g||8})(),
 gpct=Math.min(100,Math.round(doneMin/Math.max(1,goalMin)*100)),
 convo=CtLv(e.place).find(d=>!e.convosDone.includes(d.id))||CtLv(e.place)[0],
 allPh=su.groups.flatMap(g=>g.phrases).filter(x=>Ci[x.id]),
@@ -92,7 +92,7 @@ let revItem=i.items.find(function(x){return x.kind==="review"});
 let revN=revItem&&revItem.wordIds?revItem.wordIds.length:(p||0);
 let mConv=sumMin(unloggedDone,"convo")+actMin("convo"),mList=sumMin(unloggedDone,"story")+actMin("story"),mWord=sumMin(unloggedDone,"words")+actMin("words");
 let RC=2*Math.PI*40;let metN=Object.keys(e.srs||{}).filter(x=>x.indexOf("cj:")<0).length,knownN=(e.mastered||[]).filter(x=>x.indexOf("cj:")<0).length,appTot=sr.length,knowPct=Math.round(knownN/Math.max(1,appTot)*100);
-let col=function(Ico,label,tot){return E("div",{className:"hp-col",children:[E(Ico,{}),E("span",{className:"hp-col-l",children:label}),E("span",{className:"hp-col-n",children:[z(tot)," \u062F"]})]})};
+let col=function(label,tot){return E("div",{className:"hp-col",children:[E("span",{className:"hp-col-l",children:label}),E("span",{className:"hp-col-n",children:[z(tot)," \u062f"]})]})};
 return E("div",{className:"hp",children:[
  E("div",{className:"hp-head",children:[
    E("div",{className:"hp-head-art","aria-hidden":"true",children:E(HpStreet,{})}),
@@ -129,7 +129,7 @@ return E("div",{className:"hp",children:[
        E("span",{className:"hp-ring-txt",children:[
          E("b",{children:[z(doneMin)," \u0645\u0646 ",z(goalMin)]}),
          E("i",{children:"\u062f\u0642\u064a\u0642\u0629"})]})]}),
-     E("div",{className:"hp-cols",children:[col(HpChat,"\u0645\u062d\u0627\u062f\u062b\u0629",mConv),col(HpHead,"\u0627\u0633\u062a\u0645\u0627\u0639",mList),col(HpBook,"\u0645\u0641\u0631\u062f\u0627\u062a",mWord)]})]})]}),
+     E("div",{className:"hp-cols",children:[goalCols.map(function(c){return col(c[0],c[1])})]})]})]}),
  E("div",{className:"hp-quick",children:[
    E("div",{className:"hp-quick-top",children:[E(HpBolt,{}),E("span",{children:"\u062a\u062f\u0631\u064a\u0628 \u0633\u0631\u064a\u0639"})]}),
    E("button",{type:"button",className:"hp-sh-card",onClick:function(){try{window.Shadowing&&window.Shadowing.open()}catch(x){}},children:[E("span",{className:"hp-sh-t",children:"شادوينج"}),E("span",{className:"hp-sh-s",children:"جملة جملة بصوت إسباني — اسمع وكرر وسجّل"}),E("span",{className:"hp-sh-n",children:"٥٠٩ جملة"})]}),

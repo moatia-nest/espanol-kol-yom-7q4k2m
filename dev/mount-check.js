@@ -75,6 +75,17 @@ const wait = (ms) => new Promise((r) => setTimeout(r, ms));
   if (cards.length < 2) problems.push(`home cards: expected at least 2, found ${cards.length}`);
   const bodyText = doc.body.textContent || '';
   if (bodyText.trim().length < 200) problems.push('home screen drew almost no text, the app did not mount');
+  // the goal card must be readable arithmetic: its columns have to add up to the
+  // number in the ring, or the same defect the labels just fixed comes back.
+  const ar2n = (t) => Number(String(t).replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660)).replace(/[^0-9]/g, ''));
+  const colNums = [...doc.querySelectorAll('.hp-col-n')].map((n) => ar2n(n.textContent));
+  const ringB = doc.querySelector('.hp-ring-txt b');
+  const ringTotal = ringB ? ar2n(String(ringB.textContent).split('من').pop()) : null;
+  if (!colNums.length) problems.push('goal card: no columns under the ring');
+  else if (ringTotal === null) problems.push('goal card: no ring total to check against');
+  else if (colNums.reduce((a, b) => a + b, 0) !== ringTotal) {
+    problems.push(`goal card: columns add to ${colNums.reduce((a, b) => a + b, 0)} but the ring says ${ringTotal} (${colNums.join(' + ')})`);
+  }
   if (wantListen) {
     const card = [...cards].find((c) => c.textContent.includes('استماع'));
     if (!card) problems.push('listening card: not on the home screen');

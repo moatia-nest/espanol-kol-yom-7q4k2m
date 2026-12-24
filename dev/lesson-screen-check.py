@@ -51,6 +51,10 @@ if '__spEst.item' not in app:
     fail.append('the home screen must take step minutes from __spEst.item')
 if 'z(lessonMin' not in app:
     fail.append("the home start chip must show the lesson's own length, not the day's")
+if 'goalCols' not in app:
+    fail.append('the goal card columns must be built from the day\'s own steps')
+if 'goalMin=Math.max(totalMin,8)' in app:
+    fail.append("the goal ring must total the columns it shows, not an unrelated floor")
 
 # words without a clip exist (números, colores, familia, meses, países), so the
 # lesson must read the real clip map and hide the listen control instead of
