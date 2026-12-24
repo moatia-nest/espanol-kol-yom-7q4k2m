@@ -67,8 +67,9 @@
     try { var a = new Audio(w.a); a.play(); } catch (x) {}
   }
 
-  function buildQueue() {
+  function compose() {
     var s = appState(), srs = s.srs || {}, wrong = s.wrong || {};
+    var fresh = {};
     var T = window.FSRS.today(), Y = window.FSRS.addDays(T, -1);
     var ids = [], seen = {};
     function push(id) {
@@ -86,8 +87,27 @@
     var mastered = s.mastered || [];
     window.RVW.filter(function (w) {
       return !srs[w.id] && mastered.indexOf(w.id) < 0;
-    }).slice(0, 6).forEach(function (w) { push(w.id); });
-    return ids.slice(0, 20);
+    }).slice(0, 6).forEach(function (w) { fresh[w.id] = 1; push(w.id); });
+    var cut = ids.slice(0, 20);
+    return {
+      ids: cut,
+      total: cut.length,
+      fresh: cut.filter(function (id) { return fresh[id]; }).length
+    };
+  }
+  function buildQueue() { return compose().ids; }
+  /* what the session will actually open: the home card reads this so its number
+     and the session's «كارت ١ من ٩» can never disagree */
+  function size() {
+    var c = compose();
+    return { total: c.total, fresh: c.fresh, due: c.total - c.fresh };
+  }
+  function label(z) {
+    var n = size();
+    if (!n.total) return 'مفيش حاجة';
+    if (!n.fresh) return z(n.due) + ' مستحقة';
+    if (!n.due) return z(n.fresh) + ' جديدة';
+    return z(n.due) + ' مستحقة + ' + z(n.fresh) + ' جديدة';
   }
 
   function modeFor(i) {
@@ -315,7 +335,7 @@
     return added;
   }
 
-  window.REV = { open: function () { backfill(); mount(); open(); }, close: close, state: state, queue: buildQueue, backfill: backfill };
+  window.REV = { open: function () { backfill(); mount(); open(); }, close: close, state: state, queue: buildQueue, backfill: backfill, size: size, label: label };
   function boot() {
     mount();
     // the app hydrates a moment after this script runs, so the state the
