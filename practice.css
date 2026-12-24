@@ -58,5 +58,8 @@
 .pr-say-ar { font-size: 14px; color: #7b6a58; text-align: center; margin-top: 6px; }
 .pr-row-btns { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; margin-top: 12px; }
 .pr-row-btns .rv-btn { flex: 1 1 auto; }
-.pr-rec { background: #7a0d2d; color: #fff; border-color: #7a0d2d; font-weight: 700; }
+.pr-rec {
+  flex: 1 0 100%; background: #7a0d2d; color: #fff; border-color: #7a0d2d;
+  font-weight: 700; padding: 12px;
+}
 .pr-more { display: block; margin: 12px auto 0; }
