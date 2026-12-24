@@ -1,4 +1,4 @@
-/* Lesson — the day's ten minutes as one flow.
+/* Lesson — the day's lesson as one flow.
    Meet the words, recognise them, produce them, say one sentence out loud,
    close. One screen at a time, a thin bar across the top, and it remembers the
    exact step so leaving costs nothing and reopening continues there.
@@ -209,7 +209,7 @@
   function paintOpen() {
     var item = st.item;
     var n = st.words.length;
-    var mins = Math.max(2, Math.round(n * 0.6));
+    var mins = window.__spEst && window.__spEst.words(n);
     var card = el('div', 'rv-card ls-hero');
     var catAr = item.title || 'الدرس';
     var catEs = item.sub || '';
@@ -223,7 +223,7 @@
       t.appendChild(es);
     }
     card.appendChild(t);
-    card.appendChild(el('p', 'ls-meta', arNum(n) + ' كلمة · حوالي ' + arNum(mins) + ' دقيقة'));
+    card.appendChild(el('p', 'ls-meta', arNum(n) + ' كلمة' + (mins ? ' · حوالي ' + arNum(mins) + ' دقيقة' : '')));
     var resumeAt = savedFor(item);
     var go;
     if (resumeAt && (resumeAt.phase !== 'open')) {

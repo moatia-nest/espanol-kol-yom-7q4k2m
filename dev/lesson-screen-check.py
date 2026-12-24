@@ -36,6 +36,22 @@ if 'Shadowing.open' not in pr:
 if 'image-d0ccb4c8.jpg' in les:
     fail.append('lesson.js must not use the retired photo')
 
+# one duration, one function: the home card, the day goal and the lesson card all
+# read estimate.js, so the same lesson cannot be quoted at two different lengths.
+est = open('estimate.js', encoding='utf-8').read()
+if 'window.__spEst' not in est:
+    fail.append('estimate.js must publish __spEst')
+if html.index('estimate.js') > html.index('app.js'):
+    fail.append('index.html must load estimate.js before app.js')
+if '__spEst.words' not in les:
+    fail.append('the lesson card must take its length from __spEst.words')
+if re.search(r'\*\s*0?\.6', les):
+    fail.append('lesson.js must not carry its own per-word arithmetic')
+if '__spEst.item' not in app:
+    fail.append('the home screen must take step minutes from __spEst.item')
+if 'z(lessonMin' not in app:
+    fail.append("the home start chip must show the lesson's own length, not the day's")
+
 # words without a clip exist (números, colores, familia, meses, países), so the
 # lesson must read the real clip map and hide the listen control instead of
 # building a path that plays nothing.

@@ -37,10 +37,23 @@ const wait = (ms) => new Promise((r) => setTimeout(r, ms));
   const win = dom.window;
   const doc = win.document;
   await wait(200);
-  try {
-    win.eval(fs.readFileSync(path.join(root, 'app.js'), 'utf8'));
-  } catch (e) {
-    errors.push('app.js threw on load: ' + (e && e.message));
+  // Eval the local scripts in the order index.html loads them, up to the app
+  // bundle: the home screen depends on what comes before it, and a file the page
+  // asks for but the repo does not have is a blank screen in production.
+  const order = [...html.matchAll(/<script[^>]+src="\.\/([^"]+)"/g)].map((m) => m[1].replace(/\?.*$/, ''));
+  const upto = order.indexOf('app.js');
+  if (upto < 0) errors.push('index.html never loads app.js');
+  for (const name of order.slice(0, upto < 0 ? order.length : upto + 1)) {
+    const file = path.join(root, name);
+    if (!fs.existsSync(file)) {
+      errors.push('index.html loads ' + name + ' but it is not in the repo');
+      continue;
+    }
+    try {
+      win.eval(fs.readFileSync(file, 'utf8'));
+    } catch (e) {
+      errors.push(name + ' threw on load: ' + (e && e.message));
+    }
   }
   await wait(1200);
   const problems = [];
