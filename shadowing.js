@@ -5,7 +5,8 @@
    every item there has a recording on disk. */
 (function () {
   var DATA = window.SHDW || [];
-  if (!DATA.length) return;
+  var SCENES = window.SCENES || [];
+  if (!DATA.length && !SCENES.length) return;
 
   var STORE = 'sp.shadow.v1';
   var SPEEDS = [1, 0.85, 0.75];
@@ -69,7 +70,7 @@
     });
   })();
 
-  var state = { group: null, idx: 0, speed: 1, loop: false, mode: 'es', recording: null, recUrl: null, chunks: [] };
+  var state = { group: null, idx: 0, speed: 1, loop: false, mode: 'es', recording: null, recUrl: null, chunks: [], scene: null, sceneReady: false };
   var audio = new Audio();
   audio.preload = 'auto';
 
@@ -271,9 +272,156 @@
     return row;
   }
 
+
+  /* ---------- scenes: a real clip, embedded where it lives ----------
+     The embed is the only audio source: a line plays by seeking that embed to
+     the second the line is spoken and pausing at its end. Nothing is uploaded,
+     and if the embed cannot load the panel becomes a plain link instead of an
+     empty black box, with every line opening the video at its own second. */
+  var ytApi = { waiting: [], failed: false, player: null, stopT: 0 };
+
+  function loadYT(cb) {
+    if (window.YT && window.YT.Player) { cb(false); return; }
+    if (ytApi.failed) { cb(true); return; }
+    ytApi.waiting.push(cb);
+    if (document.getElementById('yt-api')) return;
+    window.onYouTubeIframeAPIReady = function () {
+      var q = ytApi.waiting; ytApi.waiting = [];
+      q.forEach(function (f) { f(false); });
+    };
+    var s = document.createElement('script');
+    s.id = 'yt-api';
+    s.src = 'https://www.youtube.com/iframe_api';
+    s.onerror = function () {
+      ytApi.failed = true;
+      var q = ytApi.waiting; ytApi.waiting = [];
+      q.forEach(function (f) { f(true); });
+    };
+    document.head.appendChild(s);
+  }
+
+  function killPlayer() {
+    clearTimeout(ytApi.stopT);
+    if (ytApi.player) { try { ytApi.player.destroy(); } catch (e) {} }
+    ytApi.player = null;
+  }
+
+  function openScene(sc) {
+    killPlayer();
+    state.scene = sc;
+    state.group = null;
+    state.sceneReady = false;
+    paint();
+  }
+
+  function leaveScene() {
+    killPlayer();
+    state.scene = null;
+    state.sceneReady = false;
+  }
+
+  function mmss(sec) {
+    var m = Math.floor(sec / 60), s = sec % 60;
+    return m + ':' + (s < 10 ? '0' : '') + s;
+  }
+
+  function paintScene() {
+    var sc = state.scene;
+    body.appendChild(el('p', 'sh-sc-kicker', 'مشهد · ' + sc.level));
+    body.appendChild(el('h3', 'sh-sc-title', sc.title));
+    body.appendChild(el('p', 'sh-sc-sub', sc.sub));
+    if (sc.rough) {
+      var w = el('div', 'sh-sc-warn');
+      w.appendChild(el('b', 'sh-sc-warn-t', 'الصوت مش نضيف'));
+      w.appendChild(el('span', 'sh-sc-warn-b', sc.note));
+      body.appendChild(w);
+    } else if (sc.note) {
+      body.appendChild(el('p', 'sh-sc-note', sc.note));
+    }
+
+    var panel = el('div', 'sh-clip sh-sc-clip');
+    var holder = el('div', 'sh-sc-holder');
+    holder.id = 'sh-sc-holder';
+    panel.appendChild(holder);
+    body.appendChild(panel);
+
+    var linesBox = el('div', 'sh-list sh-sc-lines');
+    body.appendChild(linesBox);
+
+    function dead() {
+      if (state.sceneDead) return;
+      state.sceneDead = true;
+      panel.className = 'sh-clip sh-clip-none sh-sc-fallback';
+      panel.innerHTML = '';
+      var a = el('a', 'sh-sc-link', 'المشهد مش بيتحمّل هنا — افتحه على يوتيوب');
+      a.href = sc.watch + '&t=' + sc.start;
+      a.target = '_blank';
+      a.rel = 'noopener';
+      panel.appendChild(a);
+      panel.appendChild(el('p', 'sh-clip-empty sh-sc-link-note', 'وكل سطر تحت بيفتح المشهد عند ثانيته.'));
+    }
+
+    state.sceneDead = false;
+    // the guard starts before the API is asked for: a script that never loads
+    // and never errors (offline, blocked, filtered) must still end in a link.
+    var guard = setTimeout(function () { if (!state.sceneReady) dead(); }, 7000);
+    loadYT(function (failed) {
+      if (failed || !window.YT || !window.YT.Player) { clearTimeout(guard); dead(); return; }
+      try {
+        ytApi.player = new window.YT.Player('sh-sc-holder', {
+          videoId: sc.yt,
+          playerVars: { start: sc.start, end: sc.end, rel: 0, playsinline: 1, modestbranding: 1 },
+          events: {
+            onReady: function () { clearTimeout(guard); state.sceneReady = true; panel.classList.add('sh-sc-live'); },
+            onError: function () { clearTimeout(guard); dead(); }
+          }
+        });
+      } catch (e) { clearTimeout(guard); dead(); }
+    });
+
+    function playLine(line) {
+      if (!state.sceneReady || !ytApi.player) {
+        window.open(sc.watch + '&t=' + line.t, '_blank', 'noopener');
+        return;
+      }
+      clearTimeout(ytApi.stopT);
+      try { ytApi.player.seekTo(line.t, true); ytApi.player.playVideo(); } catch (e) {}
+      ytApi.stopT = setTimeout(function () {
+        try { ytApi.player.pauseVideo(); } catch (e) {}
+      }, Math.max(1500, (line.e - line.t) * 1000 + 350));
+    }
+
+    sc.lines.forEach(function (line) {
+      var row = el('button', 'sh-sc-line');
+      row.type = 'button';
+      row.appendChild(el('span', 'sh-sc-play', '▶'));
+      var txt = el('span', 'sh-sc-txt');
+      txt.appendChild(el('span', 'sh-es sh-sc-es', line.es));
+      txt.appendChild(el('span', 'sh-ar sh-sc-ar', line.ar));
+      row.appendChild(txt);
+      row.appendChild(el('span', 'sh-sc-at', mmss(line.t)));
+      row.addEventListener('click', function () {
+        playLine(line);
+        row.classList.add('sh-sc-on');
+        setTimeout(function () { row.classList.remove('sh-sc-on'); }, 1200);
+      });
+      linesBox.appendChild(row);
+    });
+
+    var foot = el('div', 'sh-sc-foot');
+    var wa = el('a', 'sh-sc-watch', 'المشهد كامل على يوتيوب');
+    wa.href = sc.watch + '&t=' + sc.start;
+    wa.target = '_blank';
+    wa.rel = 'noopener';
+    foot.appendChild(wa);
+    body.appendChild(foot);
+    body.appendChild(el('p', 'sh-sc-why', sc.why));
+  }
+
   function paint() {
     if (!screen) return;
     body.innerHTML = '';
+    if (state.scene) { paintScene(); return; }
     var g = state.group;
     if (!g) {
       body.appendChild(el('p', 'sh-note', 'اختار مجموعة: الجمل اللي في المحادثات والمواقف، كلها بصوت إسباني.' ));
@@ -289,6 +437,21 @@
           : gr.items.length + ' جملة · ' + gr.level));
         b.addEventListener('click', function () { state.group = gr; state.idx = 0; paint(); });
         return b;
+      }
+      if (SCENES.length) {
+        body.appendChild(el('p', 'sh-sec', 'مشاهد من مسلسلات — بصوتهم الحقيقي'));
+        var w0 = el('div', 'sh-groups');
+        SCENES.forEach(function (sc) {
+          var b = el('button', 'sh-group sh-group-scene' + (sc.rough ? ' sh-group-rough' : ''));
+          b.type = 'button';
+          b.appendChild(el('span', 'sh-g-t', sc.title));
+          b.appendChild(el('span', 'sh-g-s', sc.sub));
+          b.appendChild(el('span', 'sh-g-n', 'مشهد · ' + sc.level + ' · ' + sc.lines.length + ' سطر'
+            + (sc.rough ? ' · الصوت مش نضيف' : '')));
+          b.addEventListener('click', function () { openScene(sc); });
+          w0.appendChild(b);
+        });
+        body.appendChild(w0);
       }
       if (stories.length) {
         body.appendChild(el('p', 'sh-sec', 'قصص كاملة — من أول سطر لآخره'));
@@ -359,7 +522,9 @@
       back.type = 'button';
       back.setAttribute('aria-label', 'رجوع');
       back.addEventListener('click', function () {
-        if (state.group) { state.group = null; paint(); } else { close(); }
+        if (state.scene) { leaveScene(); paint(); }
+        else if (state.group) { state.group = null; paint(); }
+        else { close(); }
       });
       head.appendChild(back);
       head.appendChild(el('h2', 'sh-h2', 'الشادوينج'));
@@ -384,5 +549,5 @@
   function boot() { paintCount(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();
-  window.Shadowing = { open: open, groups: GROUPS.length, items: DATA.length };
+  window.Shadowing = { open: open, groups: GROUPS.length, items: DATA.length, scenes: SCENES.length };
 })();
