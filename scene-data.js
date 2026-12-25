@@ -11,18 +11,18 @@ window.SCENES = [
     sub: 'سام بيوصل الشقة، وآنا بتصحّح له إسباني',
     level: 'A1',
     rough: false,
-    note: 'سام بيتكلم إسباني مكسّر عمداً في المشهد ده، وسطره مكتوب زي ما الترجمة الآلية سمعته.',
+    note: 'سام بيتكلم إسباني مكسّر عمداً في المشهد ده، وسطوره مش هنا. السطور اللي تحت جمل واضحة من الترجمة الآلية، مفيش سطر منها على لسان حد مش متأكد منه.',
     why: 'أول جملة يحتاجها المبتدي: الاسم والجنسية، وبصوت واحد في كل مرة.',
     yt: 'z-dx6kd5f4E',
     watch: 'https://www.youtube.com/watch?v=z-dx6kd5f4E',
     start: 473,
     end: 514,
     lines: [
-      { t: 481, e: 489, es: 'Hola. Me llama America. Soy de Sam.', ar: 'أهلاً. اسمي سام. أنا من أمريكا.' },
       { t: 489, e: 497, es: '¿Quieres decir "me llamo Sam"? ¿Te llamas Sam?', ar: 'يعني «اسمي سام»؟ اسمك سام؟' },
-      { t: 497, e: 500, es: 'No, me llamo Ana.', ar: 'لأ، اسمي آنا.' },
-      { t: 500, e: 508, es: 'No, quiere decir me llamo Sam. Soy americano. Eres americana.', ar: 'لأ، يعني اسمي سام. أنا أمريكي. إنت أمريكية.' },
-      { t: 508, e: 514, es: 'Oh, entra.', ar: 'اتفضل، ادخل.' }
+      { t: 497, e: 499, es: 'No, me llamo Ana.', ar: 'لأ، اسمي آنا.' },
+      { t: 499, e: 501, es: 'Ah, ¿me llamas Ana?', ar: 'آه، إنت بتناديني آنا؟' },
+      { t: 507, e: 509, es: 'Eres americana.', ar: 'إنت أمريكية.' },
+      { t: 509, e: 513, es: 'Oh, entra.', ar: 'اتفضل، ادخل.' }
     ]
   },
   {
