@@ -5,7 +5,7 @@
   if (window.__spNav) return;
   window.__spNav = 1;
 
-  var SEL = '.rv-screen,.ls-screen,.pr-screen,.sh-screen,.vt-screen,.cu-screen,.ex-screen';
+  var SEL = '.rv-screen,.ls-screen,.pr-screen,.sh-screen,.vt-screen,.cu-screen,.ex-screen,.lr-screen';
   var stack = [];
   var depth = 0;      // history entries for app-bundle detail views
   var selfPop = 0;    // detail entries popped by us, not by the user

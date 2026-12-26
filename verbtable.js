@@ -336,6 +336,16 @@
     target.parentNode.insertBefore(b, target.nextSibling);
   }
 
+  // start training on one verb straight from its row, from outside this screen
+  window.__vtDrill = function (inf) {
+    var v = null;
+    for (var i = 0; i < DATA.length; i++) if (DATA[i].inf === inf) { v = DATA[i]; break; }
+    if (!v) return false;
+    try { window.__openCjTable && window.__openCjTable(); } catch (x) {}
+    setTimeout(function () { try { startDrill(v); } catch (x) {} }, 140);
+    return true;
+  };
+
   var pending = false;
   function tick() {
     if (pending) return;

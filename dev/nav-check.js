@@ -30,6 +30,17 @@ if (has(app, '"+"+lck.length+')) problems.push('the +N levels chip prints Latin 
 });
 if (has(css, '#9b7c88')) problems.push('inactive tab labels are back to 3.5:1 contrast');
 
+// «أكمل تعلمك»: one entry that holds review, pronunciation and the verb table
+const learn = fs.existsSync('learn.js') ? fs.readFileSync('learn.js', 'utf8') : '';
+if (!/learn\.js\?v=/.test(html)) problems.push('index.html does not load learn.js');
+if (!has(learn, 'أكمل تعلمك')) problems.push('the learn screen has no heading');
+if (!has(learn, "PR.open('rev')") || !has(learn, "PR.open('pron')")) problems.push('review and pronunciation are not both wired');
+if (!has(learn, '__vtDrill')) problems.push('a verb row cannot start training on its own verb');
+if (!has(learn, 'lr-cards')) problems.push('review and pronunciation are not laid out side by side');
+if (!has(learn, 'جدول الـ١٠٠ فعل')) problems.push('the learn screen writes the hundred in Latin digits');
+if (has(learn, 'الـ100')) problems.push('the learn screen writes the hundred in Latin digits');
+if (!has(nav, 'lr-screen')) problems.push('nav.js does not track the learn screen');
+
 if (problems.length) {
   console.error('NAV FAIL');
   problems.forEach(p => console.error(' - ' + p));
