@@ -6,7 +6,6 @@
 (function () {
   var DATA = window.SHDW || [];
   var SCENES = window.SCENES || [];
-  if (!DATA.length && !SCENES.length) return;
 
   var STORE = 'sp.shadow.v1';
   var SPEEDS = [1, 0.85, 0.75];
@@ -425,6 +424,14 @@
     var g = state.group;
     if (!g) {
       body.appendChild(el('p', 'sh-note', 'اختار مجموعة: الجمل اللي في المحادثات والمواقف، كلها بصوت إسباني.' ));
+      if (!GROUPS.length && !SCENES.length) {
+        body.appendChild(el('p', 'sh-note', 'الجمل مش محمّلة على الجهاز. اقفل التطبيق وافتحه تاني، أو اضغط تحديث.'));
+        var rb = el('button', 'sh-btn', 'حدّث الصفحة');
+        rb.type = 'button';
+        rb.addEventListener('click', function () { location.reload(); });
+        body.appendChild(rb);
+        return;
+      }
       var stories = GROUPS.filter(function (g) { return g.isStory; });
       var rest = GROUPS.filter(function (g) { return !g.isStory; });
       function row(gr) {

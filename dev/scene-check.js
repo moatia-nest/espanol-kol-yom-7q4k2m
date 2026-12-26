@@ -40,6 +40,12 @@ for (const sc of scenes || []) {
 }
 
 const sh = read('shadowing.js');
+// a missing data file must never leave the home button without a handler:
+// the screen has to exist even with nothing in it.
+if (/if \(!DATA\.length && !SCENES\.length\) return;/.test(sh)) problems.push('shadowing.js must not vanish when its data is missing');
+if (!/window\.Shadowing = \{/.test(sh)) problems.push('shadowing.js must always publish window.Shadowing');
+if (!/حدّث الصفحة/.test(sh)) problems.push('an empty shadowing screen must offer a way to reload');
+if (!/shadowing\.js\?v="\+Date\.now\(\)/.test(read('app.js'))) problems.push('the home card must retry the script instead of swallowing a dead tap');
 if (!/window\.SCENES/.test(sh)) problems.push('shadowing.js must read window.SCENES');
 if (!/sh-sc-link/.test(sh)) problems.push('the scene panel must fall back to a plain link');
 if (!/watch \+ '&t=' \+ line\.t/.test(sh)) problems.push('a line must open the video at its own second when the embed cannot play');
