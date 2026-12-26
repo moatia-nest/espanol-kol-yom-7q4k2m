@@ -24,7 +24,10 @@ if (!has(app, 'list.length===1?' + DARSA)) problems.push('the grammar counter do
 if (has(app, 'z(list.length)+' + DOROS)) problems.push('the grammar counter still says N دروس for every N');
 
 if (has(app, '"+"+lck.length+')) problems.push('the +N levels chip prints Latin digits');
-if (has(app, '"ar":"ser \\u0648 estar"')) problems.push('ser و estar has no bidi isolation');
+// a title that starts with a Latin word inside an LTR row gets its words reversed
+['"ar":"ser ', '"ar":"\\u2066ser', '"ar":"\\u202atener', '"ar":"\\u202ahay'].forEach(function (bad) {
+  if (has(app, bad)) problems.push('a grammar title still starts with a Latin word: ' + bad);
+});
 if (has(css, '#9b7c88')) problems.push('inactive tab labels are back to 3.5:1 contrast');
 
 if (problems.length) {
