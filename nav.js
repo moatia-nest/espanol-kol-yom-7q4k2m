@@ -7,6 +7,8 @@
 
   var SEL = '.rv-screen,.ls-screen,.pr-screen,.sh-screen,.vt-screen,.cu-screen,.ex-screen';
   var stack = [];
+  var depth = 0;      // history entries for app-bundle detail views
+  var selfPop = 0;    // detail entries popped by us, not by the user
   var guard = 0;      // history.back() calls we made ourselves
   var closing = [];   // screens the user is closing right now
   var queued = false;
@@ -42,6 +44,24 @@
     document.documentElement.style.overflow = stack.length ? 'hidden' : '';
   }
 
+  // Screens drawn by the app bundle (a grammar rule, an encyclopedia group, the
+  // level test) have no screen element of their own, only their own back control.
+  // A visible back control outside a tracked screen is one level of depth.
+  function insideStack(b) {
+    for (var i = 0; i < stack.length; i++) if (stack[i].contains(b)) return true;
+    return false;
+  }
+  function backs() {
+    var list = document.querySelectorAll('[aria-label="رجوع"]'), out = [];
+    for (var i = 0; i < list.length; i++) {
+      var r = list[i].getBoundingClientRect();
+      if (r.width < 6 || r.height < 6) continue;
+      if (insideStack(list[i])) continue;
+      out.push(list[i]);
+    }
+    return out;
+  }
+
   function scan() {
     queued = false;
     // screens that went away
@@ -63,6 +83,18 @@
       stack.push(e);
       try { history.pushState({ spNav: stack.length }, ''); } catch (err) {}
     }
+    // app-bundle detail views: one history entry per visible back control
+    var n = backs().length;
+    while (depth < n) {
+      depth++;
+      try { history.pushState({ spNav: 'd' + depth }, ''); } catch (err) {}
+    }
+    while (depth > n) {
+      depth--;
+      if (selfPop > 0) { selfPop--; continue; }
+      guard++;
+      try { history.back(); } catch (err) { guard--; }
+    }
   }
 
   function queue() {
@@ -74,7 +106,15 @@
   window.addEventListener('popstate', function () {
     if (guard > 0) { guard--; return; }
     var el = stack[stack.length - 1];
-    if (!el) return;                 // nothing open: let the browser do its normal thing
+    if (!el) {
+      if (depth > 0) {
+        var b = backs()[0];
+        if (b) { selfPop++; b.click(); queue(); return; }
+        depth--;
+        return;
+      }
+      return;                        // nothing open: let the browser do its normal thing
+    }
     stack.pop();
     closing.push(el);
     closeEl(el);
