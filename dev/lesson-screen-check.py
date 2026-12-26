@@ -24,8 +24,9 @@ if 'lesson.css' not in html or 'lesson.js' not in html:
     fail.append('index.html must load lesson.css and lesson.js')
 if 'practice.css' not in html or 'practice.js' not in html:
     fail.append('index.html must load practice.css and practice.js')
-if 'window.PR&&window.PR.open' not in app:
-    fail.append('the home review card must open the practice screen')
+learn = open('learn.js', encoding='utf-8').read()
+if 'PR.open(' not in learn:
+    fail.append('the review and pronunciation cards must open the practice screen')
 pr = open('practice.js', encoding='utf-8').read()
 if 'window.PR' not in pr:
     fail.append('practice.js must publish PR')

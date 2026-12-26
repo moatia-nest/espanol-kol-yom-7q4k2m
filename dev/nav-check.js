@@ -41,6 +41,14 @@ if (!has(learn, 'جدول الـ١٠٠ فعل')) problems.push('the learn screen
 if (has(learn, 'الـ100')) problems.push('the learn screen writes the hundred in Latin digits');
 if (!has(nav, 'lr-screen')) problems.push('nav.js does not track the learn screen');
 
+// the four old home cards must not come back: the hub holds all of them now
+if (has(app, 'className:"hp-trio"')) problems.push('the old review/conj/pron cards are back on home');
+if (!has(app, 'hp-hub-slot')) problems.push('home has no slot for the hub');
+// counted nouns follow the rule through one helper
+if (!has(app, 'spPl=')) problems.push('no plural helper in the bundle');
+if (!has(app, 'spPl(n2,')) problems.push('the encyclopedia word count still has a fixed noun');
+if (!has(app, 'spPl(lck.length,')) problems.push('the levels chip still has a fixed noun');
+
 if (problems.length) {
   console.error('NAV FAIL');
   problems.forEach(p => console.error(' - ' + p));

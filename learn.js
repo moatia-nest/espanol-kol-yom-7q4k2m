@@ -16,6 +16,9 @@
   // the review card already knows today's numbers; borrow its line so the hub
   // never contradicts what the card below it says
   function reviewLine() {
+    try {
+      if (window.REV && window.REV.label) return window.REV.label(arNum);
+    } catch (x) {}
     var cards = document.querySelectorAll('.hp-card, button');
     for (var i = 0; i < cards.length; i++) {
       var t = (cards[i].textContent || '').replace(/\s+/g, ' ').trim();
@@ -126,6 +129,11 @@
   // inserted next to the cards it belongs with and re-inserted if it is wiped.
   function inject() {
     if (document.getElementById('lr-hub')) return;
+    var slot = document.getElementById('hp-hub-slot');
+    if (slot) {
+      slot.appendChild(hub());
+      return;
+    }
     var all = document.querySelectorAll('.hp-card, button');
     var anchor = null;
     for (var i = 0; i < all.length; i++) {
@@ -133,17 +141,21 @@
       if (/^مراجعة/.test(t) && /مستحق|جديد/.test(t)) { anchor = all[i]; break; }
     }
     if (!anchor || !anchor.parentNode || !anchor.parentNode.parentNode) return;
-    var hub = el('section', 'lr-hub');
-    hub.id = 'lr-hub';
-    hub.dir = 'rtl';
+    var grid = anchor.parentNode;
+    var holder = grid.parentNode || grid;
+    holder.insertBefore(hub(), grid);
+  }
+
+  function hub() {
+    var h = el('section', 'lr-hub');
+    h.id = 'lr-hub';
+    h.dir = 'rtl';
     var top = el('div', 'lr-hub-top');
     top.appendChild(el('span', 'lr-hub-t', 'أكمل تعلمك'));
-    hub.appendChild(top);
-    hub.appendChild(cards());
-    hub.appendChild(verbsCard(function () { open(); }));
-    var grid = anchor.parentNode;                 // the two-column grid of goal cards
-    var holder = grid.parentNode || grid;
-    holder.insertBefore(hub, holder === grid ? grid : grid);
+    h.appendChild(top);
+    h.appendChild(cards());
+    h.appendChild(verbsCard(function () { open(); }));
+    return h;
   }
 
   var pending = false;
