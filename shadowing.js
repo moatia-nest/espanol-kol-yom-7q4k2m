@@ -79,7 +79,9 @@
     if (!countEl) return;
     var s = store(), d = s.days || {};
     var n = d[today()] || 0;
-    countEl.textContent = n ? 'شادوينج النهارده: ' + n + ' جملة' : 'لسه مفيش جمل النهارده';
+    if (n) countEl.textContent = 'شادوينج النهارده: ' + n + ' جملة';
+    else if (DATA.length || SCENES.length) countEl.textContent = 'مفيش جمل في خطة النهارده — اختار من المكتبة';
+    else countEl.textContent = 'مفيش جمل محمّلة';
   }
 
   function playItem(it, cb) {
