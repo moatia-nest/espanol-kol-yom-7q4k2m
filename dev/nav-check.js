@@ -1,0 +1,35 @@
+// The browser back button must not be the thing that closes the app,
+// and the copy it sits next to must be correct Arabic.
+const fs = require('fs');
+const problems = [];
+const html = fs.readFileSync('index.html', 'utf8');
+const nav = fs.existsSync('nav.js') ? fs.readFileSync('nav.js', 'utf8') : '';
+const app = fs.readFileSync('app.js', 'utf8');
+const css = fs.readFileSync('app.css', 'utf8');
+const has = (hay, needle) => hay.indexOf(needle) >= 0;
+
+const DARSA = '"\\u062f\\u0631\\u0633"';        // درس
+const DARSAYN = '"\\u062f\\u0631\\u0633\\u064a\\u0646"'; // درسين
+const DOROS = '"\\u062f\\u0631\\u0648\\u0633"';  // دروس
+
+if (!/nav\.js\?v=/.test(html)) problems.push('index.html does not load nav.js');
+if (!has(nav, 'popstate')) problems.push('nav.js never listens for popstate');
+if (!has(nav, 'pushState')) problems.push('nav.js never pushes a history entry when a screen opens');
+if (!has(nav, 'rv-screen') || !has(nav, 'sh-screen')) problems.push('nav.js does not cover the screens');
+
+if (!has(app, 'z(list.length)+" "')) problems.push('the grammar counter has no plural rule');
+if (!has(app, 'list.length<=10?' + DOROS)) problems.push('the grammar counter does not use دروس for 3-10');
+if (!has(app, 'list.length===2?' + DARSAYN)) problems.push('the grammar counter does not use درسين for 2');
+if (!has(app, 'list.length===1?' + DARSA)) problems.push('the grammar counter does not use درس for 1');
+if (has(app, 'z(list.length)+' + DOROS)) problems.push('the grammar counter still says N دروس for every N');
+
+if (has(app, '"+"+lck.length+')) problems.push('the +N levels chip prints Latin digits');
+if (has(app, '"ar":"ser \\u0648 estar"')) problems.push('ser و estar has no bidi isolation');
+if (has(css, '#9b7c88')) problems.push('inactive tab labels are back to 3.5:1 contrast');
+
+if (problems.length) {
+  console.error('NAV FAIL');
+  problems.forEach(p => console.error(' - ' + p));
+  process.exit(1);
+}
+console.log('nav OK (back button, Arabic plurals, digits, bidi, contrast)');
