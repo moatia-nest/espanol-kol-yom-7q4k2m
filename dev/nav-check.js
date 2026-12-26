@@ -43,6 +43,8 @@ if (!has(nav, 'lr-screen')) problems.push('nav.js does not track the learn scree
 
 // the four old home cards must not come back: the hub holds all of them now
 if (has(app, 'className:"hp-trio"')) problems.push('the old review/conj/pron cards are back on home');
+const vt = fs.readFileSync('verbtable.js', 'utf8');
+if (!has(vt, "document.getElementById('lr-hub')")) problems.push('verbtable still injects a second verb door next to the hub');
 if (!has(app, 'hp-hub-slot')) problems.push('home has no slot for the hub');
 // counted nouns follow the rule through one helper
 if (!has(app, 'spPl=')) problems.push('no plural helper in the bundle');

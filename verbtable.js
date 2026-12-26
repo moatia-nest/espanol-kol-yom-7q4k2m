@@ -320,6 +320,8 @@
 
   function injectDoor() {
     if (document.getElementById('vt-door')) return;
+    // the hub already carries this door; a second one on the same screen is noise
+    if (document.getElementById('lr-hub')) return;
     var btns = [].slice.call(document.querySelectorAll('.hp-card, .hp-row, button'));
     var target = null;
     for (var i = 0; i < btns.length; i++) {
