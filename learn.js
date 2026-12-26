@@ -105,7 +105,14 @@
     bodyEl.innerHTML = '';
     bodyEl.appendChild(el('p', 'lr-intro', 'اللي بعده على طول، من غير ما تدوّر.'));
     bodyEl.appendChild(cards());
-    bodyEl.appendChild(verbsCard(function () { buildList(); }));
+    var mix = el('button', 'lr-mix', 'ابدأ تدريب مخلوط · ٥ دقايق');
+    mix.type = 'button';
+    mix.addEventListener('click', function () {
+      close();
+      try { window.__spConj && window.__spConj(); } catch (x) {}
+    });
+    bodyEl.appendChild(mix);
+    buildList();
     screen.classList.add('lr-open');
     document.documentElement.style.overflow = 'hidden';
   }

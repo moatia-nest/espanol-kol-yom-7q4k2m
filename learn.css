@@ -28,3 +28,5 @@
 .lr-inf{font-weight:800;color:#4a0722;direction:ltr;font-size:15px}
 .lr-ar{flex:1;font-size:13px;color:#5d3b49}
 .lr-go{border:0;border-radius:999px;background:#7a0d2e;color:#fff;font-family:inherit;font-size:13px;font-weight:700;padding:8px 16px;cursor:pointer}
+
+.lr-mix{margin-top:12px;width:100%;padding:14px;border-radius:16px;border:0;background:#7a0d2e;color:#fff;font-family:inherit;font-size:15px;font-weight:800;cursor:pointer}
