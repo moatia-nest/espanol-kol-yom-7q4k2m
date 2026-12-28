@@ -53,9 +53,14 @@ for w in words:
         if not w.get(f):
             fail.append('word %s has no %s' % (w.get('id'), f))
 
+# the merge must not move a word to another level
+lv = collections.Counter((w.get('level') or c.get('level') or 'A1') for c in cats for w in c['words'])
+if dict(lv) != {'A1': 492, 'A2': 738}:
+    fail.append('level split changed: %s' % dict(lv))
 if fail:
     print('ENC FAIL')
     for f in fail[:12]:
         print(' - ' + f)
     sys.exit(1)
-print('enc OK (%d groups, %d words, no shared ids, no duplicate names)' % (len(cats), len(words)))
+print('enc OK (%d groups, %d words, A1 %d / A2 %d, no shared ids, no duplicate names)'
+      % (len(cats), len(words), lv['A1'], lv['A2']))
