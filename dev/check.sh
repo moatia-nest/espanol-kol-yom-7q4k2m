@@ -15,5 +15,6 @@ node dev/verbs-check.js || exit 1
 node dev/mount-check.js
 python3 dev/lesson-check.py || exit 1
 python3 dev/lesson-screen-check.py || exit 1
+python3 dev/enc-check.py || exit 1
 node dev/nav-check.js || exit 1
 echo CHECK_OK
