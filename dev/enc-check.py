@@ -29,16 +29,19 @@ cats = data['categories']
 words = [w for c in cats for w in c['words']]
 fail = []
 
-GROUPS, WORDS = 109, 1230
+GROUPS, WORDS = 128, 1230
 if len(cats) != GROUPS:
     fail.append('group count changed: %d (expected %d)' % (len(cats), GROUPS))
 if len(words) != WORDS:
     fail.append('word count changed: %d (expected %d)' % (len(words), WORDS))
 
+# a name may repeat only across levels: the index filters by level, so those two
+# groups are never on screen together, and merging them would hide one level's words
 for field in ('ar', 'es'):
-    dup = [n for n, v in collections.Counter(c[field] for c in cats).items() if v > 1]
+    seen = collections.Counter((c[field], c.get('level') or 'A1') for c in cats)
+    dup = [k for k, v in seen.items() if v > 1]
     if dup:
-        fail.append('duplicate group name in %s: %s' % (field, dup[:5]))
+        fail.append('two groups share a name inside one level (%s): %s' % (field, dup[:5]))
 
 ids = collections.Counter(w['id'] for w in words)
 shared = [i for i, v in ids.items() if v > 1]
